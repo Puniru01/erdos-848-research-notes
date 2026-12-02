@@ -1,0 +1,9 @@
+{
+  "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "source_sha256": "50b47fd0f6c0321c06e442f4de1a814bfae415f2003eb34a4bba32b26730629a",
+  "compile": {
+    "exit": 1,
+    "seconds": 43.49,
+    "finished_utc": "2026-12-02T17:16:37.798697+00:00"
+  }
+}

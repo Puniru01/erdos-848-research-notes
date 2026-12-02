@@ -1,0 +1,17 @@
+{
+  "module": "DenseControlCheckpoint050",
+  "lean": "4.36.0",
+  "source_sha256": "36700c7c968a140b98f0f105049456b01ec5c3c5791e8a15ddab6daaf1a43f95",
+  "compile": {
+    "exit": 0,
+    "seconds": 52.97,
+    "cpu_seconds": 19.828,
+    "peak_working_set_bytes": 631447552
+  },
+  "replay": {
+    "exit": 0,
+    "seconds": 58.84,
+    "cpu_seconds": 23.25,
+    "peak_working_set_bytes": 625278976
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "lean": "4.36.0",
+  "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "compile_args": [
+    "-j",
+    "1",
+    "-o",
+    "MODULE.olean",
+    "MODULE.lean"
+  ],
+  "conditions": "Concurrent unrelated Lean jobs in the same Windows workspace. Times are measured wall clock for each module.",
+  "measurements": [
+    {
+      "module": "FareySquare",
+      "source_sha256": "161de0bbba46eb4cf08057f899f6cf43e88e33e95cb51f2a1868f0d784c8049d",
+      "olean_sha256": "b907efabfcf4a143451bc46a1a64570c3f0f6f031b19a6068413303548c0f3da",
+      "compile_wall_seconds": 29.327,
+      "exit": 0
+    },
+    {
+      "module": "FareySeeds",
+      "source_sha256": "e4c988ae0b6fcc4bb0c2fe50ff856b9dfc3b98d262c15080de7c35a660b0fed3",
+      "olean_sha256": "ec81967588dfa2abb70ea3b2e53b3815c6c24f30c3217963dcf9f537f9c2b5e1",
+      "compile_wall_seconds": 6.163,
+      "exit": 0
+    },
+    {
+      "module": "LargeDiagonal",
+      "source_sha256": "6c9cac622a71d7dc297481dac294523764a7424a610c199b93deacde1fb163fc",
+      "olean_sha256": "4ebcf09a46e2b939519353bcff5f10592cf0f594a3d9f37c386972b5beca955e",
+      "compile_wall_seconds": 51.563,
+      "exit": 0
+    },
+    {
+      "module": "LargeCertificate",
+      "source_sha256": "4f6d09dfb5bfd1e138136e29791b7f1cb89a7fdd4808a7be793469694f1ab93a",
+      "olean_sha256": "70e6bfc9568e2f70adc06229e242ef3d396163c8fec00b04272672a7f2bf0c18",
+      "compile_wall_seconds": 41.73,
+      "exit": 0
+    },
+    {
+      "module": "DensePeriods",
+      "source_sha256": "891594e7bd3d1c7311e40968c5ef30298b6e5eb2950289714c050b1fd5563c5d",
+      "olean_sha256": "6a617b3a6248087eda018f59cecf9f0c9469e37701a93a1cf55c67851447b79e",
+      "compile_wall_seconds": 3.764,
+      "exit": 0
+    },
+    {
+      "module": "DenseTenth",
+      "source_sha256": "67650e016d0bc2f1a96730228c785333a16ccfd3d16ecc62852cc9c57122a456",
+      "olean_sha256": "cd89f107f00d52ecc297474743a2a669e12e66185107ec246fe3515036fedd78",
+      "compile_wall_seconds": 10.78,
+      "exit": 0
+    },
+    {
+      "module": "DenseRest",
+      "source_sha256": "f083b0d63f714bb0abb13a45cc58500b6370b183afce94e236e5b64e1afc40e5",
+      "olean_sha256": "368ff614fc2704332b85f1f230db0e8d847dd6fe1aa85269f373264efe858f1a",
+      "compile_wall_seconds": 96.017,
+      "exit": 0
+    },
+    {
+      "module": "DenseBlocks",
+      "source_sha256": "9490d30b006f3bc2cd4650469d52cb59aec9015916d11c6a44e5ca0802626b52",
+      "olean_sha256": "d802eb0c9f2b11e6465e839d0ee498f29003b12983840a3ef05c973ada53c0d2",
+      "compile_wall_seconds": 12.261,
+      "exit": 0
+    },
+    {
+      "module": "DenseSound",
+      "source_sha256": "e52de1c21ca88b8fabb5affb816b873c34f1bcad54576916ad44c01d581287c9",
+      "olean_sha256": "c1a3850f4fcf979a308b5580ecf570d29e565f2fe98b9d042bcb12ad3ed9c89a",
+      "compile_wall_seconds": 6.872,
+      "exit": 0
+    },
+    {
+      "module": "ColdCheck",
+      "source_sha256": "c3ec3ddbd10e4419abc2deff14c5e0aae8668db59f3ace9b6f9102612f83e67d",
+      "olean_sha256": "a42a92b5824973d093cf49232cf669dfdd829b63db1b45aa53b6a50dda813a4d",
+      "compile_wall_seconds": 86.552,
+      "exit": 0
+    }
+  ],
+  "dense_groups": {
+    "DenseTenth": [
+      0,
+      9
+    ],
+    "DenseRest": [
+      10,
+      99
+    ],
+    "blocks_per_group": 200,
+    "positions_per_block": 250
+  }
+}

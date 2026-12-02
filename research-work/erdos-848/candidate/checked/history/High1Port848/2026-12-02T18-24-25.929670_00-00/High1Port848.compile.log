@@ -1,0 +1,37 @@
+High1Port848.lean:27:2: error: Type mismatch
+  LE.le.trans (add_le_add_right ih ?m.71) ?m.77
+has type
+  ?m.71 + ∑ i ∈ Finset.Ioc k n, (↑i ^ 2)⁻¹ ≤ ?m.76
+but is expected to have type
+  ∑ k ∈ Finset.Ioc k n, (↑k ^ 2)⁻¹ + (↑(n + 1) ^ 2)⁻¹ ≤ (↑k)⁻¹ - (↑(n + 1))⁻¹
+High1Port848.lean:308:6: error(lean.unknownIdentifier): Unknown constant `Finset.sum_div`
+High1Port848.lean:306:79: error: unsolved goals
+P : Finset ℕ
+pos : ∀ p ∈ P, 0 < p
+⊢ ∑ p ∈ P, 1 / ↑p ^ 2 ≤ (∑ x ∈ P, ↑(upperWeight x)) / 10000000000
+High1Port848.lean:329:78: warning: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+High1Port848.lean:697:23: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+High1Port848.lean:805:10: warning: `Finset.prod_le_prod'` has been deprecated: Use `Finset.prod_le_prod` instead
+
+Hint: Replace the deprecated name:
+  F̵i̵n̵s̵e̵t̵.̵prod_le_prod'̵
+High1Port848.lean:807:56: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+High1Port848.lean:807:60: warning: Unused tactic linter: `tauto` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+High1Port848.lean:807:60: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+High1Port848.lean:905:18: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+'High1848.OMA.solution' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

@@ -1,0 +1,17 @@
+{
+  "module": "MaskedCheckpoint050",
+  "lean": "4.36.0",
+  "source_sha256": "36700c7c968a140b98f0f105049456b01ec5c3c5791e8a15ddab6daaf1a43f95",
+  "compile": {
+    "exit": 0,
+    "seconds": 29.12,
+    "cpu_seconds": 15.141,
+    "peak_working_set_bytes": 775581696
+  },
+  "replay": {
+    "exit": 0,
+    "seconds": 24.07,
+    "cpu_seconds": 16.438,
+    "peak_working_set_bytes": 802684928
+  }
+}

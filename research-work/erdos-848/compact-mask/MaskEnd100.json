@@ -1,0 +1,17 @@
+{
+  "module": "MaskEnd100",
+  "lean": "4.36.0",
+  "source_sha256": "25cf5b3491eb8b1ad3774aaa09e0637d471875e11b797010ee37075b429d0b20",
+  "compile": {
+    "exit": 0,
+    "seconds": 20.0,
+    "cpu_seconds": 13.203,
+    "peak_working_set_bytes": 900395008
+  },
+  "replay": {
+    "exit": 0,
+    "seconds": 31.18,
+    "cpu_seconds": 17.562,
+    "peak_working_set_bytes": 864559104
+  }
+}

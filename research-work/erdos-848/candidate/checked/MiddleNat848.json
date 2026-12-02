@@ -1,0 +1,13 @@
+{
+  "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "source_sha256": "d8126a5bed583a3af65ae4b2143ae116d2ba587df86d44ea6b8e85ceb2725665",
+  "jobs": 1,
+  "started_utc": "2026-12-02T18:29:00.298747+00:00",
+  "compile_timeout_seconds": 1800,
+  "replay_timeout_seconds": 1200,
+  "compile": {
+    "exit": 0,
+    "seconds": 166.67,
+    "finished_utc": "2026-12-02T18:31:46.975027+00:00"
+  }
+}

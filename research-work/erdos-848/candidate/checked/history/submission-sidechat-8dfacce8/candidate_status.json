@@ -1,0 +1,14 @@
+{
+  "created_at": "2026-12-03T03:06:04.383451+08:00",
+  "file": "Erdos848SubmissionCandidate.lean",
+  "bytes": 1712391,
+  "sha256": "8dfacce8d6dbb54eafdc585a9d97e6df613b300be4b8c96c5ac5b5e5401d6af0",
+  "task": "L-erdos-p848",
+  "theorem": "Erdos848Desk.proposed_target",
+  "official_local_static_guard": "passed",
+  "whole_file_compilation": "unverified",
+  "whole_file_kernel_replay": "unverified",
+  "frozen_statement_match": "pending_platform_statement",
+  "validation_scope": "User requested candidate preparation and quick static checks only",
+  "generator_sha256": "851d23c3719479d4fb77bf98aac230d281bfba81938fc5aa8874847d2b98f8a1"
+}

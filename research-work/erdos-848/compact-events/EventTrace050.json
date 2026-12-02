@@ -1,0 +1,17 @@
+{
+  "module": "EventTrace050",
+  "lean": "4.36.0",
+  "source_sha256": "0c5342c4f14bac4e043a221c0487f68f120995a66eaeca9718f5843238ad781c",
+  "compile": {
+    "exit": 0,
+    "seconds": 13.36,
+    "cpu_seconds": 10.562,
+    "peak_working_set_bytes": 772460544
+  },
+  "replay": {
+    "exit": 0,
+    "seconds": 23.37,
+    "cpu_seconds": 14.719,
+    "peak_working_set_bytes": 733106176
+  }
+}

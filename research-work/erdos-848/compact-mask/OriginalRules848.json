@@ -1,0 +1,17 @@
+{
+  "module": "OriginalRules848",
+  "lean": "4.36.0",
+  "source_sha256": "ef05eab282f3dc001411c8dd1174088a07372f0911f943f20e4572ea7d6e2ae2",
+  "compile": {
+    "exit": 0,
+    "seconds": 54.47,
+    "cpu_seconds": 20.406,
+    "peak_working_set_bytes": 1386283008
+  },
+  "replay": {
+    "exit": 0,
+    "seconds": 173.96,
+    "cpu_seconds": 78.75,
+    "peak_working_set_bytes": 1056002048
+  }
+}

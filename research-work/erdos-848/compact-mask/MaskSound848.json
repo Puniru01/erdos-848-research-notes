@@ -1,0 +1,17 @@
+{
+  "module": "MaskSound848",
+  "lean": "4.36.0",
+  "source_sha256": "d2febf66c87f776b8f260cfe48b65a972b6001ea92cdfc0745a0e97de215ccd9",
+  "compile": {
+    "exit": 0,
+    "seconds": 7.95,
+    "cpu_seconds": 4.109,
+    "peak_working_set_bytes": 293281792
+  },
+  "replay": {
+    "exit": 0,
+    "seconds": 127.95,
+    "cpu_seconds": 66.062,
+    "peak_working_set_bytes": 230424576
+  }
+}

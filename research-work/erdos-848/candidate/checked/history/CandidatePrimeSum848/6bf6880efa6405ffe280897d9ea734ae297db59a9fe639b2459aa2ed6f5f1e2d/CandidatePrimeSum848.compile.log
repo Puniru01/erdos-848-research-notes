@@ -1,0 +1,656 @@
+CandidatePrimeSum848.lean:284:20: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+CandidatePrimeSum848.lean:317:8: warning: Unused tactic linter: `exact (repr hb').1.mpr h7` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+CandidatePrimeSum848.lean:318:8: warning: Unused tactic linter: `exact ⟨fun h => hs.1 ((repr hb).1.mp h), fun h => hs.2 ((repr hb).2.1.mp h)⟩` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+CandidatePrimeSum848.lean:319:8: warning: Unused tactic linter: `exact
+  ⟨fun h => hs'.1 ((repr hb').1.mp h), fun h => hs'.2 ((repr hb').2.1.mp h)⟩` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+CandidatePrimeSum848.lean:320:8: warning: Unused tactic linter: `exact (repr hb).2.2.1.trans he` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+CandidatePrimeSum848.lean:321:8: warning: Unused tactic linter: `exact (repr hb).2.2.2.trans he` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+CandidatePrimeSum848.lean:322:8: warning: Unused tactic linter: `exact (repr hb').2.2.1.trans he'` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+CandidatePrimeSum848.lean:323:8: warning: Unused tactic linter: `exact (repr hb').2.2.2.trans he'` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+CandidatePrimeSum848.lean:324:8: warning: Unused tactic linter: `exact hr` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+CandidatePrimeSum848.lean:331:8: warning: Unused tactic linter: `exact
+  ⟨subW (repFacts hb').1, compat _ (repFacts hb').1 _ (repFacts hb').1⟩` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+CandidatePrimeSum848.lean:332:8: warning: Unused tactic linter: `exact (repr hb).1.mpr h7` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+CandidatePrimeSum848.lean:333:8: warning: Unused tactic linter: `exact (repr hb').2.1.mpr h18` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+CandidatePrimeSum848.lean:334:8: warning: Unused tactic linter: `exact (repr hb').1.mpr h7` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+CandidatePrimeSum848.lean:336:8: warning: Unused tactic linter: `exact
+  ⟨fun h => hs'.1 ((repr hb').1.mp h), fun h => hs'.2 ((repr hb').2.1.mp h)⟩` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+CandidatePrimeSum848.lean:337:8: warning: Unused tactic linter: `exact (repr hb).2.2.1.trans he` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+CandidatePrimeSum848.lean:339:8: warning: Unused tactic linter: `exact (repr hb').2.2.1.trans he'` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+CandidatePrimeSum848.lean:340:8: warning: Unused tactic linter: `exact (repr hb').2.2.2.trans he'` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+CandidatePrimeSum848.lean:341:8: warning: Unused tactic linter: `exact hr` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+CandidatePrimeSum848.lean:351:8: warning: Unused tactic linter: `exact (repr hb).1.mpr h7` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+CandidatePrimeSum848.lean:352:8: warning: Unused tactic linter: `exact (repr hb').2.1.mpr h18` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+CandidatePrimeSum848.lean:353:8: warning: Unused tactic linter: `exact (repr hb').1.mpr h7` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+CandidatePrimeSum848.lean:357:8: warning: Unused tactic linter: `exact (repr hb).2.2.2.trans he` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+CandidatePrimeSum848.lean:359:8: warning: Unused tactic linter: `exact (repr hb').2.2.2.trans he'` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+CandidatePrimeSum848.lean:360:8: warning: Unused tactic linter: `exact hr` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+CandidatePrimeSum848.lean:369:8: warning: Unused tactic linter: `exact
+  ⟨subW (repFacts hb').1, compat _ (repFacts hb').1 _ (repFacts hb').1⟩` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+CandidatePrimeSum848.lean:370:8: warning: Unused tactic linter: `exact (repr hb).1.mpr h7` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+CandidatePrimeSum848.lean:371:8: warning: Unused tactic linter: `exact (repr hb').2.1.mpr h18` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+CandidatePrimeSum848.lean:372:8: warning: Unused tactic linter: `exact (repr hb').1.mpr h7` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+CandidatePrimeSum848.lean:374:8: warning: Unused tactic linter: `exact
+  ⟨fun h => hs'.1 ((repr hb').1.mp h), fun h => hs'.2 ((repr hb').2.1.mp h)⟩` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+CandidatePrimeSum848.lean:376:8: warning: Unused tactic linter: `exact (repr hb).2.2.2.trans he` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+CandidatePrimeSum848.lean:377:8: warning: Unused tactic linter: `exact (repr hb').2.2.1.trans he'` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+CandidatePrimeSum848.lean:378:8: warning: Unused tactic linter: `exact (repr hb').2.2.2.trans he'` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+CandidatePrimeSum848.lean:391:8: warning: Unused tactic linter: `exact (repr hb).1.mpr h7` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+CandidatePrimeSum848.lean:392:8: warning: Unused tactic linter: `exact (repr hb').2.1.mpr h18` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+CandidatePrimeSum848.lean:395:8: warning: Unused tactic linter: `exact
+  ⟨fun h => hs'.1 ((repr hb').1.mp h), fun h => hs'.2 ((repr hb').2.1.mp h)⟩` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+CandidatePrimeSum848.lean:397:8: warning: Unused tactic linter: `exact (repr hb).2.2.2.trans he` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+CandidatePrimeSum848.lean:398:8: warning: Unused tactic linter: `exact (repr hb').2.2.1.trans he'` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+CandidatePrimeSum848.lean:412:8: warning: Unused tactic linter: `exact (repr hb).1.mpr h7` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+CandidatePrimeSum848.lean:414:8: warning: Unused tactic linter: `exact (repr hb').1.mpr h7` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+CandidatePrimeSum848.lean:416:8: warning: Unused tactic linter: `exact
+  ⟨fun h => hs'.1 ((repr hb').1.mp h), fun h => hs'.2 ((repr hb').2.1.mp h)⟩` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+CandidatePrimeSum848.lean:418:8: warning: Unused tactic linter: `exact (repr hb).2.2.2.trans he` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+CandidatePrimeSum848.lean:419:8: warning: Unused tactic linter: `exact (repr hb').2.2.1.trans he'` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+CandidatePrimeSum848.lean:317:8: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+CandidatePrimeSum848.lean:318:8: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+CandidatePrimeSum848.lean:319:8: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+CandidatePrimeSum848.lean:320:8: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+CandidatePrimeSum848.lean:321:8: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+CandidatePrimeSum848.lean:322:8: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+CandidatePrimeSum848.lean:323:8: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+CandidatePrimeSum848.lean:324:8: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+CandidatePrimeSum848.lean:339:8: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+CandidatePrimeSum848.lean:340:8: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+CandidatePrimeSum848.lean:341:8: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+CandidatePrimeSum848.lean:359:8: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+CandidatePrimeSum848.lean:360:8: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+CandidatePrimeSum848.lean:706:22: warning: `Finset.prod_le_prod'` has been deprecated: Use `Finset.prod_le_prod` instead
+
+Hint: Replace the deprecated name:
+  prod_le_prod'̵
+CandidatePrimeSum848.lean:705:36: warning: exponent 2048 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+CandidatePrimeSum848.lean:708:12: warning: `Finset.prod_le_prod_of_subset_of_one_le'` has been deprecated: Use `Finset.prod_le_prod_of_subset_of_one_le` instead
+
+Hint: Replace the deprecated name:
+  prod_le_prod_of_subset_of_one_le'̵
+CandidatePrimeSum848.lean:735:15: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+CandidatePrimeSum848.lean:748:65: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+CandidatePrimeSum848.lean:852:48: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  0 ≤ j ≤ 6
+  g ≥ 0
+  f - g ≥ 1
+  e ≥ 0
+  d ≥ 0
+  a ≥ 233878353180758339522999985846145153701620551470473491834203652732173515904946260341745278133995563398543833002737305755265667540290727766807493212876909875594659990525149511668584314541080529232920507339280366608543284100729323707744847529244028704375222828075048053441873066841431886770996808740827211603475038378174976712681510622226105042933701081639420796456625832053480792840170201978746863875653930536130692114534553508213773677543990855402845952690966422979996611285214472124176258420341690709615016875950078934740489536866665063730098188523517481467195831094846379597369859669346905433590926427903227017534401181934141410249481203446155011741023897916350226373873852700758028505317376
+  0 ≤ a - 25*f ≤ 24
+where
+ a := ↑N
+ d := ↑b / 25
+ e := ↑b' / 25
+ f := ↑N / 25
+ g := ↑i
+ j := ↑((25 * i + 7).mod 25)
+CandidatePrimeSum848.lean:1159:78: warning: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+CandidatePrimeSum848.lean:1191:17: error(lean.unknownIdentifier): Unknown identifier `sum_Ioc_inv_sq_le_sub`
+CandidatePrimeSum848.lean:1481:8: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  d * ?b % ?n
+in the target expression
+  (d.mod 25 * z.mod 25 ^ 2).mod 25 = (d * z ^ 2).mod 25
+
+d p q : ℕ
+hp : (d * p ^ 2).mod 25 = 2
+hq : (d * q ^ 2).mod 25 = 2
+tag : (p.mod 25 ≤ 12) = (q.mod 25 ≤ 12)
+check : ∀ (a x y : Fin 25), (↑a * ↑x ^ 2).mod 25 = 2 → (↑a * ↑y ^ 2).mod 25 = 2 → (↑x ≤ 12) = (↑y ≤ 12) → x = y
+a : Fin 25 := ⟨d.mod 25, ⋯⟩
+x : Fin 25 := ⟨p.mod 25, ⋯⟩
+y : Fin 25 := ⟨q.mod 25, ⋯⟩
+z : ℕ
+⊢ (d.mod 25 * z.mod 25 ^ 2).mod 25 = (d * z ^ 2).mod 25
+CandidatePrimeSum848.lean:1487:39: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  0 ≤ a ≤ 1
+where
+ a := ↑((d * p ^ 2).mod 5)
+CandidatePrimeSum848.lean:1494:8: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  d * ?b % ?n
+in the target expression
+  (d.mod 5 * p.mod 5 ^ 2).mod 5 = (d * p ^ 2).mod 5
+
+d p : ℕ
+h : (d * p ^ 2).mod 25 = 2
+e : (d * p ^ 2).mod 5 = 2
+a : Fin 5 := ⟨d.mod 5, ⋯⟩
+x : Fin 5 := ⟨p.mod 5, ⋯⟩
+finite : ∀ (a x : Fin 5), (↑a * ↑x ^ 2).mod 5 = 2 → ↑a = 2 ∨ ↑a = 3
+⊢ (d.mod 5 * p.mod 5 ^ 2).mod 5 = (d * p ^ 2).mod 5
+CandidatePrimeSum848.lean:1523:23: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+CandidatePrimeSum848.lean:1564:8: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  i ≥ 0
+  f ≥ 1
+  e ≥ 0
+  0 ≤ c ≤ 1
+  a ≥ 1
+where
+ a := ↑b
+ c := ↑(d y)
+ e := ↑b * ↑x
+ f := ↑(d x) * ↑(p y) ^ 2
+ i := ↑((↑b).gcd (↑(p y) - ↑(r (d x))))
+CandidatePrimeSum848.lean:1600:8: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  d * ?b % ?n
+in the target expression
+  (d.mod q * p.mod q ^ 2).mod q = (d * p ^ 2).mod q
+
+q d p : ℕ
+hq : q ∈ smallPrimes
+h : (d * p ^ 2).mod q = 1
+qpos : 0 < q
+a : Fin q := ⟨d.mod q, ⋯⟩
+x : Fin q := ⟨p.mod q, ⋯⟩
+test : ∀ q ∈ smallPrimes, ∀ (a x : Fin q), (↑a * ↑x ^ 2).mod q = 1 → qr q ↑a = true
+⊢ (d.mod q * p.mod q ^ 2).mod q = (d * p ^ 2).mod q
+CandidatePrimeSum848.lean:1602:2: error: Type mismatch: After simplification, term
+  test q hq a x xx
+ has type
+  (qrBits q).testBit ((d.mod q).mod q) = true
+but is expected to have type
+  (qrBits q).testBit (d.mod q) = true
+CandidatePrimeSum848.lean:1613:11: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  (?a + ?b) % ?n
+in the target expression
+  (b * n + 1).mod q = 1
+
+case refine_2
+b n p d : ℕ
+h : d * p ^ 2 = b * n + 1
+res : (b * n + 1).mod 25 = 2
+bound : d ≤ 2304
+q : ℕ
+hq : q ∈ b.primeFactors ∩ smallPrimes
+qb : q ∈ b.primeFactors
+qs : q ∈ smallPrimes
+prime : Nat.Prime q
+dv : q ∣ b * n
+⊢ (b * n + 1).mod q = 1
+CandidatePrimeSum848.lean:1620:39: error: unsolved goals
+case «1»
+b : ℕ
+bp : 0 < b
+no5 : ¬5 ∣ b
+s : Finset ℕ := b.primeFactors ∩ smallPrimes
+t : Finset ℕ := b.primeFactors \ smallPrimes
+q : ℕ
+hq : 1 ∈ t
+prime : Nat.Prime 1
+low five small : True
+qb : Nat.Prime 1 ∧ ¬b = 0
+⊢ False
+
+case «4»
+b : ℕ
+bp : 0 < b
+no5 : ¬5 ∣ b
+s : Finset ℕ := b.primeFactors ∩ smallPrimes
+t : Finset ℕ := b.primeFactors \ smallPrimes
+q : ℕ
+hq : 4 ∈ t
+prime : Nat.Prime 4
+low five small : True
+qb : Nat.Prime 4 ∧ 4 ∣ b ∧ ¬b = 0
+⊢ False
+
+case «6»
+b : ℕ
+bp : 0 < b
+no5 : ¬5 ∣ b
+s : Finset ℕ := b.primeFactors ∩ smallPrimes
+t : Finset ℕ := b.primeFactors \ smallPrimes
+q : ℕ
+hq : 6 ∈ t
+prime : Nat.Prime 6
+low five small : True
+qb : Nat.Prime 6 ∧ 6 ∣ b ∧ ¬b = 0
+⊢ False
+
+case «8»
+b : ℕ
+bp : 0 < b
+no5 : ¬5 ∣ b
+s : Finset ℕ := b.primeFactors ∩ smallPrimes
+t : Finset ℕ := b.primeFactors \ smallPrimes
+q : ℕ
+hq : 8 ∈ t
+prime : Nat.Prime 8
+low five small : True
+qb : Nat.Prime 8 ∧ 8 ∣ b ∧ ¬b = 0
+⊢ False
+
+case «9»
+b : ℕ
+bp : 0 < b
+no5 : ¬5 ∣ b
+s : Finset ℕ := b.primeFactors ∩ smallPrimes
+t : Finset ℕ := b.primeFactors \ smallPrimes
+q : ℕ
+hq : 9 ∈ t
+prime : Nat.Prime 9
+low five small : True
+qb : Nat.Prime 9 ∧ 9 ∣ b ∧ ¬b = 0
+⊢ False
+
+case «10»
+b : ℕ
+bp : 0 < b
+no5 : ¬5 ∣ b
+s : Finset ℕ := b.primeFactors ∩ smallPrimes
+t : Finset ℕ := b.primeFactors \ smallPrimes
+q : ℕ
+hq : 10 ∈ t
+prime : Nat.Prime 10
+low five small : True
+qb : Nat.Prime 10 ∧ 10 ∣ b ∧ ¬b = 0
+⊢ False
+
+case «12»
+b : ℕ
+bp : 0 < b
+no5 : ¬5 ∣ b
+s : Finset ℕ := b.primeFactors ∩ smallPrimes
+t : Finset ℕ := b.primeFactors \ smallPrimes
+q : ℕ
+hq : 12 ∈ t
+prime : Nat.Prime 12
+low five small : True
+qb : Nat.Prime 12 ∧ 12 ∣ b ∧ ¬b = 0
+⊢ False
+
+case «14»
+b : ℕ
+bp : 0 < b
+no5 : ¬5 ∣ b
+s : Finset ℕ := b.primeFactors ∩ smallPrimes
+t : Finset ℕ := b.primeFactors \ smallPrimes
+q : ℕ
+hq : 14 ∈ t
+prime : Nat.Prime 14
+low five small : True
+qb : Nat.Prime 14 ∧ 14 ∣ b ∧ ¬b = 0
+⊢ False
+
+case «15»
+b : ℕ
+bp : 0 < b
+no5 : ¬5 ∣ b
+s : Finset ℕ := b.primeFactors ∩ smallPrimes
+t : Finset ℕ := b.primeFactors \ smallPrimes
+q : ℕ
+hq : 15 ∈ t
+prime : Nat.Prime 15
+low five small : True
+qb : Nat.Prime 15 ∧ 15 ∣ b ∧ ¬b = 0
+⊢ False
+
+case «16»
+b : ℕ
+bp : 0 < b
+no5 : ¬5 ∣ b
+s : Finset ℕ := b.primeFactors ∩ smallPrimes
+t : Finset ℕ := b.primeFactors \ smallPrimes
+q : ℕ
+hq : 16 ∈ t
+prime : Nat.Prime 16
+low five small : True
+qb : Nat.Prime 16 ∧ 16 ∣ b ∧ ¬b = 0
+⊢ False
+
+case «18»
+b : ℕ
+bp : 0 < b
+no5 : ¬5 ∣ b
+s : Finset ℕ := b.primeFactors ∩ smallPrimes
+t : Finset ℕ := b.primeFactors \ smallPrimes
+q : ℕ
+hq : 18 ∈ t
+prime : Nat.Prime 18
+low five small : True
+qb : Nat.Prime 18 ∧ 18 ∣ b ∧ ¬b = 0
+⊢ False
+
+case «20»
+b : ℕ
+bp : 0 < b
+no5 : ¬5 ∣ b
+s : Finset ℕ := b.primeFactors ∩ smallPrimes
+t : Finset ℕ := b.primeFactors \ smallPrimes
+q : ℕ
+hq : 20 ∈ t
+prime : Nat.Prime 20
+low five small : True
+qb : Nat.Prime 20 ∧ 20 ∣ b ∧ ¬b = 0
+⊢ False
+
+case «21»
+b : ℕ
+bp : 0 < b
+no5 : ¬5 ∣ b
+s : Finset ℕ := b.primeFactors ∩ smallPrimes
+t : Finset ℕ := b.primeFactors \ smallPrimes
+q : ℕ
+hq : 21 ∈ t
+prime : Nat.Prime 21
+low five small : True
+qb : Nat.Prime 21 ∧ 21 ∣ b ∧ ¬b = 0
+⊢ False
+
+case «22»
+b : ℕ
+bp : 0 < b
+no5 : ¬5 ∣ b
+s : Finset ℕ := b.primeFactors ∩ smallPrimes
+t : Finset ℕ := b.primeFactors \ smallPrimes
+q : ℕ
+hq : 22 ∈ t
+prime : Nat.Prime 22
+low five small : True
+qb : Nat.Prime 22 ∧ 22 ∣ b ∧ ¬b = 0
+⊢ False
+
+case «24»
+b : ℕ
+bp : 0 < b
+no5 : ¬5 ∣ b
+s : Finset ℕ := b.primeFactors ∩ smallPrimes
+t : Finset ℕ := b.primeFactors \ smallPrimes
+q : ℕ
+hq : 24 ∈ t
+prime : Nat.Prime 24
+low five small : True
+qb : Nat.Prime 24 ∧ 24 ∣ b ∧ ¬b = 0
+⊢ False
+
+case «25»
+b : ℕ
+bp : 0 < b
+no5 : ¬5 ∣ b
+s : Finset ℕ := b.primeFactors ∩ smallPrimes
+t : Finset ℕ := b.primeFactors \ smallPrimes
+q : ℕ
+hq : 25 ∈ t
+prime : Nat.Prime 25
+low five small : True
+qb : Nat.Prime 25 ∧ 25 ∣ b ∧ ¬b = 0
+⊢ False
+
+case «26»
+b : ℕ
+bp : 0 < b
+no5 : ¬5 ∣ b
+s : Finset ℕ := b.primeFactors ∩ smallPrimes
+t : Finset ℕ := b.primeFactors \ smallPrimes
+q : ℕ
+hq : 26 ∈ t
+prime : Nat.Prime 26
+low five small : True
+qb : Nat.Prime 26 ∧ 26 ∣ b ∧ ¬b = 0
+⊢ False
+
+case «27»
+b : ℕ
+bp : 0 < b
+no5 : ¬5 ∣ b
+s : Finset ℕ := b.primeFactors ∩ smallPrimes
+t : Finset ℕ := b.primeFactors \ smallPrimes
+q : ℕ
+hq : 27 ∈ t
+prime : Nat.Prime 27
+low five small : True
+qb : Nat.Prime 27 ∧ 27 ∣ b ∧ ¬b = 0
+⊢ False
+
+case «28»
+b : ℕ
+bp : 0 < b
+no5 : ¬5 ∣ b
+s : Finset ℕ := b.primeFactors ∩ smallPrimes
+t : Finset ℕ := b.primeFactors \ smallPrimes
+q : ℕ
+hq : 28 ∈ t
+prime : Nat.Prime 28
+low five small : True
+qb : Nat.Prime 28 ∧ 28 ∣ b ∧ ¬b = 0
+⊢ False
+CandidatePrimeSum848.lean:1628:10: warning: `Finset.prod_le_prod'` has been deprecated: Use `Finset.prod_le_prod` instead
+
+Hint: Replace the deprecated name:
+  F̵i̵n̵s̵e̵t̵.̵prod_le_prod'̵
+CandidatePrimeSum848.lean:1630:57: error: No goals to be solved
+CandidatePrimeSum848.lean:1728:18: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+CandidatePrimeSum848.lean:1844:8: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  r % 25
+in the target expression
+  n.mod 25 = r.mod 25
+
+N b r : ℕ
+big : 160000000 ≤ N
+bn : b ≤ N
+no5 : ¬5 ∣ b
+prod : (b * r + 1).mod 25 = 2
+hr : r < 25
+S : Finset ℕ := {a ∈ Icc 1 N | a.mod 25 = r ∧ ¬Squarefree (a * b + 1)}
+n : ℕ
+hn : n ∈ S
+⊢ n.mod 25 = r.mod 25
+CandidatePrimeSum848.lean:1861:81: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  ?a % ?n % ?n
+in the target expression
+  p.mod 25 = (p.mod 25).mod 25
+
+N b b' : ℕ
+big : 160000000 ≤ N
+hb : b ≤ N
+h7 : b.mod 25 = 7
+hb' : b' ≤ N
+h18 : b'.mod 25 = 18
+p r s : ℕ
+h : p.mod 25 = s
+⊢ p.mod 25 = (p.mod 25).mod 25
+CandidatePrimeSum848.lean:1862:50: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  d ≥ 0
+  c ≥ 0
+  a ≥ 160000000
+  a - c ≥ 0
+  a - 5*d ≥ 0
+where
+ a := ↑N
+ c := ↑b'
+ d := ↑b / 5
+CandidatePrimeSum848.lean:1864:51: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  e ≥ 0
+  d ≥ 0
+  c ≥ 0
+  a ≥ 160000000
+  a - c ≥ 0
+  a - 50*d ≥ 1
+  a - 5*e ≥ 0
+where
+ a := ↑N
+ c := ↑b
+ d := ↑(#({a ∈ Icc 1 N | a.mod 25 = 18 ∧ ¬Squarefree (a * b + 1)}))
+ e := ↑b' / 5
+CandidatePrimeSum848.lean:1869:4: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  g ≥ 0
+  f ≥ 0
+  e ≥ 0
+  d ≥ 0
+  c ≥ 160000000
+  c - d ≥ 0
+  c - e ≥ 0
+  c - 50*f ≥ 1
+  c - 50*g ≥ 1
+  c ≥ 0
+where
+ c := ↑N
+ d := ↑b
+ e := ↑b'
+ f := ↑(#({a ∈ Icc 1 N | a.mod 25 = 18 ∧ ¬Squarefree (a * b + 1)}))
+ g := ↑(#({a ∈ Icc 1 N | a.mod 25 = 7 ∧ ¬Squarefree (a * b' + 1)}))
+CandidatePrimeSum848.lean:1870:10: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  #({n ∈ range ?N | n % 25 = 7})
+in the target expression
+  #({a ∈ Icc 1 N | a.mod 25 = 18 ∧ ¬Squarefree (a * b + 1)}) +
+      #({a ∈ Icc 1 N | a.mod 25 = 7 ∧ ¬Squarefree (a * b' + 1)}) ≤
+    #({a ∈ range (N + 1) | a.mod 25 = 7})
+
+N b b' : ℕ
+big : 160000000 ≤ N
+hb : b ≤ N
+h7 : b.mod 25 = 7
+hb' : b' ≤ N
+h18 : b'.mod 25 = 18
+pr : ∀ {p r s : ℕ}, p.mod 25 = s → (p * r + 1).mod 25 = (s * r + 1).mod 25
+first : 50 * #({a ∈ Icc 1 N | a.mod 25 = 18 ∧ ¬Squarefree (a * b + 1)}) + 2 ≤ N + 1
+second : 50 * #({a ∈ Icc 1 N | a.mod 25 = 7 ∧ ¬Squarefree (a * b' + 1)}) + 2 ≤ N + 1
+eq : {a ∈ Icc 1 N | a.mod 25 = 7} = {a ∈ range (N + 1) | a.mod 25 = 7}
+⊢ #({a ∈ Icc 1 N | a.mod 25 = 18 ∧ ¬Squarefree (a * b + 1)}) +
+      #({a ∈ Icc 1 N | a.mod 25 = 7 ∧ ¬Squarefree (a * b' + 1)}) ≤
+    #({a ∈ range (N + 1) | a.mod 25 = 7})
+CandidatePrimeSum848.lean:2603:14: error(lean.unknownIdentifier): Unknown identifier `inclusion_exclusion_card_biUnion`
+CandidatePrimeSum848.lean:2557:48: error: unsolved goals
+N q t : ℕ
+m : ℕ → ℕ
+Rs : ℕ → Finset ℕ
+P : Finset ℕ
+hq : 0 < q
+ht : t < q
+hm : ∀ p ∈ P, 0 < m p
+hR : ∀ p ∈ P, ∀ r ∈ Rs p, r < m p
+hcopq : ∀ p ∈ P, q.Coprime (m p)
+hcop : ∀ p ∈ P, ∀ p' 

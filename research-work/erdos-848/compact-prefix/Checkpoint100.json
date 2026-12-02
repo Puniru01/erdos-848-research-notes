@@ -1,0 +1,11 @@
+{
+  "checkpoint": 100,
+  "upstream_sha256": "c114ac22ca75d9cd26614c17c0f32881bb7267786c6efeb3b2fb7a9f1b79be11",
+  "source_bytes": 21419,
+  "exit": 0,
+  "stop": null,
+  "mode": "compile",
+  "elapsed_seconds": 54.32,
+  "cpu_seconds": 23.375,
+  "peak_working_set_bytes": 1104941056
+}

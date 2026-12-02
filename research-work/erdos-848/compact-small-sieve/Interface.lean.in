@@ -1,0 +1,115 @@
+import Mathlib.Data.Int.ModEq
+import Mathlib.Data.Nat.Prime.Int
+import Mathlib.NumberTheory.LegendreSymbol.Basic
+import Mathlib.RingTheory.PrincipalIdealDomain
+import Mathlib.Tactic.IntervalCases
+import Mathlib.Tactic.Linarith
+import Mathlib.Tactic.LinearCombination
+import Mathlib.Tactic.Ring
+
+-- Portions adapted from Left to Solve (Apache-2.0), in particular PRs 65209 and 84215.
+-- Copyright 2026 Guillaume Baud and the Left to Solve contributors.
+namespace SmallSieve848
+
+__ROOTS_LEMMA__
+
+__MOD_FOUR__
+
+def GoodRoot (n r : ℕ) : Prop := 0 < r ∧ r < n * n ∧ n * n ∣ r * r + 1
+
+def entryOK (n c : ℕ) : Bool :=
+  if c < n then decide (1 < c ∧ n % c = 0)
+  else decide (0 < c ∧ c < n * n ∧ (c * c + 1) % (n * n) = 0)
+
+def rowsOK : ℕ → List ℕ → Bool
+  | _, [] => true
+  | n, c :: cs => entryOK n c && rowsOK (n + 4) cs
+
+def rowRoots : ℕ → List ℕ → List (ℕ × ℕ)
+  | _, [] => []
+  | n, c :: cs =>
+    if c < n then rowRoots (n + 4) cs else (n, c) :: rowRoots (n + 4) cs
+
+private theorem entry_root {n c : ℕ} (hp : n.Prime) (hv : entryOK n c = true) :
+    ¬ c < n ∧ GoodRoot n c := by
+  by_cases h : c < n
+  · have hc : 1 < c ∧ n % c = 0 := by simpa [entryOK, h] using hv
+    have heq := hp.eq_one_or_self_of_dvd c (Nat.dvd_of_mod_eq_zero hc.2)
+    omega
+  · have hc : 0 < c ∧ c < n * n ∧ (c * c + 1) % (n * n) = 0 := by
+      simpa [entryOK, h] using hv
+    exact ⟨h, hc.1, hc.2.1, Nat.dvd_of_mod_eq_zero hc.2.2⟩
+
+theorem rows_cover (cs : List ℕ) (start i : ℕ) (hi : i < cs.length)
+    (hOK : rowsOK start cs = true) (hp : (start + 4 * i).Prime) :
+    ∃ r, (start + 4 * i, r) ∈ rowRoots start cs ∧ GoodRoot (start + 4 * i) r := by
+  induction cs generalizing start i with
+  | nil => simp at hi
+  | cons c cs ih =>
+    have hv := Bool.and_eq_true_iff.mp hOK
+    cases i with
+    | zero =>
+      simp only [Nat.mul_zero, Nat.add_zero] at hp ⊢
+      obtain ⟨hn, hr⟩ := entry_root hp hv.1
+      exact ⟨c, by simp [rowRoots, hn], hr⟩
+    | succ i =>
+      have eq : start + 4 * (i + 1) = (start + 4) + 4 * i := by omega
+      rw [eq] at hp ⊢
+      have hi' : i < cs.length := by simpa using hi
+      obtain ⟨r, hm, hr⟩ := ih (start + 4) i hi' hv.2 hp
+      refine ⟨r, ?_, hr⟩
+      rw [rowRoots]
+      split
+      · exact hm
+      · exact List.mem_cons_of_mem _ hm
+
+def blocksOK : ℕ → List (List ℕ) → Prop
+  | _, [] => True
+  | start, cs :: rest => cs.length = 250 ∧ rowsOK start cs = true ∧ blocksOK (start + 1000) rest
+
+def rootsInBlocks : ℕ → List (List ℕ) → List (ℕ × ℕ)
+  | _, [] => []
+  | start, cs :: rest => rowRoots start cs ++ rootsInBlocks (start + 1000) rest
+
+theorem blocks_cover (bs : List (List ℕ)) (start i : ℕ) (hi : i < 250 * bs.length)
+    (hOK : blocksOK start bs) (hp : (start + 4 * i).Prime) :
+    ∃ r, (start + 4 * i, r) ∈ rootsInBlocks start bs ∧ GoodRoot (start + 4 * i) r := by
+  induction bs generalizing start i with
+  | nil => simp at hi
+  | cons cs bs ih =>
+    obtain ⟨hlen, hrows, hrest⟩ := hOK
+    by_cases low : i < 250
+    · obtain ⟨r, hm, hr⟩ := rows_cover cs start i (by simpa only [hlen] using low) hrows hp
+      exact ⟨r, List.mem_append_left _ hm, hr⟩
+    · have eq : start + 4 * i = (start + 1000) + 4 * (i - 250) := by omega
+      have hi' : i - 250 < 250 * bs.length := by simp only [List.length_cons] at hi; omega
+      rw [eq] at hp ⊢
+      obtain ⟨r, hm, hr⟩ := ih (start + 1000) (i - 250) hi' hrest hp
+      exact ⟨r, List.mem_append_right _ hm, hr⟩
+
+__DATA__
+
+def smallRoots : List (ℕ × ℕ) := rootsInBlocks 5 blocks
+
+theorem prime_has_root {p : ℕ} (hp : p.Prime) (hcap : p ≤ 100000) (hm : p % 4 = 1) :
+    ∃ r, (p, r) ∈ smallRoots ∧ GoodRoot p r := by
+  have htwo := hp.two_le
+  let i := (p - 5) / 4
+  have eq : p = 5 + 4 * i := by dsimp [i]; omega
+  have hi : i < 250 * blocks.length := by rw [blocks_length]; dsimp [i]; omega
+  rw [eq] at hp ⊢
+  exact blocks_cover blocks 5 i hi blocks_valid hp
+
+theorem small_square_covered {p v : ℕ} (hp : p.Prime) (hcap : p ≤ 100000)
+    (hd : p * p ∣ v * v + 1) :
+    ∃ r, (p, r) ∈ smallRoots ∧ (v % (p * p) = r ∨ v % (p * p) = p * p - r) := by
+  have hne : p ≠ 2 := by
+    rintro rfl
+    exact not_four_dvd_sq_add_one v hd
+  have hm := (prime_dvd_sq_add_one hp (dvd_trans (dvd_mul_left p p) hd)).resolve_left hne
+  obtain ⟨r, hr, hpos, hlt, hdiv⟩ := prime_has_root hp hcap hm
+  have hs := two_roots_mod hp hne hdiv hd
+  rw [Nat.mod_eq_of_lt hlt, Nat.mod_eq_of_lt (show p * p - r < p * p by omega)] at hs
+  exact ⟨r, hr, hs⟩
+
+end SmallSieve848

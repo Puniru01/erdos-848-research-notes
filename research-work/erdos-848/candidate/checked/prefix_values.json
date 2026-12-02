@@ -1,0 +1,612 @@
+{
+  "audit": "Python integer replay of the published checkpoints",
+  "upstream_sha256": "c114ac22ca75d9cd26614c17c0f32881bb7267786c6efeb3b2fb7a9f1b79be11",
+  "verifier_sha256": "2fb3948fca3d24643529bb4610e7e1dbdc9e4a97f80931c7d73a11f3045b9b85",
+  "prime_products_match": true,
+  "initial_state_at": 25,
+  "matched_checkpoints": 100,
+  "seconds": 308.29,
+  "cpu_seconds": 158.27,
+  "checkpoints": [
+    {
+      "step": 1,
+      "lo": 26,
+      "hi": 50000,
+      "classes_saved": 24
+    },
+    {
+      "step": 2,
+      "lo": 50001,
+      "hi": 100000,
+      "classes_saved": 24
+    },
+    {
+      "step": 3,
+      "lo": 100001,
+      "hi": 150000,
+      "classes_saved": 24
+    },
+    {
+      "step": 4,
+      "lo": 150001,
+      "hi": 200000,
+      "classes_saved": 24
+    },
+    {
+      "step": 5,
+      "lo": 200001,
+      "hi": 250000,
+      "classes_saved": 24
+    },
+    {
+      "step": 6,
+      "lo": 250001,
+      "hi": 300000,
+      "classes_saved": 24
+    },
+    {
+      "step": 7,
+      "lo": 300001,
+      "hi": 350000,
+      "classes_saved": 24
+    },
+    {
+      "step": 8,
+      "lo": 350001,
+      "hi": 400000,
+      "classes_saved": 24
+    },
+    {
+      "step": 9,
+      "lo": 400001,
+      "hi": 450000,
+      "classes_saved": 24
+    },
+    {
+      "step": 10,
+      "lo": 450001,
+      "hi": 500000,
+      "classes_saved": 24
+    },
+    {
+      "step": 11,
+      "lo": 500001,
+      "hi": 550000,
+      "classes_saved": 24
+    },
+    {
+      "step": 12,
+      "lo": 550001,
+      "hi": 600000,
+      "classes_saved": 24
+    },
+    {
+      "step": 13,
+      "lo": 600001,
+      "hi": 650000,
+      "classes_saved": 24
+    },
+    {
+      "step": 14,
+      "lo": 650001,
+      "hi": 700000,
+      "classes_saved": 24
+    },
+    {
+      "step": 15,
+      "lo": 700001,
+      "hi": 750000,
+      "classes_saved": 24
+    },
+    {
+      "step": 16,
+      "lo": 750001,
+      "hi": 800000,
+      "classes_saved": 24
+    },
+    {
+      "step": 17,
+      "lo": 800001,
+      "hi": 850000,
+      "classes_saved": 24
+    },
+    {
+      "step": 18,
+      "lo": 850001,
+      "hi": 900000,
+      "classes_saved": 24
+    },
+    {
+      "step": 19,
+      "lo": 900001,
+      "hi": 950000,
+      "classes_saved": 24
+    },
+    {
+      "step": 20,
+      "lo": 950001,
+      "hi": 1000000,
+      "classes_saved": 24
+    },
+    {
+      "step": 21,
+      "lo": 1000001,
+      "hi": 1050000,
+      "classes_saved": 24
+    },
+    {
+      "step": 22,
+      "lo": 1050001,
+      "hi": 1100000,
+      "classes_saved": 24
+    },
+    {
+      "step": 23,
+      "lo": 1100001,
+      "hi": 1150000,
+      "classes_saved": 24
+    },
+    {
+      "step": 24,
+      "lo": 1150001,
+      "hi": 1200000,
+      "classes_saved": 24
+    },
+    {
+      "step": 25,
+      "lo": 1200001,
+      "hi": 1250000,
+      "classes_saved": 24
+    },
+    {
+      "step": 26,
+      "lo": 1250001,
+      "hi": 1300000,
+      "classes_saved": 24
+    },
+    {
+      "step": 27,
+      "lo": 1300001,
+      "hi": 1350000,
+      "classes_saved": 24
+    },
+    {
+      "step": 28,
+      "lo": 1350001,
+      "hi": 1400000,
+      "classes_saved": 24
+    },
+    {
+      "step": 29,
+      "lo": 1400001,
+      "hi": 1450000,
+      "classes_saved": 24
+    },
+    {
+      "step": 30,
+      "lo": 1450001,
+      "hi": 1500000,
+      "classes_saved": 24
+    },
+    {
+      "step": 31,
+      "lo": 1500001,
+      "hi": 1550000,
+      "classes_saved": 24
+    },
+    {
+      "step": 32,
+      "lo": 1550001,
+      "hi": 1600000,
+      "classes_saved": 24
+    },
+    {
+      "step": 33,
+      "lo": 1600001,
+      "hi": 1650000,
+      "classes_saved": 24
+    },
+    {
+      "step": 34,
+      "lo": 1650001,
+      "hi": 1700000,
+      "classes_saved": 24
+    },
+    {
+      "step": 35,
+      "lo": 1700001,
+      "hi": 1750000,
+      "classes_saved": 24
+    },
+    {
+      "step": 36,
+      "lo": 1750001,
+      "hi": 1800000,
+      "classes_saved": 24
+    },
+    {
+      "step": 37,
+      "lo": 1800001,
+      "hi": 1850000,
+      "classes_saved": 24
+    },
+    {
+      "step": 38,
+      "lo": 1850001,
+      "hi": 1900000,
+      "classes_saved": 24
+    },
+    {
+      "step": 39,
+      "lo": 1900001,
+      "hi": 1950000,
+      "classes_saved": 24
+    },
+    {
+      "step": 40,
+      "lo": 1950001,
+      "hi": 2000000,
+      "classes_saved": 24
+    },
+    {
+      "step": 41,
+      "lo": 2000001,
+      "hi": 2050000,
+      "classes_saved": 24
+    },
+    {
+      "step": 42,
+      "lo": 2050001,
+      "hi": 2100000,
+      "classes_saved": 24
+    },
+    {
+      "step": 43,
+      "lo": 2100001,
+      "hi": 2150000,
+      "classes_saved": 24
+    },
+    {
+      "step": 44,
+      "lo": 2150001,
+      "hi": 2200000,
+      "classes_saved": 24
+    },
+    {
+      "step": 45,
+      "lo": 2200001,
+      "hi": 2250000,
+      "classes_saved": 24
+    },
+    {
+      "step": 46,
+      "lo": 2250001,
+      "hi": 2300000,
+      "classes_saved": 24
+    },
+    {
+      "step": 47,
+      "lo": 2300001,
+      "hi": 2350000,
+      "classes_saved": 24
+    },
+    {
+      "step": 48,
+      "lo": 2350001,
+      "hi": 2400000,
+      "classes_saved": 24
+    },
+    {
+      "step": 49,
+      "lo": 2400001,
+      "hi": 2450000,
+      "classes_saved": 24
+    },
+    {
+      "step": 50,
+      "lo": 2450001,
+      "hi": 2500000,
+      "classes_saved": 24
+    },
+    {
+      "step": 51,
+      "lo": 2500001,
+      "hi": 2550000,
+      "classes_saved": 24
+    },
+    {
+      "step": 52,
+      "lo": 2550001,
+      "hi": 2600000,
+      "classes_saved": 24
+    },
+    {
+      "step": 53,
+      "lo": 2600001,
+      "hi": 2650000,
+      "classes_saved": 24
+    },
+    {
+      "step": 54,
+      "lo": 2650001,
+      "hi": 2700000,
+      "classes_saved": 24
+    },
+    {
+      "step": 55,
+      "lo": 2700001,
+      "hi": 2750000,
+      "classes_saved": 24
+    },
+    {
+      "step": 56,
+      "lo": 2750001,
+      "hi": 2800000,
+      "classes_saved": 24
+    },
+    {
+      "step": 57,
+      "lo": 2800001,
+      "hi": 2850000,
+      "classes_saved": 24
+    },
+    {
+      "step": 58,
+      "lo": 2850001,
+      "hi": 2900000,
+      "classes_saved": 24
+    },
+    {
+      "step": 59,
+      "lo": 2900001,
+      "hi": 2950000,
+      "classes_saved": 24
+    },
+    {
+      "step": 60,
+      "lo": 2950001,
+      "hi": 3000000,
+      "classes_saved": 24
+    },
+    {
+      "step": 61,
+      "lo": 3000001,
+      "hi": 3050000,
+      "classes_saved": 24
+    },
+    {
+      "step": 62,
+      "lo": 3050001,
+      "hi": 3100000,
+      "classes_saved": 24
+    },
+    {
+      "step": 63,
+      "lo": 3100001,
+      "hi": 3150000,
+      "classes_saved": 24
+    },
+    {
+      "step": 64,
+      "lo": 3150001,
+      "hi": 3200000,
+      "classes_saved": 24
+    },
+    {
+      "step": 65,
+      "lo": 3200001,
+      "hi": 3250000,
+      "classes_saved": 24
+    },
+    {
+      "step": 66,
+      "lo": 3250001,
+      "hi": 3300000,
+      "classes_saved": 24
+    },
+    {
+      "step": 67,
+      "lo": 3300001,
+      "hi": 3350000,
+      "classes_saved": 24
+    },
+    {
+      "step": 68,
+      "lo": 3350001,
+      "hi": 3400000,
+      "classes_saved": 24
+    },
+    {
+      "step": 69,
+      "lo": 3400001,
+      "hi": 3450000,
+      "classes_saved": 24
+    },
+    {
+      "step": 70,
+      "lo": 3450001,
+      "hi": 3500000,
+      "classes_saved": 24
+    },
+    {
+      "step": 71,
+      "lo": 3500001,
+      "hi": 3550000,
+      "classes_saved": 24
+    },
+    {
+      "step": 72,
+      "lo": 3550001,
+      "hi": 3600000,
+      "classes_saved": 24
+    },
+    {
+      "step": 73,
+      "lo": 3600001,
+      "hi": 3650000,
+      "classes_saved": 24
+    },
+    {
+      "step": 74,
+      "lo": 3650001,
+      "hi": 3700000,
+      "classes_saved": 24
+    },
+    {
+      "step": 75,
+      "lo": 3700001,
+      "hi": 3750000,
+      "classes_saved": 24
+    },
+    {
+      "step": 76,
+      "lo": 3750001,
+      "hi": 3800000,
+      "classes_saved": 24
+    },
+    {
+      "step": 77,
+      "lo": 3800001,
+      "hi": 3850000,
+      "classes_saved": 24
+    },
+    {
+      "step": 78,
+      "lo": 3850001,
+      "hi": 3900000,
+      "classes_saved": 24
+    },
+    {
+      "step": 79,
+      "lo": 3900001,
+      "hi": 3950000,
+      "classes_saved": 24
+    },
+    {
+      "step": 80,
+      "lo": 3950001,
+      "hi": 4000000,
+      "classes_saved": 24
+    },
+    {
+      "step": 81,
+      "lo": 4000001,
+      "hi": 4050000,
+      "classes_saved": 24
+    },
+    {
+      "step": 82,
+      "lo": 4050001,
+      "hi": 4100000,
+      "classes_saved": 24
+    },
+    {
+      "step": 83,
+      "lo": 4100001,
+      "hi": 4150000,
+      "classes_saved": 24
+    },
+    {
+      "step": 84,
+      "lo": 4150001,
+      "hi": 4200000,
+      "classes_saved": 24
+    },
+    {
+      "step": 85,
+      "lo": 4200001,
+      "hi": 4250000,
+      "classes_saved": 24
+    },
+    {
+      "step": 86,
+      "lo": 4250001,
+      "hi": 4300000,
+      "classes_saved": 24
+    },
+    {
+      "step": 87,
+      "lo": 4300001,
+      "hi": 4350000,
+      "classes_saved": 24
+    },
+    {
+      "step": 88,
+      "lo": 4350001,
+      "hi": 4400000,
+      "classes_saved": 24
+    },
+    {
+      "step": 89,
+      "lo": 4400001,
+      "hi": 4450000,
+      "classes_saved": 24
+    },
+    {
+      "step": 90,
+      "lo": 4450001,
+      "hi": 4500000,
+      "classes_saved": 24
+    },
+    {
+      "step": 91,
+      "lo": 4500001,
+      "hi": 4550000,
+      "classes_saved": 24
+    },
+    {
+      "step": 92,
+      "lo": 4550001,
+      "hi": 4600000,
+      "classes_saved": 24
+    },
+    {
+      "step": 93,
+      "lo": 4600001,
+      "hi": 4650000,
+      "classes_saved": 24
+    },
+    {
+      "step": 94,
+      "lo": 4650001,
+      "hi": 4700000,
+      "classes_saved": 24
+    },
+    {
+      "step": 95,
+      "lo": 4700001,
+      "hi": 4750000,
+      "classes_saved": 24
+    },
+    {
+      "step": 96,
+      "lo": 4750001,
+      "hi": 4800000,
+      "classes_saved": 24
+    },
+    {
+      "step": 97,
+      "lo": 4800001,
+      "hi": 4850000,
+      "classes_saved": 24
+    },
+    {
+      "step": 98,
+      "lo": 4850001,
+      "hi": 4900000,
+      "classes_saved": 24
+    },
+    {
+      "step": 99,
+      "lo": 4900001,
+      "hi": 4950000,
+      "classes_saved": 24
+    },
+    {
+      "step": 100,
+      "lo": 4950001,
+      "hi": 5000000,
+      "classes_saved": 24
+    }
+  ]
+}

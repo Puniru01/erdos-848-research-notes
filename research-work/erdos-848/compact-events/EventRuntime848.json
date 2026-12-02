@@ -1,0 +1,11 @@
+{
+  "module": "EventRuntime848",
+  "lean": "4.36.0",
+  "source_sha256": "6b5fad94853c694e4c07d59d5c1e0a7d07f15626a65d0158d566001cec99fe91",
+  "compile": {
+    "exit": 0,
+    "seconds": 12.06,
+    "cpu_seconds": 2.781,
+    "peak_working_set_bytes": 286019584
+  }
+}

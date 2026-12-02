@@ -1,0 +1,17 @@
+{
+  "module": "EventCheckpoint050",
+  "lean": "4.36.0",
+  "source_sha256": "fdd3c51512c945fb3a3ed0e363f093a0d3f96631d8e525a307a212fba0b95201",
+  "compile": {
+    "exit": 0,
+    "seconds": 18.82,
+    "cpu_seconds": 11.219,
+    "peak_working_set_bytes": 740544512
+  },
+  "replay": {
+    "exit": 0,
+    "seconds": 29.66,
+    "cpu_seconds": 14.75,
+    "peak_working_set_bytes": 648622080
+  }
+}

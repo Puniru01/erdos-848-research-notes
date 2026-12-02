@@ -1,0 +1,21 @@
+{
+  "checked_at": "2026-12-03T00:05:37+08:00",
+  "task": "L-erdos-p848",
+  "stage": "answer_review",
+  "issue": "https://github.com/CGandGameEngineLearner/goldbach-proofs/issues/7497",
+  "issue_created_at": "2026-12-02T16:03:52Z",
+  "issue_state": "open",
+  "proposer": "Puniru01",
+  "local_body_matches_published": true,
+  "checkout_commit": "75bba674b033c137d28ba2f7b2fb7d48b64d3bee",
+  "lean_version": "Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "mathlib_revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "lean_source": "ReferenceClass.lean",
+  "lean_source_sha256": "e7958c1b33f2559c31794801ff8dce764b0e9afad5fca46583ff02d2f78ecd9b",
+  "compile_exit": 0,
+  "axioms": [
+    "'Erdos848Answer.referenceClass_admissible' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Erdos848Answer.proposed_target_of_upper_bound' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  ],
+  "upper_bound_replayed_locally": false
+}

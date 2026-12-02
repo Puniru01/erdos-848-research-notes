@@ -1,0 +1,127 @@
+High3Port848.lean:887:37: warning: Unused tactic linter: `push_cast` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+High3Port848.lean:1146:62: error: failed to synthesize
+  Decidable (∀ p < 200, Nat.Prime p → p ≠ 2 → p ∈ OP)
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+High3Port848.lean:1228:6: warning: `Finset.prod_le_prod_of_subset_of_one_le'` has been deprecated: Use `Finset.prod_le_prod_of_subset_of_one_le` instead
+
+Hint: Replace the deprecated name:
+  prod_le_prod_of_subset_of_one_le'̵
+High3Port848.lean:1581:34: warning: Variable name `hk` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hk
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+High3Port848.lean:1612:64: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+High3Port848.lean:1612:68: warning: Unused tactic linter: `norm_num` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+High3Port848.lean:1612:68: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+High3Port848.lean:1861:4: error: failed to synthesize
+  MulLeftMono ℝ
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+High3Port848.lean:1873:4: error: failed to synthesize
+  MulLeftMono ℝ
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+High3Port848.lean:2109:6: error: failed to synthesize
+  MulLeftMono ℝ
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+High3Port848.lean:2121:4: error: failed to synthesize
+  MulLeftMono ℝ
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+High3Port848.lean:2140:2: error: failed to synthesize
+  MulLeftMono ℝ
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+High3Port848.lean:2467:12: warning: `Finset.prod_le_prod_of_subset_of_one_le'` has been deprecated: Use `Finset.prod_le_prod_of_subset_of_one_le` instead
+
+Hint: Replace the deprecated name:
+  prod_le_prod_of_subset_of_one_le'̵
+High3Port848.lean:3129:10: warning: `cond_false` has been deprecated: Use `Bool.cond_false` instead
+
+Hint: Replace the deprecated name:
+  B̲o̲o̲l̲.̲cond_false
+High3Port848.lean:3133:10: warning: `cond_true` has been deprecated: Use `Bool.cond_true` instead
+
+Hint: Replace the deprecated name:
+  B̲o̲o̲l̲.̲cond_true
+High3Port848.lean:3300:20: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+High3Port848.lean:3309:10: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+High3Port848.lean:3337:10: warning: This simp argument is unused:
+  S4
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [mul_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+High3Port848.lean:3907:6: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+High3Port848.lean:3907:17: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+High3Port848.lean:4016:2: warning: Unused tactic linter: `push_cast at this` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+High3Port848.lean:4192:59: warning: `cond_true` has been deprecated: Use `Bool.cond_true` instead
+
+Hint: Replace the deprecated name:
+  B̲o̲o̲l̲.̲cond_true
+High3Port848.lean:4197:12: warning: `cond_false` has been deprecated: Use `Bool.cond_false` instead
+
+Hint: Replace the deprecated name:
+  B̲o̲o̲l̲.̲cond_false
+High3Port848.lean:4283:18: warning: `cond_false` has been deprecated: Use `Bool.cond_false` instead
+
+Hint: Replace the deprecated name:
+  B̲o̲o̲l̲.̲cond_false
+High3Port848.lean:4283:30: warning: `cond_false` has been deprecated: Use `Bool.cond_false` instead
+
+Hint: Replace the deprecated name:
+  B̲o̲o̲l̲.̲cond_false
+High3Port848.lean:4354:10: warning: `Finset.prod_le_prod'` has been deprecated: Use `Finset.prod_le_prod` instead
+
+Hint: Replace the deprecated name:
+  F̵i̵n̵s̵e̵t̵.̵prod_le_prod'̵
+High3Port848.lean:4361:10: warning: `Finset.prod_le_prod'` has been deprecated: Use `Finset.prod_le_prod` instead
+
+Hint: Replace the deprecated name:
+  F̵i̵n̵s̵e̵t̵.̵prod_le_prod'̵
+High3Port848.lean:4531:28: error: maximum recursion depth has been reached
+use `set_option maxRecDepth <num>` to increase limit
+use `set_option diagnostics true` to get diagnostic information
+High3Port848.lean:4534:51: error: maximum recursion depth has been reached
+use `set_option maxRecDepth <num>` to increase limit
+use `set_option diagnostics true` to get diagnostic information
+High3Port848.lean:4538:4: error: maximum recursion depth has been reached
+use `set_option maxRecDepth <num>` to increase limit
+use `set_option diagnostics true` to get diagnostic information
+High3Port848.lean:4577:2: warning: Unused tactic linter: `push_cast at this` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+High3Port848.lean:4614:2: warning: Unused tactic linter: `push_cast` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+High3Port848.lean:4636:2: warning: Unused tactic linter: `push_cast at e6` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'High3848.OMA.solution' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

@@ -1,0 +1,1 @@
+'MaskCheckpoint848.check50' depends on axioms: [propext, Quot.sound]

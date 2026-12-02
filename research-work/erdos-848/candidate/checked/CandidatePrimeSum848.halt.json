@@ -1,0 +1,24 @@
+{
+  "sha256": "6bf6880efa6405ffe280897d9ea734ae297db59a9fe639b2459aa2ed6f5f1e2d",
+  "halted_utc": "2026-12-02T18:16:38.210716+00:00",
+  "reason": "Port errors already reported; stopped this compile to repair source and release memory",
+  "diagnostic_lines": [
+    852,
+    1481,
+    1487,
+    1494,
+    1564,
+    1600,
+    1602,
+    1613,
+    1620,
+    1630,
+    1844,
+    1861,
+    1862,
+    1864,
+    1869,
+    1870,
+    2557
+  ]
+}

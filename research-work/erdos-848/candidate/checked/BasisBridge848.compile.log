@@ -1,0 +1,173 @@
+BasisBridge848.lean:245:20: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+BasisBridge848.lean:278:8: warning: Unused tactic linter: `exact (repr hb').1.mpr h7` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+BasisBridge848.lean:279:8: warning: Unused tactic linter: `exact ⟨fun h => hs.1 ((repr hb).1.mp h), fun h => hs.2 ((repr hb).2.1.mp h)⟩` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+BasisBridge848.lean:280:8: warning: Unused tactic linter: `exact
+  ⟨fun h => hs'.1 ((repr hb').1.mp h), fun h => hs'.2 ((repr hb').2.1.mp h)⟩` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+BasisBridge848.lean:281:8: warning: Unused tactic linter: `exact (repr hb).2.2.1.trans he` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+BasisBridge848.lean:282:8: warning: Unused tactic linter: `exact (repr hb).2.2.2.trans he` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+BasisBridge848.lean:283:8: warning: Unused tactic linter: `exact (repr hb').2.2.1.trans he'` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+BasisBridge848.lean:284:8: warning: Unused tactic linter: `exact (repr hb').2.2.2.trans he'` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+BasisBridge848.lean:285:8: warning: Unused tactic linter: `exact hr` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+BasisBridge848.lean:292:8: warning: Unused tactic linter: `exact
+  ⟨subW (repFacts hb').1, compat _ (repFacts hb').1 _ (repFacts hb').1⟩` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+BasisBridge848.lean:293:8: warning: Unused tactic linter: `exact (repr hb).1.mpr h7` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+BasisBridge848.lean:294:8: warning: Unused tactic linter: `exact (repr hb').2.1.mpr h18` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+BasisBridge848.lean:295:8: warning: Unused tactic linter: `exact (repr hb').1.mpr h7` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+BasisBridge848.lean:297:8: warning: Unused tactic linter: `exact
+  ⟨fun h => hs'.1 ((repr hb').1.mp h), fun h => hs'.2 ((repr hb').2.1.mp h)⟩` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+BasisBridge848.lean:298:8: warning: Unused tactic linter: `exact (repr hb).2.2.1.trans he` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+BasisBridge848.lean:300:8: warning: Unused tactic linter: `exact (repr hb').2.2.1.trans he'` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+BasisBridge848.lean:301:8: warning: Unused tactic linter: `exact (repr hb').2.2.2.trans he'` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+BasisBridge848.lean:302:8: warning: Unused tactic linter: `exact hr` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+BasisBridge848.lean:312:8: warning: Unused tactic linter: `exact (repr hb).1.mpr h7` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+BasisBridge848.lean:313:8: warning: Unused tactic linter: `exact (repr hb').2.1.mpr h18` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+BasisBridge848.lean:314:8: warning: Unused tactic linter: `exact (repr hb').1.mpr h7` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+BasisBridge848.lean:318:8: warning: Unused tactic linter: `exact (repr hb).2.2.2.trans he` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+BasisBridge848.lean:320:8: warning: Unused tactic linter: `exact (repr hb').2.2.2.trans he'` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+BasisBridge848.lean:321:8: warning: Unused tactic linter: `exact hr` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+BasisBridge848.lean:330:8: warning: Unused tactic linter: `exact
+  ⟨subW (repFacts hb').1, compat _ (repFacts hb').1 _ (repFacts hb').1⟩` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+BasisBridge848.lean:331:8: warning: Unused tactic linter: `exact (repr hb).1.mpr h7` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+BasisBridge848.lean:332:8: warning: Unused tactic linter: `exact (repr hb').2.1.mpr h18` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+BasisBridge848.lean:333:8: warning: Unused tactic linter: `exact (repr hb').1.mpr h7` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+BasisBridge848.lean:335:8: warning: Unused tactic linter: `exact
+  ⟨fun h => hs'.1 ((repr hb').1.mp h), fun h => hs'.2 ((repr hb').2.1.mp h)⟩` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+BasisBridge848.lean:337:8: warning: Unused tactic linter: `exact (repr hb).2.2.2.trans he` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+BasisBridge848.lean:338:8: warning: Unused tactic linter: `exact (repr hb').2.2.1.trans he'` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+BasisBridge848.lean:339:8: warning: Unused tactic linter: `exact (repr hb').2.2.2.trans he'` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+BasisBridge848.lean:352:8: warning: Unused tactic linter: `exact (repr hb).1.mpr h7` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+BasisBridge848.lean:353:8: warning: Unused tactic linter: `exact (repr hb').2.1.mpr h18` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+BasisBridge848.lean:356:8: warning: Unused tactic linter: `exact
+  ⟨fun h => hs'.1 ((repr hb').1.mp h), fun h => hs'.2 ((repr hb').2.1.mp h)⟩` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+BasisBridge848.lean:358:8: warning: Unused tactic linter: `exact (repr hb).2.2.2.trans he` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+BasisBridge848.lean:359:8: warning: Unused tactic linter: `exact (repr hb').2.2.1.trans he'` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+BasisBridge848.lean:373:8: warning: Unused tactic linter: `exact (repr hb).1.mpr h7` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+BasisBridge848.lean:375:8: warning: Unused tactic linter: `exact (repr hb').1.mpr h7` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+BasisBridge848.lean:377:8: warning: Unused tactic linter: `exact
+  ⟨fun h => hs'.1 ((repr hb').1.mp h), fun h => hs'.2 ((repr hb').2.1.mp h)⟩` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+BasisBridge848.lean:379:8: warning: Unused tactic linter: `exact (repr hb).2.2.2.trans he` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+BasisBridge848.lean:380:8: warning: Unused tactic linter: `exact (repr hb').2.2.1.trans he'` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+BasisBridge848.lean:278:8: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+BasisBridge848.lean:279:8: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+BasisBridge848.lean:280:8: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+BasisBridge848.lean:281:8: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+BasisBridge848.lean:282:8: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+BasisBridge848.lean:283:8: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+BasisBridge848.lean:284:8: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+BasisBridge848.lean:285:8: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+BasisBridge848.lean:300:8: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+BasisBridge848.lean:301:8: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+BasisBridge848.lean:302:8: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+BasisBridge848.lean:320:8: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+BasisBridge848.lean:321:8: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`

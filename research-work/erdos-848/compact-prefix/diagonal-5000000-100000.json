@@ -1,0 +1,19 @@
+{
+  "limit": 5000000,
+  "cutoff": 100000,
+  "small_primes": 4783,
+  "small_marks": 538156,
+  "max_k": 2499,
+  "farey_paths": 1225,
+  "farey_steps": 79000,
+  "large_hits": 18,
+  "new_from_large": 2,
+  "bad": 525808,
+  "sieve_seconds": 0.2401,
+  "max_root_bits": 34,
+  "sum_root_bitlengths": 133549,
+  "byte_mask_sha256": "14ae960529bae0094089220699f9efda1c927c1640748cdaf96c9f7f083a24ce",
+  "h1_bad_missing": 0,
+  "sieve_only": 0,
+  "compare_seconds": 217.187
+}

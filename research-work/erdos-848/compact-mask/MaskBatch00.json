@@ -1,0 +1,17 @@
+{
+  "module": "MaskBatch00",
+  "lean": "4.36.0",
+  "source_sha256": "66dc0a7be804718c659197c6ced791c9055ab33cad2404e186a8e9a8bdd45cad",
+  "compile": {
+    "exit": 0,
+    "seconds": 129.11,
+    "cpu_seconds": 99.688,
+    "peak_working_set_bytes": 899788800
+  },
+  "replay": {
+    "exit": 0,
+    "seconds": 118.21,
+    "cpu_seconds": 98.312,
+    "peak_working_set_bytes": 880250880
+  }
+}

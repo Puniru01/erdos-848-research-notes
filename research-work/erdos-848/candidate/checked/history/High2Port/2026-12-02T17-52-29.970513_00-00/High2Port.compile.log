@@ -1,0 +1,49 @@
+High2Port.lean:74:22: warning: `Finset.prod_le_prod'` has been deprecated: Use `Finset.prod_le_prod` instead
+
+Hint: Replace the deprecated name:
+  prod_le_prod'̵
+High2Port.lean:73:36: warning: exponent 2048 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+High2Port.lean:76:12: warning: `Finset.prod_le_prod_of_subset_of_one_le'` has been deprecated: Use `Finset.prod_le_prod_of_subset_of_one_le` instead
+
+Hint: Replace the deprecated name:
+  prod_le_prod_of_subset_of_one_le'̵
+High2Port.lean:103:15: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+High2Port.lean:116:65: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+High2Port.lean:207:56: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  a.mod 25
+in the target expression
+  ¬(a % 25 * (b % 25) % 25 + 1 % 25) % 25 = 0
+
+N : ℕ
+hN : 2 ^ 2300 ≤ N
+b b' : ℕ
+hb : b ∈ Icc 1 N ∧ ¬Squarefree (b * b + 1)
+h7 : b % 25 = 7
+hb' : b' ∈ Icc 1 N ∧ ¬Squarefree (b' * b' + 1)
+h18 : b' % 25 = 18
+a : ℕ
+ha : a.mod 25 = 18
+⊢ ¬(a % 25 * (b % 25) % 25 + 1 % 25) % 25 = 0
+High2Port.lean:209:56: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  a.mod 25
+in the target expression
+  ¬(a % 25 * (b' % 25) % 25 + 1 % 25) % 25 = 0
+
+N : ℕ
+hN : 2 ^ 2300 ≤ N
+b b' : ℕ
+hb : b ∈ Icc 1 N ∧ ¬Squarefree (b * b + 1)
+h7 : b % 25 = 7
+hb' : b' ∈ Icc 1 N ∧ ¬Squarefree (b' * b' + 1)
+h18 : b' % 25 = 18
+h1 : ↑(#({a ∈ Icc 1 N | a.mod 25 = 18 ∧ ¬Squarefree (a * b + 1)})) ≤ ↑N / 25 * (47 / 100) + ↑N / 1000
+a : ℕ
+ha : a.mod 25 = 7
+⊢ ¬(a % 25 * (b' % 25) % 25 + 1 % 25) % 25 = 0
+'OMA.solution' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

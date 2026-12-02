@@ -1,0 +1,11 @@
+{
+  "module": "MaskCheckData848",
+  "lean": "4.36.0",
+  "source_sha256": "c3eef254649a5b6d093893c75cbbbb7a2977c79336602c143d87a07a2ede4435",
+  "compile": {
+    "exit": 0,
+    "seconds": 14.09,
+    "cpu_seconds": 11.375,
+    "peak_working_set_bytes": 434651136
+  }
+}

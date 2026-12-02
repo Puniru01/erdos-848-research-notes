@@ -1,0 +1,17 @@
+{
+  "module": "Segment848",
+  "lean": "4.36.0",
+  "source_sha256": "0ac3f959ebcf7212cd445667b22336d574d8c7b82fca8efb87e2c908a20745b6",
+  "compile": {
+    "exit": 0,
+    "seconds": 17.68,
+    "cpu_seconds": 8.422,
+    "peak_working_set_bytes": 570089472
+  },
+  "replay": {
+    "exit": 0,
+    "seconds": 37.34,
+    "cpu_seconds": 13.391,
+    "peak_working_set_bytes": 452546560
+  }
+}

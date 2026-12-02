@@ -1,0 +1,7 @@
+Checkpoint050Steps200Rfl.lean:143:47: error: Type mismatch
+  Eq.refl W50
+has type
+  W50 = W50
+but is expected to have type
+  run25 W49 2450000 200 = W50
+'PrefixCheckpoint.chk50' depends on axioms: [propext, sorryAx]

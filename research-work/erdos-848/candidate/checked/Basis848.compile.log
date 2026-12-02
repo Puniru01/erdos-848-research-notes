@@ -1,0 +1,432 @@
+Basis848.lean:243:20: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+Basis848.lean:248:24: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  i ≥ 0
+  0 ≤ i - 25*j ≤ 6
+  g ≥ 0
+  0 ≤ g - 25*h ≤ 17
+  0 ≤ f ≤ 6
+  c ≥ 0
+  c - 4*e ≥ 0
+  -7 ≤ 25*c - 4*d ≤ -4
+  -7 ≤ 25*c - 4*d ≤ -4
+  0 ≤ b ≤ 12
+  a ≥ 160000000
+where
+ a := ↑N
+ b := ↑(#W)
+ c := ↑x / 25
+ d := ↑x / 4
+ e := Lean.Omega.bmod_div_term 5 [0, 0, 0, 5, 0, -5, 0, 0, 4]
+  (Lean.Omega.Coeffs.ofList
+    [↑N, ↑(#W), ↑(rep x), ↑(rep x) / 25, ↑x, ↑x / 25, ↑(rep x) / 4, ↑x / 4,
+      Lean.Omega.bmod_div_term 5 [0, 0, 0, 25, 0, -25, -4, 4]
+        (Lean.Omega.Coeffs.ofList [↑N, ↑(#W), ↑(rep x), ↑(rep x) / 25, ↑x, ↑x / 25, ↑(rep x) / 4, ↑x / 4])])
+ f := ↑(x.mod 25)
+ g := ↑_mixed18.choose
+ h := ↑_mixed18.choose / 25
+ i := ↑_mixed7.choose
+ j := ↑_mixed7.choose / 25
+Basis848.lean:248:24: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  i ≥ 0
+  0 ≤ i - 25*j ≤ 6
+  g ≥ 0
+  0 ≤ g - 25*h ≤ 17
+  0 ≤ f ≤ 6
+  c ≥ 0
+  c - 4*e ≥ 0
+  -18 ≤ 25*c - 4*d ≤ -15
+  -18 ≤ 25*c - 4*d ≤ -15
+  0 ≤ b ≤ 12
+  a ≥ 160000000
+where
+ a := ↑N
+ b := ↑(#W)
+ c := ↑x / 25
+ d := ↑x / 4
+ e := Lean.Omega.bmod_div_term 5 [0, 0, 0, 5, 0, -5, 0, 0, 4]
+  (Lean.Omega.Coeffs.ofList
+    [↑N, ↑(#W), ↑(rep x), ↑(rep x) / 25, ↑x, ↑x / 25, ↑(rep x) / 4, ↑x / 4,
+      Lean.Omega.bmod_div_term 5 [0, 0, 0, 25, 0, -25, -4, 4]
+        (Lean.Omega.Coeffs.ofList [↑N, ↑(#W), ↑(rep x), ↑(rep x) / 25, ↑x, ↑x / 25, ↑(rep x) / 4, ↑x / 4])])
+ f := ↑(x.mod 25)
+ g := ↑_mixed18.choose
+ h := ↑_mixed18.choose / 25
+ i := ↑_mixed7.choose
+ j := ↑_mixed7.choose / 25
+Basis848.lean:248:24: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  k ≥ 0
+  0 ≤ k - 25*l ≤ 6
+  i ≥ 0
+  0 ≤ i - 25*j ≤ 17
+  0 ≤ f ≤ 6
+  d ≥ 0
+  0 ≤ d - 4*e ≤ 3
+  0 ≤ d - 25*g ≤ 6
+  4*c + d - 4*e ≥ 0
+  0 ≤ 4*c + d - 4*e - 25*h ≤ 6
+  0 ≤ b ≤ 12
+  a ≥ 160000000
+where
+ a := ↑N
+ b := ↑(#W)
+ c := ↑(rep x) / 4
+ d := ↑x
+ e := ↑x / 4
+ f := ↑(x.mod 25)
+ g := ↑x / 25
+ h := ↑(rep x) / 25
+ i := ↑_mixed18.choose
+ j := ↑_mixed18.choose / 25
+ k := ↑_mixed7.choose
+ l := ↑_mixed7.choose / 25
+Basis848.lean:402:17: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  g ≥ 0
+  0 ≤ g - 25*h ≤ 6
+  e ≥ 0
+  0 ≤ e - 25*f ≤ 17
+  d ≥ 0
+  0 ≤ c ≤ 12
+  b ≥ 160000000
+  b ≥ 11
+where
+ b := ↑N
+ c := ↑(#W)
+ d := ↑(#({a ∈ Icc 1 N | a.mod 25 = 7}))
+ e := ↑_mixed18.choose
+ f := ↑_mixed18.choose / 25
+ g := ↑_mixed7.choose
+ h := ↑_mixed7.choose / 25
+Basis848.lean:402:36: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  i ≥ 0
+  0 ≤ i - 25*j ≤ 6
+  g ≥ 0
+  0 ≤ g - 25*h ≤ 17
+  0 ≤ f ≤ 6
+  e ≥ 1
+  d ≥ 0
+  0 ≤ c ≤ 12
+  b ≥ 160000000
+  b - e ≥ 0
+where
+ b := ↑N
+ c := ↑(#W)
+ d := ↑(#({a ∈ Icc 1 N | a.mod 25 = 7}))
+ e := ↑a
+ f := ↑((a - 11).mod 25)
+ g := ↑_mixed18.choose
+ h := ↑_mixed18.choose / 25
+ i := ↑_mixed7.choose
+ j := ↑_mixed7.choose / 25
+Basis848.lean:406:6: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  j ≥ 0
+  0 ≤ j - 25*k ≤ 6
+  g ≥ 0
+  0 ≤ g - 25*i ≤ 17
+  1 ≤ f ≤ 10
+  f ≤ 10
+  e ≥ 0
+  0 ≤ d ≤ 12
+  c ≥ 160000000
+  c - f ≥ 0
+  c ≥ 11
+where
+ c := ↑N
+ d := ↑(#W)
+ e := ↑(#({a ∈ Icc 1 N | a.mod 25 = 7}))
+ f := ↑a
+ g := ↑_mixed18.choose
+ i := ↑_mixed18.choose / 25
+ j := ↑_mixed7.choose
+ k := ↑_mixed7.choose / 25
+Basis848.lean:445:6: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  x ≥ 0
+  0 ≤ x - 25*y ≤ 6
+  v ≥ 0
+  0 ≤ v - 25*w ≤ 17
+  s ≥ 0
+  r ≥ 0
+  r - s ≥ 0
+  q ≥ 0
+  p ≥ 0
+  p - q ≥ 0
+  o ≥ 0
+  n ≥ 0
+  n - o ≥ 0
+  m ≥ 0
+  l ≥ 0
+  l - m ≥ 0
+  k ≥ 0
+  j ≥ 0
+  i ≥ 0
+  -3 ≤ 4*i - 25*t ≤ 3
+  h ≥ 0
+  -1 ≤ 4*h - 25*u ≤ 5
+  g ≥ 0
+  f ≥ 0
+  e ≥ 0
+  e - j - k ≤ 0
+  e - p - r ≥ 1
+  e + f - g ≥ 0
+  d ≥ 0
+  c ≥ 0
+  c - d ≥ 0
+  0 ≤ b ≤ 12
+  a ≥ 160000000
+where
+ a := ↑N
+ b := ↑(#W)
+ c := ↑(#({a ∈ Icc 1 N | a.mod 25 = 7}))
+ d := ↑(classCount fun a => a.mod 25 = 18)
+ e := ↑(#({a ∈ A | a % 25 = 7 ∨ a % 25 = 18}))
+ f := ↑(#(filter IsStar A))
+ g := ↑(#A)
+ h := ↑b₁ / 4
+ i := ↑b₃ / 4
+ j := ↑(#({a ∈ {a ∈ A | a % 25 = 7 ∨ a % 25 = 18} | a % 4 = 1 ∨ a % 2 = 0}))
+ k := ↑(#({a ∈ {a ∈ A | a % 25 = 7 ∨ a % 25 = 18} | a % 4 = 3}))
+ l := ↑(#({a ∈ A | (a.mod 25 = 7 ∨ a.mod 25 = 18) ∧ (a.mod 4 = 1 ∨ a.mod 2 = 0)}))
+ m := ↑(#({a ∈ {a ∈ A | a.mod 25 = 7 ∨ a.mod 25 = 18} | a.mod 4 = 1 ∨ a.mod 2 = 0}))
+ n := ↑(#({a ∈ A | (a.mod 25 = 7 ∨ a.mod 25 = 18) ∧ a.mod 4 = 3}))
+ o := ↑(#({a ∈ {a ∈ A | a.mod 25 = 7 ∨ a.mod 25 = 18} | a.mod 4 = 3}))
+ p := ↑(badCount (fun a => (a % 25 = 7 ∨ a % 25 = 18) ∧ (a % 4 = 1 ∨ a % 2 = 0)) b₁)
+ q := ↑(#({a ∈ A | (a % 25 = 7 ∨ a % 25 = 18) ∧ (a % 4 = 1 ∨ a % 2 = 0)}))
+ r := ↑(badCount (fun a => (a % 25 = 7 ∨ a % 25 = 18) ∧ a % 4 = 3) b₃)
+ s := ↑(#({a ∈ A | (a % 25 = 7 ∨ a % 25 = 18) ∧ a % 4 = 3}))
+ t := ↑b₃ / 25
+ u := ↑b₁ / 25
+ v := ↑_mixed18.choose
+ w := ↑_mixed18.choose / 25
+ x := ↑_mixed7.choose
+ y := ↑_mixed7.choose / 25
+Basis848.lean:571:12: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  classCount fun a => a.mod 25 = 7
+in the target expression
+  #({a ∈ A | a % 25 = 7}) ≤ classCount fun a => a % 25 = 7
+
+case neg
+low : H1
+high : H2
+mixed : H3
+single : H4
+N : ℕ
+hN : 160000000 ≤ N
+W : Finset ℕ
+pcaseII :
+  ∀ (b : ℕ),
+    (fun b => b ∈ Icc 1 N ∧ ¬Squarefree (b * b + 1)) b →
+      (fun a => a % 25 ≠ 7 ∧ a % 25 ≠ 18) b →
+        b % 2 = 0 →
+          (fun P [DecidablePred P] b => #({a ∈ Icc 1 N | P a ∧ ¬Squarefree (a * b + 1)}))
+                (fun a => a % 25 = 7 ∨ a % 25 = 18) b +
+              (fun b =>
+                  #({a ∈ Icc 1 N |
+                      (fun a => a % 25 ≠ 7 ∧ a % 25 ≠ 18) a ∧ ¬Squarefree (a * a + 1) ∧ ¬Squarefree (a * b + 1)}))
+                b ≤
+            #({a ∈ Icc 1 N | a.mod 25 = 7})
+pcaseIII1 :
+  ∀ (b₁ b₃ : ℕ),
+    (fun b => b ∈ Icc 1 N ∧ ¬Squarefree (b * b + 1)) b₁ →
+      (fun a => a % 25 ≠ 7 ∧ a % 25 ≠ 18) b₁ →
+        b₁ % 4 = 1 →
+          (fun b => b ∈ Icc 1 N ∧ ¬Squarefree (b * b + 1)) b₃ →
+            (fun a => a % 25 ≠ 7 ∧ a % 25 ≠ 18) b₃ →
+              b₃ % 4 = 3 →
+                ((fun P [DecidablePred P] b => #({a ∈ Icc 1 N | P a ∧ ¬Squarefree (a * b + 1)}))
+                        (fun a => (a % 25 = 7 ∨ a % 25 = 18) ∧ (a % 4 = 1 ∨ a % 2 = 0)) b₁ +
+                      (fun P [DecidablePred P] b => #({a ∈ Icc 1 N | P a ∧ ¬Squarefree (a * b + 1)}))
+                        (fun a => (a % 25 = 7 ∨ a % 25 = 18) ∧ a % 4 = 3) b₃ +
+                    (fun P [DecidablePred P] => #({a ∈ Icc 1 N | P a ∧ ¬Squarefree (a * a + 1)})) fun x =>
+                      (fun a => a % 25 ≠ 7 ∧ a % 25 ≠ 18) x ∧ x % 2 = 1) ≤
+                  #({a ∈ Icc 1 N | a.mod 25 = 7})
+pcaseIII2a :
+  ∀ (b r : ℕ),
+    (fun b => b ∈ Icc 1 N ∧ ¬Squarefree (b * b + 1)) b →
+      (fun a => a % 25 ≠ 7 ∧ a % 25 ≠ 18) b →
+        b % 4 = r →
+          r = 1 ∨ r = 3 →
+            (((fun P [DecidablePred P] => #(filter P (Icc 1 N))) fun a => (a % 25 = 7 ∨ a % 25 = 18) ∧ a % 4 = 4 - r) +
+                  (fun P [DecidablePred P] b => #({a ∈ Icc 1 N | P a ∧ ¬Squarefree (a * b + 1)}))
+                    (fun a => (a % 25 = 7 ∨ a % 25 = 18) ∧ a % 4 = r) b +
+                (fun P [DecidablePred P] => #({a ∈ Icc 1 N | P a ∧ ¬Squarefree (a * a + 1)})) fun x =>
+                  (fun a => a % 25 ≠ 7 ∧ a % 25 ≠ 18) x ∧ x % 4 = r) ≤
+              #({a ∈ Icc 1 N | a.mod 25 = 7})
+pcaseIII2b7 :
+  ∀ (b b' r : ℕ),
+    (fun b => b ∈ Icc 1 N ∧ ¬Squarefree (b * b + 1)) b →
+      (fun a => a % 25 ≠ 7 ∧ a % 25 ≠ 18) b →
+        b % 4 = r →
+          r = 1 ∨ r = 3 →
+            (fun b => b ∈ Icc 1 N ∧ ¬Squarefree (b * b + 1)) b' →
+              b' % 25 = 7 →
+                b' % 2 = 0 →
+                  (((fun P [DecidablePred P] => #(filter P (Icc 1 N))) fun a => a % 25 = 7 ∧ a % 4 = 4 - r) +
+                          (fun P [DecidablePred P] b => #({a ∈ Icc 1 N | P a ∧ ¬Squarefree (a * b + 1)}))
+                            (fun a => a % 25 = 7 ∧ (a % 4 = r ∨ a % 2 = 0)) b +
+                        (fun P [DecidablePred P] b => #({a ∈ Icc 1 N | P a ∧ ¬Squarefree (a * b + 1)}))
+                          (fun a => a % 25 = 18) b' +
+                      (fun P [DecidablePred P] => #({a ∈ Icc 1 N | P a ∧ ¬Squarefree (a * a + 1)})) fun x =>
+                        (fun a => a % 25 ≠ 7 ∧ a % 25 ≠ 18) x ∧ x % 4 = r) ≤
+                    #({a ∈ Icc 1 N | a.mod 25 = 7})
+pcaseIII2b18 :
+  ∀ (b b' r : ℕ),
+    (fun b => b ∈ Icc 1 N ∧ ¬Squarefree (b * b + 1)) b →
+      (fun a => a % 25 ≠ 7 ∧ a % 25 ≠ 18) b →
+        b % 4 = r →
+          r = 1 ∨ r = 3 →
+            (fun b => b ∈ Icc 1 N ∧ ¬Squarefree (b * b + 1)) b' →
+              b' % 25 = 18 →
+                b' % 2 = 0 →
+                  (((fun P [DecidablePred P] => #(filter P (Icc 1 N))) fun a => a % 25 = 18 ∧ a % 4 = 4 - r) +
+                          (fun P [DecidablePred P] b => #({a ∈ Icc 1 N | P a ∧ ¬Squarefree (a * b + 1)}))
+                            (fun a => a % 25 = 18 ∧ (a % 4 = r ∨ a % 2 = 0)) b +
+                        (fun P [DecidablePred P] b => #({a ∈ Icc 1 N | P a ∧ ¬Squarefree (a * b + 1)}))
+                          (fun a => a % 25 = 7) b' +
+                      (fun P [DecidablePred P] => #({a ∈ Icc 1 N | P a ∧ ¬Squarefree (a * a + 1)})) fun x =>
+                        (fun a => a % 25 ≠ 7 ∧ a % 25 ≠ 18) x ∧ x % 4 = r) ≤
+                    #({a ∈ Icc 1 N | a.mod 25 = 7})
+key : ℕ → ℕ := fun x => (if x % 25 = 7 then 4 else if x % 25 = 18 then 8 else 0) + x % 4
+subW : W ⊆ Icc 1 N
+_size : #W ≤ 12
+_inj : Set.InjOn key ↑W
+compat : ∀ u ∈ W, ∀ v ∈ W, ¬Squarefree (u * v + 1)
+_mixed7 : ∃ u ∈ W, u % 25 ≠ 7
+_mixed18 : ∃ v ∈ W, v % 25 ≠ 18
+A : Finset ℕ :=
+  {x ∈ Icc 1 N | ¬Squarefree (x * x + 1) ∧ (∀ w ∈ W, ¬Squarefree (x * w + 1)) ∧ ∃ w ∈ W, key w = key x ∧ w ≤ x}
+represented : ∀ x ∈ A, ∃ w ∈ W, key w = key x
+rep : ℕ → ℕ := fun x => if hx : x ∈ A then ⋯.choose else x
+repFacts : ∀ {x : ℕ}, x ∈ A → rep x ∈ W ∧ key (rep x) = key x
+repr :
+  ∀ {x : ℕ},
+    x ∈ A →
+      ((rep x).mod 25 = 7 ↔ x.mod 25 = 7) ∧
+        ((rep x).mod 25 = 18 ↔ x.mod 25 = 18) ∧ (rep x).mod 4 = x.mod 4 ∧ (rep x).mod 2 = x.mod 2
+diag : ∀ {x : ℕ}, x ∈ A → ¬Squarefree (x * x + 1)
+edge : ∀ {x b : ℕ}, x ∈ A → b ∈ A → ¬Squarefree (x * rep b + 1)
+hsub : A ⊆ Icc 1 N
+IsStar : ℕ → Prop := fun a => a % 25 ≠ 7 ∧ a % 25 ≠ 18
+classCount : (P : ℕ → Prop) → [DecidablePred P] → ℕ := fun P [DecidablePred P] => #(filter P (Icc 1 N))
+badCount : (P : ℕ → Prop) → [DecidablePred P] → ℕ → ℕ :=
+  fun P [DecidablePred P] b => #({a ∈ Icc 1 N | P a ∧ ¬Squarefree (a * rep b + 1)})
+vCount : (P : ℕ → Prop) → [DecidablePred P] → ℕ :=
+  fun P [DecidablePred P] => #({a ∈ Icc 1 N | P a ∧ ¬Squarefree (a * a + 1)})
+lemCCount : ℕ → ℕ := fun b => #({a ∈ Icc 1 N | IsStar a ∧ ¬Squarefree (a * a + 1) ∧ ¬Squarefree (a * rep b + 1)})
+Witness : ℕ → Prop := fun b => b ∈ Icc 1 N ∧ ¬Squarefree (b * b + 1)
+c7 : ℕ := #({a ∈ Icc 1 N | a.mod 25 = 7})
+caseIb :
+  ∀ (b b' : ℕ),
+    (fun b => b ∈ A) b →
+      b % 25 = 7 →
+        (fun b => b ∈ A) b' → b' % 25 = 18 → badCount (fun a => a % 25 = 18) b + badCount (fun a => a % 25 = 7) b' ≤ c7
+caseII :
+  ∀ (b : ℕ),
+    (fun b => b ∈ A) b → IsStar b → b % 2 = 0 → badCount (fun a => a % 25 = 7 ∨ a % 25 = 18) b + lemCCount b ≤ c7
+caseIII1 :
+  ∀ (b₁ b₃ : ℕ),
+    (fun b => b ∈ A) b₁ →
+      IsStar b₁ →
+        b₁ % 4 = 1 →
+          (fun b => b ∈ A) b₃ →
+            IsStar b₃ →
+              b₃ % 4 = 3 →
+                (badCount (fun a => (a % 25 = 7 ∨ a % 25 = 18) ∧ (a % 4 = 1 ∨ a % 2 = 0)) b₁ +
+                      badCount (fun a => (a % 25 = 7 ∨ a % 25 = 18) ∧ a % 4 = 3) b₃ +
+                    vCount fun x => IsStar x ∧ x % 2 = 1) ≤
+                  c7
+caseIII2a :
+  ∀ (b r : ℕ),
+    (fun b => b ∈ A) b →
+      IsStar b →
+        b % 4 = r →
+          r = 1 ∨ r = 3 →
+            ((classCount fun a => (a % 25 = 7 ∨ a % 25 = 18) ∧ a % 4 = 4 - r) +
+                  badCount (fun a => (a % 25 = 7 ∨ a % 25 = 18) ∧ a % 4 = r) b +
+                vCount fun x => IsStar x ∧ x % 4 = r) ≤
+              c7
+caseIII2b7 :
+  ∀ (b b' r : ℕ),
+    (fun b => b ∈ A) b →
+      IsStar b →
+        b % 4 = r →
+          r = 1 ∨ r = 3 →
+            (fun b => b ∈ A) b' →
+              b' % 25 = 7 →
+                b' % 2 = 0 →
+                  ((classCount fun a => a % 25 = 7 ∧ a % 4 = 4 - r) +
+                          badCount (fun a => a % 25 = 7 ∧ (a % 4 = r ∨ a % 2 = 0)) b +
+                        badCount (fun a => a % 25 = 18) b' +
+                      vCount fun x => IsStar x ∧ x % 4 = r) ≤
+                    c7
+caseIII2b18 :
+  ∀ (b b' r : ℕ),
+    (fun b => b ∈ A) b →
+      IsStar b →
+        b % 4 = r →
+          r = 1 ∨ r = 3 →
+            (fun b => b ∈ A) b' →
+              b' % 25 = 18 →
+                b' % 2 = 0 →
+                  ((classCount fun a => a % 25 = 18 ∧ a % 4 = 4 - r) +
+                          badCount (fun a => a % 25 = 18 ∧ (a % 4 = r ∨ a % 2 = 0)) b +
+                        badCount (fun a => a % 25 = 7) b' +
+                      vCount fun x => IsStar x ∧ x % 4 = r) ≤
+                    c7
+filter_le_bad : ∀ {b : ℕ}, b ∈ A → ∀ (P : ℕ → Prop) [inst : DecidablePred P], #(filter P A) ≤ badCount P b
+filter_le_class : ∀ (P : ℕ → Prop) [inst : DecidablePred P], #(filter P A) ≤ classCount P
+filter_le_v : ∀ (P : ℕ → Prop) [inst : DecidablePred P], #(filter P A) ≤ vCount P
+class7_eq_c7 : (classCount fun a => a.mod 25 = 7) = c7
+class18_le_c7 : (classCount fun a => a.mod 25 = 18) ≤ c7
+hsplit : #A ≤ #({a ∈ A | a % 25 = 7 ∨ a % 25 = 18}) + #(filter IsStar A)
+hII : ∀ b ∈ A, IsStar b → b % 2 ≠ 0
+hodd : ∀ x ∈ A, IsStar x → x % 2 = 1
+hIII1 : ∀ b₁ ∈ A, ∀ b₃ ∈ A, IsStar b₁ → b₁ % 4 = 1 → IsStar b₃ → b₃ % 4 ≠ 3
+hStar : ∀ b ∈ A, ¬IsStar b
+hS0 : #(filter IsStar A) = 0
+h78 : #({a ∈ A | a % 25 = 7 ∨ a % 25 = 18}) ≤ #({a ∈ A | a % 25 = 7}) + #({a ∈ A | a % 25 = 18})
+h7 : ∃ b ∈ A, b % 25 = 7
+h18 : ∀ b' ∈ A, b' % 25 ≠ 18
+h0 : #({a ∈ A | a % 25 = 18}) = 0
+e : #({a ∈ A | a % 25 = 7}) ≤ classCount fun a => a % 25 = 7
+⊢ #A ≤ c7
+Basis848.lean:579:6: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  l ≥ 0
+  0 ≤ l - 25*m ≤ 6
+  j ≥ 0
+  0 ≤ j - 25*k ≤ 17
+  i ≥ 0
+  h ≥ 0
+  h - i ≤ 0
+  g ≥ 0
+  f ≥ 0
+  f - g ≥ 0
+  f - h ≤ 0
+  d ≥ 0
+  c ≥ 0
+  c - d ≥ 0
+  c - g ≤ -1
+  0 ≤ b ≤ 12
+  a ≥ 160000000
+where
+ a := ↑N
+ b := ↑(#W)
+ c := ↑(#({a ∈ Icc 1 N | a.mod 25 = 7}))
+ d := ↑(classCount fun a => a.mod 25 = 18)
+ f := ↑(#({a ∈ A | a % 25 = 7 ∨ a % 25 = 18}))
+ g := ↑(#A)
+ h := ↑(#({a ∈ A | a % 25 = 18}))
+ i := ↑(classCount fun a => a % 25 = 18)
+ j := ↑_mixed18.choose
+ k := ↑_mixed18.choose / 25
+ l := ↑_mixed7.choose
+ m := ↑_mixed7.choose / 25

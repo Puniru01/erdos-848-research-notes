@@ -1,0 +1,9 @@
+{
+  "module": "HotCertificate",
+  "source_sha256": "8552a2476a1ef478c53a4ec1c67e7822a3c81310a1b13eb48b9ff048063add24",
+  "exit": 1,
+  "lower_bound_cpu_seconds": 622.09,
+  "observed_peak_working_set_bytes": 472866816,
+  "observed_wall_lower_bound_seconds": 1000,
+  "notes": "The 140 numeric leaves showed no errors. Four merge declarations for primes 13 and 17 exceeded maxRecDepth=20000. No module object was produced."
+}

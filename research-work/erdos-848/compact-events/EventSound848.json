@@ -1,0 +1,11 @@
+{
+  "module": "EventSound848",
+  "lean": "4.36.0",
+  "source_sha256": "95903fcd91e0b35cf56f5a524d997bd637156f1a6d479e6117b14472549b3c95",
+  "compile": {
+    "exit": 0,
+    "seconds": 4.83,
+    "cpu_seconds": 2.125,
+    "peak_working_set_bytes": 280375296
+  }
+}

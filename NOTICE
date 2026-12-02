@@ -1,0 +1,31 @@
+Left to Solve (https://lefttosolve.com)
+Copyright 2026 Guillaume Baud and the Left to Solve contributors.
+
+Licensing of this repository
+----------------------------
+- Source code of the site, the desk and the tools, and every Lean file in proofs/,
+  reductions/ and statements/: Apache License 2.0 (see LICENSE). Each Lean proof
+  remains credited to the GitHub account named in its header.
+- Problem texts and metadata in data/ and content/ that are taken from the OEIS,
+  MathOverflow or Mathematics Stack Exchange: Creative Commons Attribution-ShareAlike
+  4.0 International (CC BY-SA 4.0), the licence of those sources. Each problem keeps a
+  link to its source page.
+- Formal statements imported from google-deepmind/formal-conjectures: Apache License 2.0,
+  Copyright The Formal Conjectures Authors.
+- Problem descriptions from erdosproblems.com, the Open Problem Garden, arXiv papers and
+  other sources remain the property of their authors; this repository quotes them with a
+  link to the source.
+- Sponsor names and logos in public/sponsor-logos/ are trademarks of their owners and are
+  not covered by these licences.
+
+Earlier contributions
+---------------------
+Proofs and other files merged before 29 November 2026 were submitted without an explicit licence line. They are
+published here under the same terms as above; any author who disagrees can ask for their file to be removed by
+opening an issue.
+
+Local archive
+-------------
+Published by Puniru01 on 2026-12-03. Local work combines and adapts the attributed sources for Lean 4.36.0, adds interval bridges and finite-checker implementations, and records partial local validation.
+The nine pinned proof and reduction files retain their individual authors' headers and Apache-2.0 notices under research-work/erdos-848/alternatives/compact-upstream.
+The archived platform tool tools/goldbach.py and environment files are from CGandGameEngineLearner/goldbach-proofs at the revision recorded in PUBLICATION.json, under Apache-2.0. Its original license is archived alongside the tool.

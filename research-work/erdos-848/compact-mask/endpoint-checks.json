@@ -1,0 +1,54 @@
+{
+  "MaskEnd001": {
+    "signature": {
+      "source": "365e62c7211212029ec2b5de0628767c3afbbfe8c2ffec5beac6c16e1ccf119a",
+      "dependencies": {
+        "MaskRuntime848": "807503189d8ab7e6f9ae6ef850bd5e489311623553c496ad4cdc95a4f3a81fec",
+        "MaskSound848": "d2febf66c87f776b8f260cfe48b65a972b6001ea92cdfc0745a0e97de215ccd9",
+        "MaskRange848": "a003a82b8bdc9fd493c97c5f6c3449a9651acae8e44fe239cef2e2c4e8f925c8",
+        "PackedMarks848": "0b534bda44766011a609aa81426c18d52c57cf63e9c77af400734d7ebcd6ce6d",
+        "MaskCheckData848": "c3eef254649a5b6d093893c75cbbbb7a2977c79336602c143d87a07a2ede4435"
+      }
+    },
+    "receipt": "MaskEnd001.json"
+  },
+  "MaskEnd050": {
+    "signature": {
+      "source": "4ef4a6c1e8bbdf5a6172ed692432c6323c747bee57274f90f580bfa50d0b2390",
+      "dependencies": {
+        "MaskRuntime848": "807503189d8ab7e6f9ae6ef850bd5e489311623553c496ad4cdc95a4f3a81fec",
+        "MaskSound848": "d2febf66c87f776b8f260cfe48b65a972b6001ea92cdfc0745a0e97de215ccd9",
+        "MaskRange848": "a003a82b8bdc9fd493c97c5f6c3449a9651acae8e44fe239cef2e2c4e8f925c8",
+        "PackedMarks848": "0b534bda44766011a609aa81426c18d52c57cf63e9c77af400734d7ebcd6ce6d",
+        "MaskCheckData848": "c3eef254649a5b6d093893c75cbbbb7a2977c79336602c143d87a07a2ede4435"
+      }
+    },
+    "receipt": "MaskEnd050.json"
+  },
+  "MaskEnd100": {
+    "signature": {
+      "source": "25cf5b3491eb8b1ad3774aaa09e0637d471875e11b797010ee37075b429d0b20",
+      "dependencies": {
+        "MaskRuntime848": "807503189d8ab7e6f9ae6ef850bd5e489311623553c496ad4cdc95a4f3a81fec",
+        "MaskSound848": "d2febf66c87f776b8f260cfe48b65a972b6001ea92cdfc0745a0e97de215ccd9",
+        "MaskRange848": "a003a82b8bdc9fd493c97c5f6c3449a9651acae8e44fe239cef2e2c4e8f925c8",
+        "PackedMarks848": "0b534bda44766011a609aa81426c18d52c57cf63e9c77af400734d7ebcd6ce6d",
+        "MaskCheckData848": "c3eef254649a5b6d093893c75cbbbb7a2977c79336602c143d87a07a2ede4435"
+      }
+    },
+    "receipt": "MaskEnd100.json"
+  },
+  "MaskBatch01": {
+    "signature": {
+      "source": "aca29cd5da0947f85d7fd2c9543a50e99e981dd07ed8ff784a51c9724c3d67ea",
+      "dependencies": {
+        "MaskRuntime848": "807503189d8ab7e6f9ae6ef850bd5e489311623553c496ad4cdc95a4f3a81fec",
+        "MaskSound848": "d2febf66c87f776b8f260cfe48b65a972b6001ea92cdfc0745a0e97de215ccd9",
+        "MaskRange848": "a003a82b8bdc9fd493c97c5f6c3449a9651acae8e44fe239cef2e2c4e8f925c8",
+        "PackedMarks848": "0b534bda44766011a609aa81426c18d52c57cf63e9c77af400734d7ebcd6ce6d",
+        "MaskCheckData848": "c3eef254649a5b6d093893c75cbbbb7a2977c79336602c143d87a07a2ede4435"
+      }
+    },
+    "receipt": "MaskBatch01.json"
+  }
+}

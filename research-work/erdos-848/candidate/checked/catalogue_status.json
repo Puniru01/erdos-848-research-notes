@@ -1,0 +1,10 @@
+{
+  "checked_at": "2026-12-03T02:10:58.725785+08:00",
+  "catalogue_revision": "c0e9307b5e3d7f70002d256654dc82fef22237b4",
+  "task": "L-erdos-p848",
+  "manifest_statement_sha256": null,
+  "desk_state": "working",
+  "proved": false,
+  "manifest_url": "https://www.goldbach.tech/problems/erdos/api/catalogue-status?view=compact",
+  "local_catalogue_projection": []
+}

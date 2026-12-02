@@ -1,0 +1,35 @@
+{
+  "created_at": "2026-12-03T03:06:04.383451+08:00",
+  "file": "Erdos848SubmissionCandidate.lean",
+  "bytes": 1744011,
+  "sha256": "08a6293781869e483d002168a5c71961cd0d45fe283cfa3f0cb1bc4e13d35d61",
+  "task": "L-erdos-p848",
+  "theorem": "Erdos848Desk.proposed_target",
+  "official_local_static_guard": "passed",
+  "whole_file_compilation": "unverified",
+  "whole_file_kernel_replay": "unverified",
+  "frozen_statement_match": "pending_platform_statement",
+  "validation_scope": "User requested candidate preparation and quick static checks only",
+  "updated_at": "2026-12-03T03:17:18+08:00",
+  "sidechat_original": {
+    "bytes": 1712391,
+    "sha256": "8dfacce8d6dbb54eafdc585a9d97e6df613b300be4b8c96c5ac5b5e5401d6af0",
+    "archive": "../candidate/checked/history/submission-sidechat-8dfacce8/",
+    "generator_sha256": "851d23c3719479d4fb77bf98aac230d281bfba81938fc5aa8874847d2b98f8a1"
+  },
+  "merged_existing_repairs": {
+    "checked_cold": {
+      "source": "../compact-prefix/ColdCheck.lean",
+      "source_sha256": "c3ec3ddbd10e4419abc2deff14c5e0aae8668db59f3ace9b6f9102612f83e67d",
+      "proof": "per-block proof with unchanged conclusion; file options scoped to declarations in the single-file candidate",
+      "upstream_module_compile_record": "../compact-prefix/coverage-run.json",
+      "scope": "module only"
+    },
+    "global_mask_covers": {
+      "source": "../compact-prefix/FullCoverage.lean",
+      "source_sha256": "ddb9ca4413739784c4f2545c709e4a1ae394c17525a0646f13e747513424377d",
+      "proof": "derive Boolean equality before applying occursByte_marks"
+    }
+  },
+  "official_local_static_guard_script_sha256": "bde53aaf2d153779e2cabd9bf584766e4da6666111c8da88b382757ce19efb3f"
+}

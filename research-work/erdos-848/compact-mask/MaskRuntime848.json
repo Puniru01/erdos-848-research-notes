@@ -1,0 +1,11 @@
+{
+  "module": "MaskRuntime848",
+  "lean": "4.36.0",
+  "source_sha256": "807503189d8ab7e6f9ae6ef850bd5e489311623553c496ad4cdc95a4f3a81fec",
+  "compile": {
+    "exit": 0,
+    "seconds": 10.98,
+    "cpu_seconds": 2.797,
+    "peak_working_set_bytes": 281018368
+  }
+}

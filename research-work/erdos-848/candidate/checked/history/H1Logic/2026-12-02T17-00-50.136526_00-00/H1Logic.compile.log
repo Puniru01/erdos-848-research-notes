@@ -1,0 +1,23 @@
+H1Logic.lean:870:21: error(lean.unknownIdentifier): Unknown constant `List.getD_eq_getElem`
+H1Logic.lean:870:14: error: unsolved goals
+L : List (ℕ × List ℕ)
+n : ℕ
+hcls : ∀ p ∈ L, ClsOK n p
+hlen : L.length = (n + 18) / 25
+hcov : ∀ (v : ℕ), 1 ≤ v → v ≤ n → ¬Squarefree (v * v + 1) → ∃ p ∈ L, v ∈ clsSet p
+c : ℕ → ℕ := fun x => if h : ∃ j < L.length, x ∈ clsSet (L.getD j (0, [])) then 25 * Classical.choose h + 7 else 0
+x : ℕ
+hx : x ∈ Finset.Icc 1 n
+hns : ¬Squarefree (x * x + 1)
+hxI : 1 ≤ x ∧ x ≤ n
+j : ℕ
+hj : j < L.length
+hpL : L[j] ∈ L
+hxp : x ∈ clsSet L[j]
+⊢ x ∈ clsSet (L.getD j (0, []))
+H1Logic.lean:872:63: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+H1Logic.lean:883:8: error(lean.unknownIdentifier): Unknown constant `List.getD_eq_getElem`
+'Erdos848R1H1.run25_ok' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

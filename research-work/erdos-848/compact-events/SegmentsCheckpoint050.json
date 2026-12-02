@@ -1,0 +1,17 @@
+{
+  "module": "SegmentsCheckpoint050",
+  "lean": "4.36.0",
+  "source_sha256": "d4d332f0b40148531438a8425020d79521293d46f71d87842ab57ed9dba4d6be",
+  "compile": {
+    "exit": 0,
+    "seconds": 30.4,
+    "cpu_seconds": 12.484,
+    "peak_working_set_bytes": 778399744
+  },
+  "replay": {
+    "exit": 0,
+    "seconds": 37.42,
+    "cpu_seconds": 15.703,
+    "peak_working_set_bytes": 697212928
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "module": "MaskRange848",
+  "lean": "4.36.0",
+  "source_sha256": "a003a82b8bdc9fd493c97c5f6c3449a9651acae8e44fe239cef2e2c4e8f925c8",
+  "compile": {
+    "exit": 0,
+    "seconds": 4.75,
+    "cpu_seconds": 2.078,
+    "peak_working_set_bytes": 278269952
+  },
+  "replay": {
+    "exit": 0,
+    "seconds": 10.65,
+    "cpu_seconds": 6.156,
+    "peak_working_set_bytes": 232230912
+  }
+}

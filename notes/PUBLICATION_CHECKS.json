@@ -1,0 +1,44 @@
+{
+  "checked_at": "2026-12-03T03:36:41+08:00",
+  "local_work": "Archive integrity, source provenance and static checks only",
+  "lean_compilation_started_for_publication": false,
+  "independent_kernel_replay_started_for_publication": false,
+  "candidate_target_suffix_identical_to_sidechat_original": true,
+  "component_record_source_matches": {
+    "BasisBridge848": {
+      "source_sha256_matches": true,
+      "compile_exit": 0,
+      "replay_exit": 0
+    },
+    "High1Port848": {
+      "source_sha256_matches": true,
+      "compile_exit": 0,
+      "replay_exit": 0
+    },
+    "High2Port": {
+      "source_sha256_matches": true,
+      "compile_exit": 0,
+      "replay_exit": 0
+    },
+    "IntegerTheta848": {
+      "source_sha256_matches": true,
+      "compile_exit": 0,
+      "replay_exit": null
+    },
+    "MiddleResidues848": {
+      "source_sha256_matches": true,
+      "compile_exit": 0,
+      "replay_exit": null
+    },
+    "SmallSieve848": {
+      "source_sha256_matches": true,
+      "compile_exit": 0,
+      "replay_exit": 0
+    },
+    "ColdCheck": {
+      "source_sha256_matches": true,
+      "compile_exit": 0,
+      "replay_exit": null
+    }
+  }
+}
