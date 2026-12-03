@@ -1,0 +1,7 @@
+{
+  "source_sha256": "86881698fe59d39e6041ba457f93d7fd8f3fa35a85329b0322d0acf959bf2e8e",
+  "exit": 1,
+  "elapsed_seconds": 56.51,
+  "scope": "Only the exact frozen statement wrapper applying a proof of the retained candidate type",
+  "log": "research-work\\erdos-848\\failure-diagnostics\\frozen-interface-final.log"
+}

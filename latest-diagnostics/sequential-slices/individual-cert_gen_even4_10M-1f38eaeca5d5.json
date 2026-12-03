@@ -1,0 +1,24 @@
+{
+  "source": "<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\qr-individual\\cert_gen_even4_10M.lean",
+  "source_sha256": "1f38eaeca5d56ea4da89e8ba3a92aa6ca4b2ec727a1156be10be53d5e630c584",
+  "source_bytes": 2588,
+  "argv": [
+    "<USER_HOME>\\.elan\\toolchains\\leanprover--lean4---v4.36.0\\bin\\lean.exe",
+    "--threads=1",
+    "--tstack=65536",
+    "--json",
+    "-DmaxErrors=1",
+    "-DElab.async=false",
+    "-o",
+    "<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\qr-individual\\cert_gen_even4_10M.olean",
+    "<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\qr-individual\\cert_gen_even4_10M.lean"
+  ],
+  "started_at": "2026-12-03T19:28:11+08:00",
+  "timeout_seconds": 300,
+  "scope": "diagnostic slice; not a full submitted-file pass",
+  "pid": 19348,
+  "exit": 0,
+  "elapsed_seconds": 71.13,
+  "log_bytes": 0,
+  "olean_sha256": "75d3e70da98424631bff802bf955abdcf5bf9cf809d7050c9483ba5c69b8959a"
+}

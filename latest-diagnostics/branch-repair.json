@@ -1,0 +1,10 @@
+{
+  "previous_sha256": "0e6d78ced20c953addd04c26994bf33d471fa0a169715c178c43136855946b93",
+  "staged_sha256": "27aff5257c427ef54088bddc248345941cac8d33a5deaefd8a598f4eadf247db",
+  "staged_bytes": 1750148,
+  "changed_certificates": 21,
+  "static_guard": "passed",
+  "worst_certificate_validation": "sequential-slices/qr-three-level-unlimited.json",
+  "whole_file_compilation": "not yet passed",
+  "independent_replay": "not yet passed"
+}

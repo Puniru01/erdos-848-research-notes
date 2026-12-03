@@ -1,3 +1,5 @@
+> 此页是较早候选的历史记录。当前版本及范围见 [current/VALIDATION.md](../current/VALIDATION.md)。
+
 # 核验范围
 
 发布时当前候选的 SHA-256 为 `08a6293781869e483d002168a5c71961cd0d45fe283cfa3f0cb1bc4e13d35d61`。整份源码的编译通过记录和独立内核复核通过记录均为尚无。整份候选已通过所附平台工具的本地静态检查。状态记录见 [candidate_status.json](../research-work/erdos-848/submission-candidate/candidate_status.json)。

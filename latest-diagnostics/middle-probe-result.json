@@ -1,0 +1,21 @@
+{
+  "started_at": "2026-12-03T16:01:06+08:00",
+  "elapsed_seconds": 528.44,
+  "exit": "timeout",
+  "timeout_seconds": 525,
+  "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "submitted_source_sha256": "6b0e842360b0a62f264056b42bbc0921fda76c4359ea5e40cf9df2768d02704d",
+  "probe_sha256": "f964e5881c141f6f2e7204a3841821ded8a5a5b90dc9c8234cfdef97878f9dc4",
+  "scope": "Submitted import header, prime-sum namespace, and unchanged Middle848 prefix through large_any_even_impl",
+  "middle_probe_start_line": 64,
+  "middle_submitted_start_line": 10627,
+  "log": "middle-probe-full.log",
+  "argv": [
+    "--threads=4",
+    "--tstack=65536",
+    "--json",
+    "-o",
+    "P848MiddleProbe.olean",
+    "P848MiddleProbe.lean"
+  ]
+}

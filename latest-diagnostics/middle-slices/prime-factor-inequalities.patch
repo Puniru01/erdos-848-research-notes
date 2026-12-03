@@ -1,0 +1,191 @@
+--- a/lean/Conjectures/Erdos/P848.lean
++++ b/lean/Conjectures/Erdos/P848.lean
+@@ -13214,7 +13214,7 @@
+             · rcases List.mem_cons.mp hm2 with rfl | hr
+               · exact h5b hqb
+               · exact hnot hr) hchk)
+-      (by decide) D_mod25_40_nd (by simp [h4b]) cert_ib_cop_10M S (hK ▸ hS')
++      (by decide) D_mod25_40_nd (by simp [h4b] <;> decide +kernel) cert_ib_cop_10M S (hK ▸ hS')
+       (fun a ha p hp hbig hpd => by
+         have h := hDmem_base 40 hK (Or.inl rfl) a ha p hp (hK ▸ hbig) hpd
+         exact (mem_D_mod25_of_div (Or.inl rfl) h.1 h.2.1 h.2.2.1 h.2.2.2).1 rfl)
+@@ -13235,7 +13235,7 @@
+             · rcases List.mem_cons.mp hm2 with rfl | hr
+               · exact h5b hqb
+               · exact hnot hr) hchk)
+-      (by decide) D_mod25_40_nd (by simp [h4b]) cert_ib_cop_40M S (hK ▸ hS')
++      (by decide) D_mod25_40_nd (by simp [h4b] <;> decide +kernel) cert_ib_cop_40M S (hK ▸ hS')
+       (fun a ha p hp hbig hpd => by
+         have h := hDmem_base 40 hK (Or.inl rfl) a ha p hp (hK ▸ hbig) hpd
+         exact (mem_D_mod25_of_div (Or.inl rfl) h.1 h.2.1 h.2.2.1 h.2.2.2).1 rfl)
+@@ -13256,7 +13256,7 @@
+             · rcases List.mem_cons.mp hm2 with rfl | hr
+               · exact h5b hqb
+               · exact hnot hr) hchk)
+-      (by decide) D_mod25_48_nd (by simp [h4b]) cert_ib_cop_160M S (hK ▸ hS')
++      (by decide) D_mod25_48_nd (by simp [h4b] <;> decide +kernel) cert_ib_cop_160M S (hK ▸ hS')
+       (fun a ha p hp hbig hpd => by
+         have h := hDmem_base 48 hK (Or.inr rfl) a ha p hp (hK ▸ hbig) hpd
+         exact (mem_D_mod25_of_div (Or.inr rfl) h.1 h.2.1 h.2.2.1 h.2.2.2).2 rfl)
+@@ -13315,7 +13315,7 @@
+             · rcases List.mem_cons.mp hm1 with rfl | hr
+               · exact h5b hqb
+               · exact hnot hr) hchk)
+-        (by decide) (D_mod25_40_nd.filter _) (by simp [h4b]) cert_ib_even4_10M S (hK ▸ hS')
++        (by decide) (D_mod25_40_nd.filter _) (by simp [h4b] <;> decide +kernel) cert_ib_even4_10M S (hK ▸ hS')
+         (fun a ha p hp hbig hpd => by
+           have h := hDmem_base 40 hK (Or.inl rfl) a ha p hp (hK ▸ hbig) hpd
+           exact List.mem_filter.mpr ⟨(mem_D_mod25_of_div (Or.inl rfl) h.1 h.2.1 h.2.2.1 h.2.2.2.1).1 rfl, by simp [h.2.2.2.2.2 h4b]⟩)
+@@ -13335,7 +13335,7 @@
+             · rcases List.mem_cons.mp hm1 with rfl | hr
+               · exact h5b hqb
+               · exact hnot hr) hchk)
+-        (by decide) (D_mod25_40_nd.filter _) (by simp [h4b]) cert_ib_even2_10M S (hK ▸ hS')
++        (by decide) (D_mod25_40_nd.filter _) (by simp [h4b] <;> decide +kernel) cert_ib_even2_10M S (hK ▸ hS')
+         (fun a ha p hp hbig hpd => by
+           have h := hDmem_base 40 hK (Or.inl rfl) a ha p hp (hK ▸ hbig) hpd
+           exact List.mem_filter.mpr ⟨(mem_D_mod25_of_div (Or.inl rfl) h.1 h.2.1 h.2.2.1 h.2.2.2.1).1 rfl, by simp [h.2.2.2.2.1]⟩)
+@@ -13356,7 +13356,7 @@
+             · rcases List.mem_cons.mp hm1 with rfl | hr
+               · exact h5b hqb
+               · exact hnot hr) hchk)
+-        (by decide) (D_mod25_40_nd.filter _) (by simp [h4b]) cert_ib_even4_40M S (hK ▸ hS')
++        (by decide) (D_mod25_40_nd.filter _) (by simp [h4b] <;> decide +kernel) cert_ib_even4_40M S (hK ▸ hS')
+         (fun a ha p hp hbig hpd => by
+           have h := hDmem_base 40 hK (Or.inl rfl) a ha p hp (hK ▸ hbig) hpd
+           exact List.mem_filter.mpr ⟨(mem_D_mod25_of_div (Or.inl rfl) h.1 h.2.1 h.2.2.1 h.2.2.2.1).1 rfl, by simp [h.2.2.2.2.2 h4b]⟩)
+@@ -13376,7 +13376,7 @@
+             · rcases List.mem_cons.mp hm1 with rfl | hr
+               · exact h5b hqb
+               · exact hnot hr) hchk)
+-        (by decide) (D_mod25_40_nd.filter _) (by simp [h4b]) cert_ib_even2_40M S (hK ▸ hS')
++        (by decide) (D_mod25_40_nd.filter _) (by simp [h4b] <;> decide +kernel) cert_ib_even2_40M S (hK ▸ hS')
+         (fun a ha p hp hbig hpd => by
+           have h := hDmem_base 40 hK (Or.inl rfl) a ha p hp (hK ▸ hbig) hpd
+           exact List.mem_filter.mpr ⟨(mem_D_mod25_of_div (Or.inl rfl) h.1 h.2.1 h.2.2.1 h.2.2.2.1).1 rfl, by simp [h.2.2.2.2.1]⟩)
+@@ -13397,7 +13397,7 @@
+             · rcases List.mem_cons.mp hm1 with rfl | hr
+               · exact h5b hqb
+               · exact hnot hr) hchk)
+-        (by decide) (D_mod25_48_nd.filter _) (by simp [h4b]) cert_ib_even4_160M S (hK ▸ hS')
++        (by decide) (D_mod25_48_nd.filter _) (by simp [h4b] <;> decide +kernel) cert_ib_even4_160M S (hK ▸ hS')
+         (fun a ha p hp hbig hpd => by
+           have h := hDmem_base 48 hK (Or.inr rfl) a ha p hp (hK ▸ hbig) hpd
+           exact List.mem_filter.mpr ⟨(mem_D_mod25_of_div (Or.inr rfl) h.1 h.2.1 h.2.2.1 h.2.2.2.1).2 rfl, by simp [h.2.2.2.2.2 h4b]⟩)
+@@ -13417,7 +13417,7 @@
+             · rcases List.mem_cons.mp hm1 with rfl | hr
+               · exact h5b hqb
+               · exact hnot hr) hchk)
+-        (by decide) (D_mod25_48_nd.filter _) (by simp [h4b]) cert_ib_even2_160M S (hK ▸ hS')
++        (by decide) (D_mod25_48_nd.filter _) (by simp [h4b] <;> decide +kernel) cert_ib_even2_160M S (hK ▸ hS')
+         (fun a ha p hp hbig hpd => by
+           have h := hDmem_base 48 hK (Or.inr rfl) a ha p hp (hK ▸ hbig) hpd
+           exact List.mem_filter.mpr ⟨(mem_D_mod25_of_div (Or.inr rfl) h.1 h.2.1 h.2.2.1 h.2.2.2.1).2 rfl, by simp [h.2.2.2.2.1]⟩)
+@@ -13479,7 +13479,7 @@
+             · rcases List.mem_cons.mp hm2 with rfl | hr
+               · exact h5b hqb
+               · exact hnot hr) hchk)
+-      (by decide) (D_mod25_40_nd.filter _) (by simp [h4b]) cert_ib_div3_10M S (hK ▸ hS')
++      (by decide) (D_mod25_40_nd.filter _) (by simp [h4b] <;> decide +kernel) cert_ib_div3_10M S (hK ▸ hS')
+       (fun a ha p hp hbig hpd => by
+         have h := hDmem_base 40 hK (Or.inl rfl) a ha p hp (hK ▸ hbig) hpd
+         exact List.mem_filter.mpr ⟨(mem_D_mod25_of_div (Or.inl rfl) h.1 h.2.1 h.2.2.1 h.2.2.2.1).1 rfl, by simp [h.2.2.2.2]⟩)
+@@ -13501,7 +13501,7 @@
+             · rcases List.mem_cons.mp hm2 with rfl | hr
+               · exact h5b hqb
+               · exact hnot hr) hchk)
+-      (by decide) (D_mod25_40_nd.filter _) (by simp [h4b]) cert_ib_div3_40M S (hK ▸ hS')
++      (by decide) (D_mod25_40_nd.filter _) (by simp [h4b] <;> decide +kernel) cert_ib_div3_40M S (hK ▸ hS')
+       (fun a ha p hp hbig hpd => by
+         have h := hDmem_base 40 hK (Or.inl rfl) a ha p hp (hK ▸ hbig) hpd
+         exact List.mem_filter.mpr ⟨(mem_D_mod25_of_div (Or.inl rfl) h.1 h.2.1 h.2.2.1 h.2.2.2.1).1 rfl, by simp [h.2.2.2.2]⟩)
+@@ -13523,7 +13523,7 @@
+             · rcases List.mem_cons.mp hm2 with rfl | hr
+               · exact h5b hqb
+               · exact hnot hr) hchk)
+-      (by decide) (D_mod25_48_nd.filter _) (by simp [h4b]) cert_ib_div3_160M S (hK ▸ hS')
++      (by decide) (D_mod25_48_nd.filter _) (by simp [h4b] <;> decide +kernel) cert_ib_div3_160M S (hK ▸ hS')
+       (fun a ha p hp hbig hpd => by
+         have h := hDmem_base 48 hK (Or.inr rfl) a ha p hp (hK ▸ hbig) hpd
+         exact List.mem_filter.mpr ⟨(mem_D_mod25_of_div (Or.inr rfl) h.1 h.2.1 h.2.2.1 h.2.2.2.1).2 rfl, by simp [h.2.2.2.2]⟩)
+@@ -13557,7 +13557,7 @@
+           rcases List.mem_cons.mp hm with rfl | hr
+           · exact h2b hqb
+           · exact hnot hr) hchk)
+-      (by decide) D_sqf_40_nd (by simp [h4b]) cert_gen_odd_10M S (hK ▸ hS')
++      (by decide) D_sqf_40_nd (by simp [h4b] <;> decide +kernel) cert_gen_odd_10M S (hK ▸ hS')
+       (fun a ha p _ hbig hpd => by
+         have hdiv := div_sqfree_and_bound (K := 40) (by omega) (Finset.mem_Icc.mp (hS a ha).1).2 hb_le hbig hpd
+           (by simpa [hK, mul_comm b a] using (hS a ha).2.2)
+@@ -13578,7 +13578,7 @@
+           rcases List.mem_cons.mp hm with rfl | hr
+           · exact h2b hqb
+           · exact hnot hr) hchk)
+-      (by decide) D_sqf_40_nd (by simp [h4b]) cert_gen_odd_40M S (hK ▸ hS')
++      (by decide) D_sqf_40_nd (by simp [h4b] <;> decide +kernel) cert_gen_odd_40M S (hK ▸ hS')
+       (fun a ha p _ hbig hpd => by
+         have hdiv := div_sqfree_and_bound (K := 40) (by omega) (Finset.mem_Icc.mp (hS a ha).1).2 hb_le hbig hpd
+           (by simpa [hK, mul_comm b a] using (hS a ha).2.2)
+@@ -13599,7 +13599,7 @@
+           rcases List.mem_cons.mp hm with rfl | hr
+           · exact h2b hqb
+           · exact hnot hr) hchk)
+-      (by decide) D_sqf_48_nd (by simp [h4b]) cert_gen_odd_160M S (hK ▸ hS')
++      (by decide) D_sqf_48_nd (by simp [h4b] <;> decide +kernel) cert_gen_odd_160M S (hK ▸ hS')
+       (fun a ha p _ hbig hpd => by
+         have hdiv := div_sqfree_and_bound (K := 48) (by omega) (Finset.mem_Icc.mp (hS a ha).1).2 hb_le hbig hpd
+           (by simpa [hK, mul_comm b a] using (hS a ha).2.2)
+@@ -13648,7 +13648,7 @@
+             rcases List.mem_cons.mp hm with rfl | hr
+             · exact hqn4 (by decide)
+             · exact hnot hr) hchk)
+-        (by decide) (D_sqf_40_nd.filter _) (by simp [h4b]) cert_gen_even4_10M S (hK ▸ hS')
++        (by decide) (D_sqf_40_nd.filter _) (by simp [h4b] <;> decide +kernel) cert_gen_even4_10M S (hK ▸ hS')
+         (fun a ha p hp hbig hpd => by
+           have h := hDmem_base 40 hK (Or.inl rfl) a ha p hp (hK ▸ hbig) hpd
+           exact List.mem_filter.mpr ⟨(mem_D_sqf_of_div (Or.inl rfl) h.1 h.2.1 h.2.2.1).1 rfl, by simp [h.2.2.2.2 h4b]⟩)
+@@ -13668,7 +13668,7 @@
+             rcases List.mem_cons.mp hm with rfl | hr
+             · exact hqn2 (by decide)
+             · exact hnot hr) hchk)
+-        (by decide) (D_sqf_40_nd.filter _) (by simp [h4b]) cert_gen_even2_10M S (hK ▸ hS')
++        (by decide) (D_sqf_40_nd.filter _) (by simp [h4b] <;> decide +kernel) cert_gen_even2_10M S (hK ▸ hS')
+         (fun a ha p hp hbig hpd => by
+           have h := hDmem_base 40 hK (Or.inl rfl) a ha p hp (hK ▸ hbig) hpd
+           exact List.mem_filter.mpr ⟨(mem_D_sqf_of_div (Or.inl rfl) h.1 h.2.1 h.2.2.1).1 rfl, by simp [h.2.2.2.1]⟩)
+@@ -13689,7 +13689,7 @@
+             rcases List.mem_cons.mp hm with rfl | hr
+             · exact hqn4 (by decide)
+             · exact hnot hr) hchk)
+-        (by decide) (D_sqf_40_nd.filter _) (by simp [h4b]) cert_gen_even4_40M S (hK ▸ hS')
++        (by decide) (D_sqf_40_nd.filter _) (by simp [h4b] <;> decide +kernel) cert_gen_even4_40M S (hK ▸ hS')
+         (fun a ha p hp hbig hpd => by
+           have h := hDmem_base 40 hK (Or.inl rfl) a ha p hp (hK ▸ hbig) hpd
+           exact List.mem_filter.mpr ⟨(mem_D_sqf_of_div (Or.inl rfl) h.1 h.2.1 h.2.2.1).1 rfl, by simp [h.2.2.2.2 h4b]⟩)
+@@ -13709,7 +13709,7 @@
+             rcases List.mem_cons.mp hm with rfl | hr
+             · exact hqn2 (by decide)
+             · exact hnot hr) hchk)
+-        (by decide) (D_sqf_40_nd.filter _) (by simp [h4b]) cert_gen_even2_40M S (hK ▸ hS')
++        (by decide) (D_sqf_40_nd.filter _) (by simp [h4b] <;> decide +kernel) cert_gen_even2_40M S (hK ▸ hS')
+         (fun a ha p hp hbig hpd => by
+           have h := hDmem_base 40 hK (Or.inl rfl) a ha p hp (hK ▸ hbig) hpd
+           exact List.mem_filter.mpr ⟨(mem_D_sqf_of_div (Or.inl rfl) h.1 h.2.1 h.2.2.1).1 rfl, by simp [h.2.2.2.1]⟩)
+@@ -13730,7 +13730,7 @@
+             rcases List.mem_cons.mp hm with rfl | hr
+             · exact hqn4 (by decide)
+             · exact hnot hr) hchk)
+-        (by decide) (D_sqf_48_nd.filter _) (by simp [h4b]) cert_gen_even4_160M S (hK ▸ hS')
++        (by decide) (D_sqf_48_nd.filter _) (by simp [h4b] <;> decide +kernel) cert_gen_even4_160M S (hK ▸ hS')
+         (fun a ha p hp hbig hpd => by
+           have h := hDmem_base 48 hK (Or.inr rfl) a ha p hp (hK ▸ hbig) hpd
+           exact List.mem_filter.mpr ⟨(mem_D_sqf_of_div (Or.inr rfl) h.1 h.2.1 h.2.2.1).2 rfl, by simp [h.2.2.2.2 h4b]⟩)
+@@ -13750,7 +13750,7 @@
+             rcases List.mem_cons.mp hm with rfl | hr
+             · exact hqn2 (by decide)
+             · exact hnot hr) hchk)
+-        (by decide) (D_sqf_48_nd.filter _) (by simp [h4b]) cert_gen_even2_160M S (hK ▸ hS')
++        (by decide) (D_sqf_48_nd.filter _) (by simp [h4b] <;> decide +kernel) cert_gen_even2_160M S (hK ▸ hS')
+         (fun a ha p hp hbig hpd => by
+           have h := hDmem_base 48 hK (Or.inr rfl) a ha p hp (hK ▸ hbig) hpd
+           exact List.mem_filter.mpr ⟨(mem_D_sqf_of_div (Or.inr rfl) h.1 h.2.1 h.2.2.1).2 rfl, by simp [h.2.2.2.1]⟩)

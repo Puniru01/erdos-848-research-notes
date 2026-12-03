@@ -1,0 +1,53 @@
+{
+  "scope": "Independent integer enumeration of six Boolean certificates; not Lean verification",
+  "certificates": [
+    {
+      "certificate": "cert_gen_even2_10M",
+      "maximum": 11840,
+      "bound": 11840,
+      "leaves": 3346,
+      "filter_entries": 173311,
+      "passed": true
+    },
+    {
+      "certificate": "cert_gen_even4_10M",
+      "maximum": 12416,
+      "bound": 12416,
+      "leaves": 2801,
+      "filter_entries": 74202,
+      "passed": true
+    },
+    {
+      "certificate": "cert_gen_even2_40M",
+      "maximum": 23552,
+      "bound": 23552,
+      "leaves": 854,
+      "filter_entries": 51586,
+      "passed": true
+    },
+    {
+      "certificate": "cert_gen_even4_40M",
+      "maximum": 24320,
+      "bound": 24320,
+      "leaves": 807,
+      "filter_entries": 23491,
+      "passed": true
+    },
+    {
+      "certificate": "cert_gen_even2_160M",
+      "maximum": 66496,
+      "bound": 66496,
+      "leaves": 255,
+      "filter_entries": 34792,
+      "passed": true
+    },
+    {
+      "certificate": "cert_gen_even4_160M",
+      "maximum": 35200,
+      "bound": 35200,
+      "leaves": 255,
+      "filter_entries": 16577,
+      "passed": true
+    }
+  ]
+}

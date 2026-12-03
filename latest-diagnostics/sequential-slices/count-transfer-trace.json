@@ -1,0 +1,23 @@
+{
+  "source": "<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\modular\\CountTransferTraceDiagnostic.lean",
+  "source_sha256": "5cd6c568ff7f5dc9f5582bad1f1e9692f998fe3124259d9fcdc4e4bdea2daa89",
+  "source_bytes": 17825,
+  "argv": [
+    "<USER_HOME>\\.elan\\toolchains\\leanprover--lean4---v4.36.0\\bin\\lean.exe",
+    "--threads=1",
+    "--tstack=65536",
+    "--json",
+    "-DmaxErrors=1",
+    "-DElab.async=false",
+    "-o",
+    "<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\modular\\CountTransferTraceDiagnostic.olean",
+    "<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\modular\\CountTransferTraceDiagnostic.lean"
+  ],
+  "started_at": "2026-12-03T20:19:44+08:00",
+  "timeout_seconds": 600,
+  "scope": "diagnostic slice; not a full submitted-file pass",
+  "pid": 21416,
+  "exit": 1,
+  "elapsed_seconds": 590.94,
+  "log_bytes": 29306
+}

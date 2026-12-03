@@ -1,0 +1,24 @@
+{
+  "source": "<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\DiagWeightChunkV4.lean",
+  "source_sha256": "2536e0d0f274866625a764eadf197a1bbe325ff65b3243e9c64ccb50ff2a4844",
+  "source_bytes": 5920,
+  "argv": [
+    "<USER_HOME>\\.elan\\toolchains\\leanprover--lean4---v4.36.0\\bin\\lean.exe",
+    "--threads=1",
+    "--tstack=65536",
+    "--json",
+    "-DmaxErrors=10",
+    "-DElab.async=false",
+    "-o",
+    "<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\DiagWeightChunkV4.olean",
+    "<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\DiagWeightChunkV4.lean"
+  ],
+  "started_at": "2026-12-03T21:05:30+08:00",
+  "timeout_seconds": 600,
+  "scope": "diagnostic slice; not a full submitted-file pass",
+  "pid": 19984,
+  "exit": 0,
+  "elapsed_seconds": 152.02,
+  "log_bytes": 0,
+  "olean_sha256": "ed1d089059a60640d9d02774af545323de5370b6574c3b931b546046a5dfa0da"
+}

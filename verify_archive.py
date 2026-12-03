@@ -30,6 +30,13 @@ def verify(root, static):
         raise ValueError("Status file disagrees with candidate")
     if status["whole_file_compilation"] != "unverified" or status["whole_file_kernel_replay"] != "unverified":
         raise ValueError("Unexpected whole-file validation claim")
+    frozen = publication.get("frozen_statement")
+    if frozen:
+        frozen_bytes = (root / frozen["path"]).read_bytes()
+        if digest(frozen_bytes) != frozen["sha256"]:
+            raise ValueError("Frozen statement hash mismatch")
+        if frozen_bytes not in (root / current["path"]).read_bytes():
+            raise ValueError("Frozen statement missing from candidate")
     upstream = root / "research-work/erdos-848/alternatives/compact-upstream"
     blobs = json.loads((upstream / "blobs.json").read_text(encoding="utf8"))
     for relative, expected in blobs.items():

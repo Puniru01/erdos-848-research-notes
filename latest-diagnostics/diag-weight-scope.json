@@ -1,0 +1,11 @@
+{
+  "source_sha256": "27aff5257c427ef54088bddc248345941cac8d33a5deaefd8a598f4eadf247db",
+  "declarations": [
+    "diagBadPrimes120",
+    "diagBands120",
+    "diag_weight_120_le",
+    "isDiagAdmissible120",
+    "isSqfreeBool"
+  ],
+  "scope": "Numerical certificate copied from actual source; budget variant changes only two scoped resource limits. Neither variant has been compiled yet."
+}

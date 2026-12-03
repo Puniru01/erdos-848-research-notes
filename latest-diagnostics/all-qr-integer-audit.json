@@ -1,0 +1,174 @@
+{
+  "scope": "Independent integer audit of all middle QR certificates; no Lean-pass claim.",
+  "elapsed_seconds": 2.34,
+  "certificates": [
+    {
+      "name": "cert_ib_cop_10M",
+      "maximum": 6528,
+      "bound": 6528,
+      "passed": true,
+      "leaves": 1321,
+      "filter_entries": 69883
+    },
+    {
+      "name": "cert_ib_cop_40M",
+      "maximum": 13024,
+      "bound": 13024,
+      "passed": true,
+      "leaves": 241,
+      "filter_entries": 17981
+    },
+    {
+      "name": "cert_ib_cop_160M",
+      "maximum": 37440,
+      "bound": 37440,
+      "passed": true,
+      "leaves": 64,
+      "filter_entries": 11073
+    },
+    {
+      "name": "cert_ib_even2_10M",
+      "maximum": 8672,
+      "bound": 8672,
+      "passed": true,
+      "leaves": 1989,
+      "filter_entries": 57966
+    },
+    {
+      "name": "cert_ib_even4_10M",
+      "maximum": 8896,
+      "bound": 8896,
+      "passed": true,
+      "leaves": 1692,
+      "filter_entries": 26490
+    },
+    {
+      "name": "cert_ib_even2_40M",
+      "maximum": 17344,
+      "bound": 17344,
+      "passed": true,
+      "leaves": 449,
+      "filter_entries": 16467
+    },
+    {
+      "name": "cert_ib_even4_40M",
+      "maximum": 17792,
+      "bound": 17792,
+      "passed": true,
+      "leaves": 434,
+      "filter_entries": 7858
+    },
+    {
+      "name": "cert_ib_even2_160M",
+      "maximum": 49920,
+      "bound": 49920,
+      "passed": true,
+      "leaves": 128,
+      "filter_entries": 10541
+    },
+    {
+      "name": "cert_ib_even4_160M",
+      "maximum": 25344,
+      "bound": 25344,
+      "passed": true,
+      "leaves": 128,
+      "filter_entries": 5244
+    },
+    {
+      "name": "cert_ib_div3_10M",
+      "maximum": 4928,
+      "bound": 4928,
+      "passed": true,
+      "leaves": 1015,
+      "filter_entries": 23698
+    },
+    {
+      "name": "cert_ib_div3_40M",
+      "maximum": 9856,
+      "bound": 10112,
+      "passed": true,
+      "leaves": 225,
+      "filter_entries": 6763
+    },
+    {
+      "name": "cert_ib_div3_160M",
+      "maximum": 14144,
+      "bound": 28288,
+      "passed": true,
+      "leaves": 64,
+      "filter_entries": 4237
+    },
+    {
+      "name": "cert_gen_odd_10M",
+      "maximum": 8240,
+      "bound": 8240,
+      "passed": true,
+      "leaves": 3946,
+      "filter_entries": 282476
+    },
+    {
+      "name": "cert_gen_odd_40M",
+      "maximum": 16480,
+      "bound": 16480,
+      "passed": true,
+      "leaves": 894,
+      "filter_entries": 79441
+    },
+    {
+      "name": "cert_gen_odd_160M",
+      "maximum": 46944,
+      "bound": 46944,
+      "passed": true,
+      "leaves": 256,
+      "filter_entries": 53125
+    },
+    {
+      "name": "cert_gen_even2_10M",
+      "maximum": 11840,
+      "bound": 11840,
+      "passed": true,
+      "leaves": 3346,
+      "filter_entries": 173311
+    },
+    {
+      "name": "cert_gen_even4_10M",
+      "maximum": 12416,
+      "bound": 12416,
+      "passed": true,
+      "leaves": 2801,
+      "filter_entries": 74202
+    },
+    {
+      "name": "cert_gen_even2_40M",
+      "maximum": 23552,
+      "bound": 23552,
+      "passed": true,
+      "leaves": 854,
+      "filter_entries": 51586
+    },
+    {
+      "name": "cert_gen_even4_40M",
+      "maximum": 24320,
+      "bound": 24320,
+      "passed": true,
+      "leaves": 807,
+      "filter_entries": 23491
+    },
+    {
+      "name": "cert_gen_even2_160M",
+      "maximum": 66496,
+      "bound": 66496,
+      "passed": true,
+      "leaves": 255,
+      "filter_entries": 34792
+    },
+    {
+      "name": "cert_gen_even4_160M",
+      "maximum": 35200,
+      "bound": 35200,
+      "passed": true,
+      "leaves": 255,
+      "filter_entries": 16577
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "source": "<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\CRTOriginalBaseline.lean",
+  "source_sha256": "9806575206437df39b88d5f7cc54e3610c2f710f685b79d15f2aba1d802fcecf",
+  "source_bytes": 13123,
+  "argv": [
+    "<USER_HOME>\\.elan\\toolchains\\leanprover--lean4---v4.36.0\\bin\\lean.exe",
+    "--threads=1",
+    "--tstack=65536",
+    "--json",
+    "-DElab.async=false",
+    "-o",
+    "<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\CRTOriginalBaseline.olean",
+    "<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\CRTOriginalBaseline.lean"
+  ],
+  "started_at": "2026-12-03T19:15:47+08:00",
+  "timeout_seconds": 180,
+  "scope": "diagnostic slice; not a full submitted-file pass",
+  "pid": 18280,
+  "exit": 0,
+  "elapsed_seconds": 97.04,
+  "log_bytes": 621,
+  "olean_sha256": "d6f8d37a08aa537db266b22d0fdef98770038ba29227bbc66e96972f5f75ce1e"
+}

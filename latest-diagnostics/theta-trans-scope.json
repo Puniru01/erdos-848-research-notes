@@ -1,0 +1,6 @@
+{
+  "scope": "Conditional theta diagnostics with the exact statsPow2 value as explicit parameter; all other executable definitions and proofs retained. The value was proved in the incremental prefix. Not a whole submitted-file pass.",
+  "source_sha256": "27aff5257c427ef54088bddc248345941cac8d33a5deaefd8a598f4eadf247db",
+  "candidate_sha256": "c60ae16e77b92330f9a8ca5887be0a455d86fb198cdb5a1c531de2f40475de5f",
+  "actual_source_changed": false
+}

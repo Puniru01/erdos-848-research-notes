@@ -1,0 +1,22 @@
+{
+  "source": "<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\QRBranchSplit.lean",
+  "source_sha256": "3a3942326b5e919c159a5a1ba765c8f09ff80e9c9b70d1f3cd82c6bf39fb0319",
+  "source_bytes": 2231,
+  "argv": [
+    "<USER_HOME>\\.elan\\toolchains\\leanprover--lean4---v4.36.0\\bin\\lean.exe",
+    "--threads=1",
+    "--tstack=65536",
+    "--json",
+    "-DElab.async=false",
+    "-o",
+    "<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\QRBranchSplit.olean",
+    "<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\QRBranchSplit.lean"
+  ],
+  "started_at": "2026-12-03T17:40:44+08:00",
+  "timeout_seconds": 600,
+  "scope": "diagnostic slice; not a full submitted-file pass",
+  "pid": 20572,
+  "exit": 1,
+  "elapsed_seconds": 98.86,
+  "log_bytes": 579
+}

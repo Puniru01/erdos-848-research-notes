@@ -1,0 +1,22 @@
+{
+  "source": "<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\middle-slices\\P848MiddleCasesBranchSplit.lean",
+  "source_sha256": "bfdee7028315466f4a09772f04fa053141d2289b99f5d07ffc1a2023b483da7b",
+  "source_bytes": 108458,
+  "argv": [
+    "<USER_HOME>\\.elan\\toolchains\\leanprover--lean4---v4.36.0\\bin\\lean.exe",
+    "--threads=1",
+    "--tstack=65536",
+    "--json",
+    "-DElab.async=false",
+    "-o",
+    "<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\middle-slices\\P848MiddleCasesBranchSplit.olean",
+    "<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\middle-slices\\P848MiddleCasesBranchSplit.lean"
+  ],
+  "started_at": "2026-12-03T17:48:08+08:00",
+  "timeout_seconds": 1200,
+  "scope": "diagnostic slice; not a full submitted-file pass",
+  "pid": 14496,
+  "exit": "timeout",
+  "elapsed_seconds": 1200.42,
+  "log_bytes": 0
+}

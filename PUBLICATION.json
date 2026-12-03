@@ -1,27 +1,37 @@
 {
   "archived_at": "2026-12-03T03:35:23+08:00",
-  "purpose": "Personal public research archive of an unverified whole-file candidate",
-  "research_status": "paused",
-  "official_proof_submission": "not_submitted",
+  "purpose": "Public research archive, source adaptation and partial verification; no accepted-proof claim",
+  "research_status": "stopped_by_user",
+  "official_proof_submission": "this SHA not submitted; four earlier different versions rejected",
   "current_candidate": {
-    "path": "research-work/erdos-848/submission-candidate/Erdos848SubmissionCandidate.lean",
-    "bytes": 1744011,
-    "sha256": "08a6293781869e483d002168a5c71961cd0d45fe283cfa3f0cb1bc4e13d35d61"
+    "path": "current/P848.lean",
+    "bytes": 1757694,
+    "sha256": "91b04a4f4011d59a801a6122bcac66e3f2a393e2cb4295d3de3e8d998de7f3c1"
   },
   "sidechat_original": {
     "path": "research-work/erdos-848/candidate/checked/history/submission-sidechat-8dfacce8/Erdos848SubmissionCandidate.lean",
     "bytes": 1712391,
     "sha256": "8dfacce8d6dbb54eafdc585a9d97e6df613b300be4b8c96c5ac5b5e5401d6af0"
   },
-  "candidate_status_path": "research-work/erdos-848/submission-candidate/candidate_status.json",
+  "candidate_status_path": "current/candidate_status.json",
   "whole_file_compilation": "unverified",
   "whole_file_kernel_replay": "unverified",
-  "frozen_statement_match": "pending_platform_statement",
+  "frozen_statement_match": "literal target checked, SHA-256 recorded",
   "lean_version": "4.36.0",
   "mathlib_revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
   "upstream_revision": "fafcc65e3c617d3fb267f3ccb68e9efdf6c6c1d9",
   "platform_checkout_revision": "75bba674b033c137d28ba2f7b2fb7d48b64d3bee",
   "platform_static_guard_sha256": "bde53aaf2d153779e2cabd9bf584766e4da6666111c8da88b382757ce19efb3f",
   "static_guard": "passed for current candidate with pinned archived checker",
-  "collection": "Selected candidate, components, scripts, data and historical logs with original relative paths"
+  "collection": "Selected candidate, components, scripts, data and historical logs with original relative paths",
+  "updated_at": "2026-12-03T22:43:47+08:00",
+  "frozen_statement": {
+    "path": "current/frozen_statement.txt",
+    "sha256": "5fdf5118d8885ea1f31db93495d892ac7e51ea1b94c85123465b228387c69a46"
+  },
+  "latest_static_preflight_base": "70576934ae65aa5adf6bfe98a454961dbbdedb58",
+  "local_paths_redacted_in_new_records": true,
+  "binary_build_caches_in_publication": false,
+  "latest_diagnostic_files": 438,
+  "official_discussion_posted": false
 }

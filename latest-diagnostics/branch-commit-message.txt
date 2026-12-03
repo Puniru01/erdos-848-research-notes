@@ -1,0 +1,3 @@
+Split middle QR certificate evaluations into kernel-checked branches
+
+Preserve all 21 statements and bounds. The largest certificate passes an isolated pinned Lean test with the new three-level decomposition. Full-file compilation and independent replay remain pending.

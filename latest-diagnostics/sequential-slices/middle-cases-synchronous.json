@@ -1,0 +1,24 @@
+{
+  "source": "<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\middle-slices\\P848MiddleCasesRepaired.lean",
+  "source_sha256": "bfe66722da31ec6258266e74817dc6bb10f736455b70d3c02baba9f4b0599797",
+  "source_bytes": 101748,
+  "argv": [
+    "<USER_HOME>\\.elan\\toolchains\\leanprover--lean4---v4.36.0\\bin\\lean.exe",
+    "--threads=1",
+    "--tstack=65536",
+    "--json",
+    "-DElab.async=false",
+    "-o",
+    "<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\middle-slices\\P848MiddleCasesRepaired.olean",
+    "<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\middle-slices\\P848MiddleCasesRepaired.lean"
+  ],
+  "started_at": "2026-12-03T17:25:20+08:00",
+  "timeout_seconds": 1200,
+  "scope": "diagnostic slice; not a full submitted-file pass",
+  "pid": 17828,
+  "exit": 4294967295,
+  "elapsed_seconds": 415.98,
+  "log_bytes": 0,
+  "operator_stopped": true,
+  "operator_stop_reason": "Private memory about 9.5 GB on a 7.9 GB physical-memory machine; switching to separately compiled diagnostic modules. No proof error inferred."
+}

@@ -1,0 +1,25 @@
+{
+  "source": "<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\DiagWeightChunkV2.lean",
+  "source_sha256": "f45fa7fde5173a2ac6bfe735874199a9895a9f7834d7273baa45bd4afc09d41a",
+  "source_bytes": 5837,
+  "argv": [
+    "<USER_HOME>\\.elan\\toolchains\\leanprover--lean4---v4.36.0\\bin\\lean.exe",
+    "--threads=1",
+    "--tstack=65536",
+    "--json",
+    "-DmaxErrors=10",
+    "-DElab.async=false",
+    "-o",
+    "<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\DiagWeightChunkV2.olean",
+    "<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\DiagWeightChunkV2.lean"
+  ],
+  "started_at": "2026-12-03T20:59:05+08:00",
+  "timeout_seconds": 900,
+  "scope": "diagnostic slice; not a full submitted-file pass",
+  "pid": 21268,
+  "exit": 4294967295,
+  "elapsed_seconds": 152.39,
+  "log_bytes": 0,
+  "operator_cancelled": true,
+  "cancellation_reason": "Overbroad import Mathlib caused severe memory pressure during diagnostic; cancelled to rerun identical proof with original minimal imports. Not a Lean proof failure."
+}

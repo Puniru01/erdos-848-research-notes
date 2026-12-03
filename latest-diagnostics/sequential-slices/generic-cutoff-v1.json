@@ -1,0 +1,24 @@
+{
+  "source": "<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\modular\\GenericCutoffV1.lean",
+  "source_sha256": "69b300ae142b3114828b57ba6ffb78960663523563421e3874a0d9fb973999a7",
+  "source_bytes": 14037,
+  "argv": [
+    "<USER_HOME>\\.elan\\toolchains\\leanprover--lean4---v4.36.0\\bin\\lean.exe",
+    "--threads=1",
+    "--tstack=65536",
+    "--json",
+    "-DmaxErrors=10",
+    "-DElab.async=false",
+    "-o",
+    "<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\modular\\GenericCutoffV1.olean",
+    "<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\modular\\GenericCutoffV1.lean"
+  ],
+  "started_at": "2026-12-03T20:57:13+08:00",
+  "timeout_seconds": 900,
+  "scope": "diagnostic slice; not a full submitted-file pass",
+  "pid": 17512,
+  "exit": 0,
+  "elapsed_seconds": 65.69,
+  "log_bytes": 1942,
+  "olean_sha256": "e940e1cdf0e5379ff9eeb4a0f47c61c667048bfeffa4ea7c0077cc0abf1e9708"
+}

@@ -1,0 +1,7 @@
+{
+  "source_sha256": "d2703b1c6e78471828674bb58165aebbca4cfb9560f287d59de16715f4a05836",
+  "exit": 0,
+  "elapsed_seconds": 18.8,
+  "scope": "Exact frozen interface proved through interval membership and finset extensionality",
+  "log": "research-work\\erdos-848\\failure-diagnostics\\frozen-interface-extensional.log"
+}

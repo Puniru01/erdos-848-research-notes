@@ -1,0 +1,544 @@
+{
+  "scope": "Compile exact submitted module in serial incremental prefixes, then its entire file.\n\nNo imports, declarations, premises, or proof bodies are altered. The final input\nis byte-identical to the canonical source. Prefix passes alone are not a full pass.\n",
+  "source_sha256": "91b04a4f4011d59a801a6122bcac66e3f2a393e2cb4295d3de3e8d998de7f3c1",
+  "source_bytes": 1757694,
+  "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "module": "Conjectures.Erdos.P848",
+  "boundaries": [
+    [
+      33782,
+      "base"
+    ],
+    [
+      82549,
+      "high1-high2"
+    ],
+    [
+      302848,
+      "high3"
+    ],
+    [
+      488022,
+      "high4"
+    ],
+    [
+      500017,
+      "middle-nat"
+    ],
+    [
+      508921,
+      "middle-generic-counts"
+    ],
+    [
+      568545,
+      "middle-residues"
+    ],
+    [
+      570149,
+      "middle-certificates-through-4"
+    ],
+    [
+      571850,
+      "middle-certificates-through-8"
+    ],
+    [
+      573537,
+      "middle-certificates-through-12"
+    ],
+    [
+      575213,
+      "middle-certificates-through-16"
+    ],
+    [
+      576959,
+      "middle-certificates-through-20"
+    ],
+    [
+      577391,
+      "middle-certificates-through-21"
+    ],
+    [
+      678454,
+      "middle-producers"
+    ],
+    [
+      844356,
+      "middle-assembled"
+    ],
+    [
+      1710595,
+      "entire-file"
+    ]
+  ],
+  "completed": [
+    {
+      "index": 0,
+      "label": "base",
+      "prefix_bytes": 35614,
+      "prefix_sha256": "6307c2b892d679a4ad57fe044f315fb2762d69472445f11c0af649e79eb75a89",
+      "argv": [
+        "<USER_HOME>\\.elan\\toolchains\\leanprover--lean4---v4.36.0\\bin\\lean.exe",
+        "--threads=1",
+        "--tstack=65536",
+        "--json",
+        "-DElab.async=false",
+        "-DmaxErrors=10",
+        "--root=<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\full-incremental\\source",
+        "--incr-save=<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\full-incremental\\91b04a4f4011d59a801a6122bcac66e3f2a393e2cb4295d3de3e8d998de7f3c1\\next.snap",
+        "-o",
+        "<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\full-incremental\\91b04a4f4011d59a801a6122bcac66e3f2a393e2cb4295d3de3e8d998de7f3c1\\lib\\Conjectures\\Erdos\\P848.olean",
+        "<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\full-incremental\\source\\Conjectures\\Erdos\\P848.lean"
+      ],
+      "log": "<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\full-incremental\\91b04a4f4011d59a801a6122bcac66e3f2a393e2cb4295d3de3e8d998de7f3c1\\00-base.log",
+      "started_at": "2026-12-03T21:08:22+08:00",
+      "pid": 16272,
+      "exit": 0,
+      "elapsed_seconds": 60.37,
+      "log_bytes": 28087,
+      "snapshot_bytes": 178917873
+    },
+    {
+      "index": 1,
+      "label": "high1-high2",
+      "prefix_bytes": 86492,
+      "prefix_sha256": "d2ffc7948087d31a1f89a0cb7d0c51bc00f25977932d35cd5812ceaefc58a49d",
+      "argv": [
+        "<USER_HOME>\\.elan\\toolchains\\leanprover--lean4---v4.36.0\\bin\\lean.exe",
+        "--threads=1",
+        "--tstack=65536",
+        "--json",
+        "-DElab.async=false",
+        "-DmaxErrors=10",
+        "--root=<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\full-incremental\\source",
+        "--incr-save=<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\full-incremental\\91b04a4f4011d59a801a6122bcac66e3f2a393e2cb4295d3de3e8d998de7f3c1\\next.snap",
+        "--incr-load=<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\full-incremental\\91b04a4f4011d59a801a6122bcac66e3f2a393e2cb4295d3de3e8d998de7f3c1\\current.snap",
+        "-o",
+        "<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\full-incremental\\91b04a4f4011d59a801a6122bcac66e3f2a393e2cb4295d3de3e8d998de7f3c1\\lib\\Conjectures\\Erdos\\P848.olean",
+        "<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\full-incremental\\source\\Conjectures\\Erdos\\P848.lean"
+      ],
+      "log": "<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\full-incremental\\91b04a4f4011d59a801a6122bcac66e3f2a393e2cb4295d3de3e8d998de7f3c1\\01-high1-high2.log",
+      "started_at": "2026-12-03T21:09:23+08:00",
+      "pid": 10116,
+      "exit": 0,
+      "elapsed_seconds": 62.08,
+      "log_bytes": 31601,
+      "snapshot_bytes": 242973137
+    },
+    {
+      "index": 2,
+      "label": "high3",
+      "prefix_bytes": 318389,
+      "prefix_sha256": "8cc21073669e555c10aacc5c9328c98f5270bba508b3f04f4d80eebf50aa5a98",
+      "argv": [
+        "<USER_HOME>\\.elan\\toolchains\\leanprover--lean4---v4.36.0\\bin\\lean.exe",
+        "--threads=1",
+        "--tstack=65536",
+        "--json",
+        "-DElab.async=false",
+        "-DmaxErrors=10",
+        "--root=<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\full-incremental\\source",
+        "--incr-save=<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\full-incremental\\91b04a4f4011d59a801a6122bcac66e3f2a393e2cb4295d3de3e8d998de7f3c1\\next.snap",
+        "--incr-load=<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\full-incremental\\91b04a4f4011d59a801a6122bcac66e3f2a393e2cb4295d3de3e8d998de7f3c1\\current.snap",
+        "-o",
+        "<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\full-incremental\\91b04a4f4011d59a801a6122bcac66e3f2a393e2cb4295d3de3e8d998de7f3c1\\lib\\Conjectures\\Erdos\\P848.olean",
+        "<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\full-incremental\\source\\Conjectures\\Erdos\\P848.lean"
+      ],
+      "log": "<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\full-incremental\\91b04a4f4011d59a801a6122bcac66e3f2a393e2cb4295d3de3e8d998de7f3c1\\02-high3.log",
+      "started_at": "2026-12-03T21:10:25+08:00",
+      "pid": 15324,
+      "exit": 0,
+      "elapsed_seconds": 342.69,
+      "log_bytes": 43950,
+      "snapshot_bytes": 654113073
+    },
+    {
+      "index": 3,
+      "label": "high4",
+      "prefix_bytes": 512382,
+      "prefix_sha256": "914207c73e9f8155d6d58d56f847c71ff5abfbff91f9c45eeb72409ee82ced4c",
+      "argv": [
+        "<USER_HOME>\\.elan\\toolchains\\leanprover--lean4---v4.36.0\\bin\\lean.exe",
+        "--threads=1",
+        "--tstack=65536",
+        "--json",
+        "-DElab.async=false",
+        "-DmaxErrors=10",
+        "--root=<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\full-incremental\\source",
+        "--incr-save=<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\full-incremental\\91b04a4f4011d59a801a6122bcac66e3f2a393e2cb4295d3de3e8d998de7f3c1\\next.snap",
+        "--incr-load=<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\full-incremental\\91b04a4f4011d59a801a6122bcac66e3f2a393e2cb4295d3de3e8d998de7f3c1\\current.snap",
+        "-o",
+        "<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\full-incremental\\91b04a4f4011d59a801a6122bcac66e3f2a393e2cb4295d3de3e8d998de7f3c1\\lib\\Conjectures\\Erdos\\P848.olean",
+        "<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\full-incremental\\source\\Conjectures\\Erdos\\P848.lean"
+      ],
+      "log": "<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\full-incremental\\91b04a4f4011d59a801a6122bcac66e3f2a393e2cb4295d3de3e8d998de7f3c1\\03-high4.log",
+      "started_at": "2026-12-03T21:16:08+08:00",
+      "pid": 6448,
+      "exit": 0,
+      "elapsed_seconds": 368.57,
+      "log_bytes": 54795,
+      "snapshot_bytes": 1066708809
+    },
+    {
+      "index": 4,
+      "label": "middle-nat",
+      "prefix_bytes": 524736,
+      "prefix_sha256": "7cd68b327dd5ca86ecd9bb209763abbf257540b588c37214163ad7f2d1264206",
+      "argv": [
+        "<USER_HOME>\\.elan\\toolchains\\leanprover--lean4---v4.36.0\\bin\\lean.exe",
+        "--threads=1",
+        "--tstack=65536",
+        "--json",
+        "-DElab.async=false",
+        "-DmaxErrors=10",
+        "--root=<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\full-incremental\\source",
+        "--incr-save=<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\full-incremental\\91b04a4f4011d59a801a6122bcac66e3f2a393e2cb4295d3de3e8d998de7f3c1\\next.snap",
+        "--incr-load=<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\full-incremental\\91b04a4f4011d59a801a6122bcac66e3f2a393e2cb4295d3de3e8d998de7f3c1\\current.snap",
+        "-o",
+        "<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\full-incremental\\91b04a4f4011d59a801a6122bcac66e3f2a393e2cb4295d3de3e8d998de7f3c1\\lib\\Conjectures\\Erdos\\P848.olean",
+        "<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\full-incremental\\source\\Conjectures\\Erdos\\P848.lean"
+      ],
+      "log": "<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\full-incremental\\91b04a4f4011d59a801a6122bcac66e3f2a393e2cb4295d3de3e8d998de7f3c1\\04-middle-nat.log",
+      "started_at": "2026-12-03T21:22:16+08:00",
+      "pid": 20844,
+      "exit": 0,
+      "elapsed_seconds": 228.34,
+      "log_bytes": 57383,
+      "snapshot_bytes": 1079194473
+    },
+    {
+      "index": 5,
+      "label": "middle-generic-counts",
+      "prefix_bytes": 534045,
+      "prefix_sha256": "aaa53747aae8a26e9d72cb1f2af637cb3e68cd05454a2aa79a6644fc2a0ad2e2",
+      "argv": [
+        "<USER_HOME>\\.elan\\toolchains\\leanprover--lean4---v4.36.0\\bin\\lean.exe",
+        "--threads=1",
+        "--tstack=65536",
+        "--json",
+        "-DElab.async=false",
+        "-DmaxErrors=10",
+        "--root=<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\full-incremental\\source",
+        "--incr-save=<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\full-incremental\\91b04a4f4011d59a801a6122bcac66e3f2a393e2cb4295d3de3e8d998de7f3c1\\next.snap",
+        "--incr-load=<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\full-incremental\\91b04a4f4011d59a801a6122bcac66e3f2a393e2cb4295d3de3e8d998de7f3c1\\current.snap",
+        "-o",
+        "<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\full-incremental\\91b04a4f4011d59a801a6122bcac66e3f2a393e2cb4295d3de3e8d998de7f3c1\\lib\\Conjectures\\Erdos\\P848.olean",
+        "<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\full-incremental\\source\\Conjectures\\Erdos\\P848.lean"
+      ],
+      "log": "<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\full-incremental\\91b04a4f4011d59a801a6122bcac66e3f2a393e2cb4295d3de3e8d998de7f3c1\\05-middle-generic-counts.log",
+      "started_at": "2026-12-03T21:26:05+08:00",
+      "pid": 19476,
+      "exit": 0,
+      "elapsed_seconds": 147.37,
+      "log_bytes": 57383,
+      "snapshot_bytes": 1086423345
+    },
+    {
+      "index": 6,
+      "label": "middle-residues",
+      "prefix_bytes": 596655,
+      "prefix_sha256": "0fc98520f69029da6d4a93420b55539c8a94e49772bbae23b59f7f54c87b8e72",
+      "argv": [
+        "<USER_HOME>\\.elan\\toolchains\\leanprover--lean4---v4.36.0\\bin\\lean.exe",
+        "--threads=1",
+        "--tstack=65536",
+        "--json",
+        "-DElab.async=false",
+        "-DmaxErrors=10",
+        "--root=<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\full-incremental\\source",
+        "--incr-save=<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\full-incremental\\91b04a4f4011d59a801a6122bcac66e3f2a393e2cb4295d3de3e8d998de7f3c1\\next.snap",
+        "--incr-load=<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\full-incremental\\91b04a4f4011d59a801a6122bcac66e3f2a393e2cb4295d3de3e8d998de7f3c1\\current.snap",
+        "-o",
+        "<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\full-incremental\\91b04a4f4011d59a801a6122bcac66e3f2a393e2cb4295d3de3e8d998de7f3c1\\lib\\Conjectures\\Erdos\\P848.olean",
+        "<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\full-incremental\\source\\Conjectures\\Erdos\\P848.lean"
+      ],
+      "log": "<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\full-incremental\\91b04a4f4011d59a801a6122bcac66e3f2a393e2cb4295d3de3e8d998de7f3c1\\06-middle-residues.log",
+      "started_at": "2026-12-03T21:28:32+08:00",
+      "pid": 19448,
+      "exit": 0,
+      "elapsed_seconds": 215.89,
+      "log_bytes": 59677,
+      "snapshot_bytes": 1166933913
+    },
+    {
+      "index": 7,
+      "label": "middle-certificates-through-4",
+      "prefix_bytes": 598259,
+      "prefix_sha256": "f6d61752c7d8f377b85b7c37eca698dff950cdfdf69ac615f850c715ad4cc927",
+      "argv": [
+        "<USER_HOME>\\.elan\\toolchains\\leanprover--lean4---v4.36.0\\bin\\lean.exe",
+        "--threads=1",
+        "--tstack=65536",
+        "--json",
+        "-DElab.async=false",
+        "-DmaxErrors=10",
+        "--root=<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\full-incremental\\source",
+        "--incr-save=<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\full-incremental\\91b04a4f4011d59a801a6122bcac66e3f2a393e2cb4295d3de3e8d998de7f3c1\\next.snap",
+        "--incr-load=<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\full-incremental\\91b04a4f4011d59a801a6122bcac66e3f2a393e2cb4295d3de3e8d998de7f3c1\\current.snap",
+        "-o",
+        "<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\full-incremental\\91b04a4f4011d59a801a6122bcac66e3f2a393e2cb4295d3de3e8d998de7f3c1\\lib\\Conjectures\\Erdos\\P848.olean",
+        "<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\full-incremental\\source\\Conjectures\\Erdos\\P848.lean"
+      ],
+      "log": "<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\full-incremental\\91b04a4f4011d59a801a6122bcac66e3f2a393e2cb4295d3de3e8d998de7f3c1\\07-middle-certificates-through-4.log",
+      "started_at": "2026-12-03T21:32:08+08:00",
+      "pid": 14608,
+      "exit": 0,
+      "elapsed_seconds": 264.71,
+      "log_bytes": 59677,
+      "snapshot_bytes": 1169216049
+    },
+    {
+      "index": 8,
+      "label": "middle-certificates-through-8",
+      "prefix_bytes": 599960,
+      "prefix_sha256": "48effbdc415a052e4de373a5b9bef91203957520caaa6ccf3b9c23095fae4ccb",
+      "argv": [
+        "<USER_HOME>\\.elan\\toolchains\\leanprover--lean4---v4.36.0\\bin\\lean.exe",
+        "--threads=1",
+        "--tstack=65536",
+        "--json",
+        "-DElab.async=false",
+        "-DmaxErrors=10",
+        "--root=<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\full-incremental\\source",
+        "--incr-save=<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\full-incremental\\91b04a4f4011d59a801a6122bcac66e3f2a393e2cb4295d3de3e8d998de7f3c1\\next.snap",
+        "--incr-load=<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\full-incremental\\91b04a4f4011d59a801a6122bcac66e3f2a393e2cb4295d3de3e8d998de7f3c1\\current.snap",
+        "-o",
+        "<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\full-incremental\\91b04a4f4011d59a801a6122bcac66e3f2a393e2cb4295d3de3e8d998de7f3c1\\lib\\Conjectures\\Erdos\\P848.olean",
+        "<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\full-incremental\\source\\Conjectures\\Erdos\\P848.lean"
+      ],
+      "log": "<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\full-incremental\\91b04a4f4011d59a801a6122bcac66e3f2a393e2cb4295d3de3e8d998de7f3c1\\08-middle-certificates-through-8.log",
+      "started_at": "2026-12-03T21:36:33+08:00",
+      "pid": 21484,
+      "exit": 0,
+      "elapsed_seconds": 254.89,
+      "log_bytes": 59677,
+      "snapshot_bytes": 1171540345
+    },
+    {
+      "index": 9,
+      "label": "middle-certificates-through-12",
+      "prefix_bytes": 601647,
+      "prefix_sha256": "02ba412fa80d28271620b0d229a973162b9d24c50a51fb7af4d76c6af6272f8d",
+      "argv": [
+        "<USER_HOME>\\.elan\\toolchains\\leanprover--lean4---v4.36.0\\bin\\lean.exe",
+        "--threads=1",
+        "--tstack=65536",
+        "--json",
+        "-DElab.async=false",
+        "-DmaxErrors=10",
+        "--root=<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\full-incremental\\source",
+        "--incr-save=<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\full-incremental\\91b04a4f4011d59a801a6122bcac66e3f2a393e2cb4295d3de3e8d998de7f3c1\\next.snap",
+        "--incr-load=<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\full-incremental\\91b04a4f4011d59a801a6122bcac66e3f2a393e2cb4295d3de3e8d998de7f3c1\\current.snap",
+        "-o",
+        "<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\full-incremental\\91b04a4f4011d59a801a6122bcac66e3f2a393e2cb4295d3de3e8d998de7f3c1\\lib\\Conjectures\\Erdos\\P848.olean",
+        "<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\full-incremental\\source\\Conjectures\\Erdos\\P848.lean"
+      ],
+      "log": "<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\full-incremental\\91b04a4f4011d59a801a6122bcac66e3f2a393e2cb4295d3de3e8d998de7f3c1\\09-middle-certificates-through-12.log",
+      "started_at": "2026-12-03T21:40:48+08:00",
+      "pid": 20600,
+      "exit": 0,
+      "elapsed_seconds": 241.27,
+      "log_bytes": 59677,
+      "snapshot_bytes": 1173845993
+    },
+    {
+      "index": 10,
+      "label": "middle-certificates-through-16",
+      "prefix_bytes": 603323,
+      "prefix_sha256": "394b15e7f0a5c8b6f1a52c8bdf572217ee8ea9236134297d950a8dd2be234da9",
+      "argv": [
+        "<USER_HOME>\\.elan\\toolchains\\leanprover--lean4---v4.36.0\\bin\\lean.exe",
+        "--threads=1",
+        "--tstack=65536",
+        "--json",
+        "-DElab.async=false",
+        "-DmaxErrors=10",
+        "--root=<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\full-incremental\\source",
+        "--incr-save=<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\full-incremental\\91b04a4f4011d59a801a6122bcac66e3f2a393e2cb4295d3de3e8d998de7f3c1\\next.snap",
+        "--incr-load=<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\full-incremental\\91b04a4f4011d59a801a6122bcac66e3f2a393e2cb4295d3de3e8d998de7f3c1\\current.snap",
+        "-o",
+        "<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\full-incremental\\91b04a4f4011d59a801a6122bcac66e3f2a393e2cb4295d3de3e8d998de7f3c1\\lib\\Conjectures\\Erdos\\P848.olean",
+        "<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\full-incremental\\source\\Conjectures\\Erdos\\P848.lean"
+      ],
+      "log": "<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\full-incremental\\91b04a4f4011d59a801a6122bcac66e3f2a393e2cb4295d3de3e8d998de7f3c1\\10-middle-certificates-through-16.log",
+      "started_at": "2026-12-03T21:44:49+08:00",
+      "pid": 5604,
+      "exit": 0,
+      "elapsed_seconds": 470.66,
+      "log_bytes": 59677,
+      "snapshot_bytes": 1176249249
+    },
+    {
+      "index": 11,
+      "label": "middle-certificates-through-20",
+      "prefix_bytes": 605069,
+      "prefix_sha256": "09f5625de9f49c70f29a29ae532cae7424283d4e636d83677f70f1e74c1eeba9",
+      "argv": [
+        "<USER_HOME>\\.elan\\toolchains\\leanprover--lean4---v4.36.0\\bin\\lean.exe",
+        "--threads=1",
+        "--tstack=65536",
+        "--json",
+        "-DElab.async=false",
+        "-DmaxErrors=10",
+        "--root=<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\full-incremental\\source",
+        "--incr-save=<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\full-incremental\\91b04a4f4011d59a801a6122bcac66e3f2a393e2cb4295d3de3e8d998de7f3c1\\next.snap",
+        "--incr-load=<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\full-incremental\\91b04a4f4011d59a801a6122bcac66e3f2a393e2cb4295d3de3e8d998de7f3c1\\current.snap",
+        "-o",
+        "<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\full-incremental\\91b04a4f4011d59a801a6122bcac66e3f2a393e2cb4295d3de3e8d998de7f3c1\\lib\\Conjectures\\Erdos\\P848.olean",
+        "<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\full-incremental\\source\\Conjectures\\Erdos\\P848.lean"
+      ],
+      "log": "<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\full-incremental\\91b04a4f4011d59a801a6122bcac66e3f2a393e2cb4295d3de3e8d998de7f3c1\\11-middle-certificates-through-20.log",
+      "started_at": "2026-12-03T21:52:40+08:00",
+      "pid": 20624,
+      "exit": 0,
+      "elapsed_seconds": 380.21,
+      "log_bytes": 59677,
+      "snapshot_bytes": 1178659001
+    },
+    {
+      "index": 12,
+      "label": "middle-certificates-through-21",
+      "prefix_bytes": 605501,
+      "prefix_sha256": "e49ef194286c7b53881c3a5696f130df37d92daefd36880fb08e26997b36db23",
+      "argv": [
+        "<USER_HOME>\\.elan\\toolchains\\leanprover--lean4---v4.36.0\\bin\\lean.exe",
+        "--threads=1",
+        "--tstack=65536",
+        "--json",
+        "-DElab.async=false",
+        "-DmaxErrors=10",
+        "--root=<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\full-incremental\\source",
+        "--incr-save=<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\full-incremental\\91b04a4f4011d59a801a6122bcac66e3f2a393e2cb4295d3de3e8d998de7f3c1\\next.snap",
+        "--incr-load=<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\full-incremental\\91b04a4f4011d59a801a6122bcac66e3f2a393e2cb4295d3de3e8d998de7f3c1\\current.snap",
+        "-o",
+        "<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\full-incremental\\91b04a4f4011d59a801a6122bcac66e3f2a393e2cb4295d3de3e8d998de7f3c1\\lib\\Conjectures\\Erdos\\P848.olean",
+        "<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\full-incremental\\source\\Conjectures\\Erdos\\P848.lean"
+      ],
+      "log": "<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\full-incremental\\91b04a4f4011d59a801a6122bcac66e3f2a393e2cb4295d3de3e8d998de7f3c1\\12-middle-certificates-through-21.log",
+      "started_at": "2026-12-03T21:59:00+08:00",
+      "pid": 3464,
+      "exit": 0,
+      "elapsed_seconds": 263.63,
+      "log_bytes": 59677,
+      "snapshot_bytes": 1179785961
+    },
+    {
+      "index": 13,
+      "label": "middle-producers",
+      "prefix_bytes": 710844,
+      "prefix_sha256": "8318605ff47db5f5ed4553b81755f915090ebb2ac0db6e09fde0a05c32d4552a",
+      "argv": [
+        "<USER_HOME>\\.elan\\toolchains\\leanprover--lean4---v4.36.0\\bin\\lean.exe",
+        "--threads=1",
+        "--tstack=65536",
+        "--json",
+        "-DElab.async=false",
+        "-DmaxErrors=10",
+        "--root=<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\full-incremental\\source",
+        "--incr-save=<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\full-incremental\\91b04a4f4011d59a801a6122bcac66e3f2a393e2cb4295d3de3e8d998de7f3c1\\next.snap",
+        "--incr-load=<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\full-incremental\\91b04a4f4011d59a801a6122bcac66e3f2a393e2cb4295d3de3e8d998de7f3c1\\current.snap",
+        "-o",
+        "<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\full-incremental\\91b04a4f4011d59a801a6122bcac66e3f2a393e2cb4295d3de3e8d998de7f3c1\\lib\\Conjectures\\Erdos\\P848.olean",
+        "<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\full-incremental\\source\\Conjectures\\Erdos\\P848.lean"
+      ],
+      "log": "<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\full-incremental\\91b04a4f4011d59a801a6122bcac66e3f2a393e2cb4295d3de3e8d998de7f3c1\\13-middle-producers.log",
+      "started_at": "2026-12-03T22:03:24+08:00",
+      "pid": 20616,
+      "exit": 0,
+      "elapsed_seconds": 413.19,
+      "log_bytes": 88183,
+      "snapshot_bytes": 1327370761
+    },
+    {
+      "index": 14,
+      "label": "middle-assembled",
+      "prefix_bytes": 887675,
+      "prefix_sha256": "02bcfaa73a2b783c20afe5fad8e81c636cbf0ad656706e759fba03569c18018a",
+      "argv": [
+        "<USER_HOME>\\.elan\\toolchains\\leanprover--lean4---v4.36.0\\bin\\lean.exe",
+        "--threads=1",
+        "--tstack=65536",
+        "--json",
+        "-DElab.async=false",
+        "-DmaxErrors=10",
+        "--root=<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\full-incremental\\source",
+        "--incr-save=<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\full-incremental\\91b04a4f4011d59a801a6122bcac66e3f2a393e2cb4295d3de3e8d998de7f3c1\\next.snap",
+        "--incr-load=<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\full-incremental\\91b04a4f4011d59a801a6122bcac66e3f2a393e2cb4295d3de3e8d998de7f3c1\\current.snap",
+        "-o",
+        "<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\full-incremental\\91b04a4f4011d59a801a6122bcac66e3f2a393e2cb4295d3de3e8d998de7f3c1\\lib\\Conjectures\\Erdos\\P848.olean",
+        "<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\full-incremental\\source\\Conjectures\\Erdos\\P848.lean"
+      ],
+      "log": "<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\full-incremental\\91b04a4f4011d59a801a6122bcac66e3f2a393e2cb4295d3de3e8d998de7f3c1\\14-middle-assembled.log",
+      "started_at": "2026-12-03T22:10:17+08:00",
+      "pid": 5960,
+      "exit": 0,
+      "elapsed_seconds": 530.06,
+      "log_bytes": 88183,
+      "snapshot_bytes": 1630593713
+    }
+  ],
+  "operator_cancelled_attempts": [
+    {
+      "index": 15,
+      "label": "entire-file",
+      "prefix_bytes": 1757694,
+      "prefix_sha256": "91b04a4f4011d59a801a6122bcac66e3f2a393e2cb4295d3de3e8d998de7f3c1",
+      "argv": [
+        "<USER_HOME>\\.elan\\toolchains\\leanprover--lean4---v4.36.0\\bin\\lean.exe",
+        "--threads=1",
+        "--tstack=65536",
+        "--json",
+        "-DElab.async=false",
+        "-DmaxErrors=10",
+        "--root=<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\full-incremental\\source",
+        "--incr-save=<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\full-incremental\\91b04a4f4011d59a801a6122bcac66e3f2a393e2cb4295d3de3e8d998de7f3c1\\next.snap",
+        "--incr-load=<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\full-incremental\\91b04a4f4011d59a801a6122bcac66e3f2a393e2cb4295d3de3e8d998de7f3c1\\current.snap",
+        "-o",
+        "<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\full-incremental\\91b04a4f4011d59a801a6122bcac66e3f2a393e2cb4295d3de3e8d998de7f3c1\\lib\\Conjectures\\Erdos\\P848.olean",
+        "<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\full-incremental\\source\\Conjectures\\Erdos\\P848.lean"
+      ],
+      "log": "<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\full-incremental\\91b04a4f4011d59a801a6122bcac66e3f2a393e2cb4295d3de3e8d998de7f3c1\\15-entire-file.log",
+      "started_at": "2026-12-03T22:19:07+08:00",
+      "pid": 16876,
+      "exit": 4294967295,
+      "elapsed_seconds": 182.94,
+      "log_bytes": 90112,
+      "operator_cancelled": true,
+      "reason": "Restart final tail without unnecessary full incremental snapshot serialization; same source and passed prefix retained. No reported Lean errors before cancellation.",
+      "driver_snapshot": "history/full-driver-before-no-final-snapshot/check_full_incremental.py"
+    }
+  ],
+  "final_execution_change": "Final call keeps effective internal.cmdlineSnapshots=false and omits --incr-save; all prior cached proofs retained, final input still byte-identical",
+  "unresolved": {
+    "index": 15,
+    "label": "entire-file",
+    "prefix_bytes": 1757694,
+    "prefix_sha256": "91b04a4f4011d59a801a6122bcac66e3f2a393e2cb4295d3de3e8d998de7f3c1",
+    "argv": [
+      "<USER_HOME>\\.elan\\toolchains\\leanprover--lean4---v4.36.0\\bin\\lean.exe",
+      "--threads=1",
+      "--tstack=65536",
+      "--json",
+      "-DElab.async=false",
+      "-DmaxErrors=10",
+      "--root=<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\full-incremental\\source",
+      "-Dinternal.cmdlineSnapshots=false",
+      "--incr-load=<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\full-incremental\\91b04a4f4011d59a801a6122bcac66e3f2a393e2cb4295d3de3e8d998de7f3c1\\current.snap",
+      "-o",
+      "<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\full-incremental\\91b04a4f4011d59a801a6122bcac66e3f2a393e2cb4295d3de3e8d998de7f3c1\\lib\\Conjectures\\Erdos\\P848.olean",
+      "<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\full-incremental\\source\\Conjectures\\Erdos\\P848.lean"
+    ],
+    "log": "<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\full-incremental\\91b04a4f4011d59a801a6122bcac66e3f2a393e2cb4295d3de3e8d998de7f3c1\\15-entire-file-no-final-snapshot.log",
+    "started_at": "2026-12-03T22:23:05+08:00",
+    "pid": 15668,
+    "exit": 4294967295,
+    "elapsed_seconds": 304.2,
+    "log_bytes": 90112,
+    "operator_cancelled": true,
+    "user_requested_stop": true,
+    "reason": "User requested stopping because another participant had moved ahead; not a Lean proof error."
+  },
+  "stopped_at": "2026-12-03T22:29:39+08:00",
+  "stopped_by_user": true,
+  "full_file_incremental_compile_passed": false,
+  "stop_reason": "User requested no further runs or submission."
+}

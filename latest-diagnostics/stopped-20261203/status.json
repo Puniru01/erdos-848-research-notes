@@ -1,0 +1,21 @@
+{
+  "stopped_at": "2026-12-03T22:29:39+08:00",
+  "status": "stopped_at_user_request",
+  "source_sha256": "91b04a4f4011d59a801a6122bcac66e3f2a393e2cb4295d3de3e8d998de7f3c1",
+  "source_bytes": 1757694,
+  "preserved_source": "<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\stopped-20261203\\P848.lean",
+  "complete_actual_prefixes_passed": 15,
+  "total_prefixes": 16,
+  "all_actual_middle_producers_and_engine_assembly_passed": true,
+  "all_21_qr_certificates_joined_in_actual_prefix": true,
+  "whole_file_compilation_passed": false,
+  "independent_kernel_replay_passed": false,
+  "final_compile_attempt": "Cancelled at user request; no success claimed",
+  "new_submission_made": false,
+  "new_task_claimed": false,
+  "previous_submission_id": "77447330d6f356296fd9a9e8ff760c2bf52ced2a",
+  "previous_submission_state": "rejected",
+  "journal": "<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\full-incremental\\91b04a4f4011d59a801a6122bcac66e3f2a393e2cb4295d3de3e8d998de7f3c1\\progress.json",
+  "checkpoint_preserved": "<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\full-incremental\\91b04a4f4011d59a801a6122bcac66e3f2a393e2cb4295d3de3e8d998de7f3c1\\current.snap",
+  "note": "The user competition rationale was not independently checked; no additional network action was taken."
+}

@@ -1,0 +1,5 @@
+{
+  "candidate_sha256": "9018b4893e9b633fa90682c8821975ddc6686169f4de94b88776cdd377929764",
+  "conditional_slice_sha256": "f4853f9d2e3ee3203088aa2752c05d1cd7da3b412f1487c2cc4723bc08200d08",
+  "scope": "Four count proofs conditional on already separately checked statistics and pi bounds; production candidate introduces no new premise. Actual submission untouched."
+}

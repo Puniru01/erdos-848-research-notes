@@ -1,0 +1,23 @@
+{
+  "source": "<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\middle-slices\\P848MiddleCasesConditional.lean",
+  "source_sha256": "ee5ccd1d089e9ca0946dd5d6ba56cc013a7553a3a2266af66a43aca33af23888",
+  "source_bytes": 104887,
+  "argv": [
+    "<USER_HOME>\\.elan\\toolchains\\leanprover--lean4---v4.36.0\\bin\\lean.exe",
+    "--threads=1",
+    "--tstack=65536",
+    "--json",
+    "-DElab.async=false",
+    "-o",
+    "<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\middle-slices\\P848MiddleCasesConditional.olean",
+    "<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\middle-slices\\P848MiddleCasesConditional.lean"
+  ],
+  "started_at": "2026-12-03T18:09:12+08:00",
+  "timeout_seconds": 300,
+  "scope": "diagnostic slice; not a full submitted-file pass",
+  "pid": 20612,
+  "exit": 0,
+  "elapsed_seconds": 115.87,
+  "log_bytes": 36431,
+  "olean_sha256": "74404b7b81714c2f1b0274c76d2db4d5e43422aa6913cab2e09b95e2664a9321"
+}

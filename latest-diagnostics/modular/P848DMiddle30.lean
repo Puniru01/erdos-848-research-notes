@@ -1,0 +1,58 @@
+import P848DMiddle29
+import Mathlib.Algebra.BigOperators.Field
+import Mathlib.Algebra.Order.BigOperators.Group.Finset
+import Mathlib.Algebra.Order.BigOperators.GroupWithZero.Finset
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
+import Mathlib.Analysis.Complex.ExponentialBounds
+import Mathlib.Analysis.Real.Sqrt
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
+import Mathlib.Combinatorics.Enumerative.InclusionExclusion
+import Mathlib.Data.Finset.Card
+import Mathlib.Data.Finset.Interval
+import Mathlib.Data.Int.ModEq
+import Mathlib.Data.List.GetD
+import Mathlib.Data.Nat.Bitwise
+import Mathlib.Data.Nat.Count
+import Mathlib.Data.Nat.GCD.BigOperators
+import Mathlib.Data.Nat.ModEq
+import Mathlib.Data.Nat.Prime.Int
+import Mathlib.Data.Nat.Sqrt
+import Mathlib.Data.Nat.Squarefree
+import Mathlib.Data.ZMod.Basic
+import Mathlib.FieldTheory.Finite.Basic
+import Mathlib.NumberTheory.LegendreSymbol.Basic
+import Mathlib.NumberTheory.PrimeCounting
+import Mathlib.NumberTheory.PrimesCongruentOne
+import Mathlib.NumberTheory.Primorial
+import Mathlib.Order.Interval.Finset.Nat
+import Mathlib.RingTheory.PrincipalIdealDomain
+import Mathlib.Tactic.FieldSimp
+import Mathlib.Tactic.GCongr
+import Mathlib.Tactic.IntervalCases
+import Mathlib.Tactic.Linarith
+import Mathlib.Tactic.LinearCombination
+import Mathlib.Tactic.NormNum
+import Mathlib.Tactic.NormNum.Prime
+import Mathlib.Tactic.Positivity
+import Mathlib.Tactic.Push
+import Mathlib.Tactic.Ring
+import Mathlib.Tactic.Tauto
+import Mathlib.Tactic.Zify
+
+namespace Middle848
+open scoped BigOperators Finset Nat.Prime
+namespace OMA.P_Erdos848_R1_H2_R1_H1
+open Finset
+lemma pi4_37_400_le : ((Nat.primesLE 400).filter (fun p => p % 4 = 1 ∧ 37 ≤ p)).card ≤ 33 := by
+  have hsub : (Nat.primesLE 400).filter (fun p => p % 4 = 1 ∧ 37 ≤ p) ⊆
+      (primes400.filter (fun p => p % 4 == 1 && 37 ≤ p)).toFinset := fun p hp => by
+    have ⟨hm, h4, h37⟩ := Finset.mem_filter.mp hp
+    have ⟨hle, hpr⟩ := Nat.mem_primesLE.mp hm
+    exact List.mem_toFinset.mpr (List.mem_filter.mpr ⟨prime_le_400_mem hpr hle, by simp [h4, h37]⟩)
+  have hlen : (primes400.filter (fun p => p % 4 == 1 && 37 ≤ p)).length ≤ 33 := by decide +kernel
+  exact ((Finset.card_le_card hsub).trans (List.toFinset_card_le _)).trans hlen
+
+
+end OMA.P_Erdos848_R1_H2_R1_H1
+
+end Middle848

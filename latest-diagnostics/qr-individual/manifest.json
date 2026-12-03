@@ -1,0 +1,123 @@
+{
+  "scope": "Individual current-branch-method diagnostics; older six statement passes are retained as historical evidence and current changed bodies are checked separately.",
+  "source_sha256": "27aff5257c427ef54088bddc248345941cac8d33a5deaefd8a598f4eadf247db",
+  "certificates": [
+    {
+      "name": "cert_ib_cop_10M",
+      "file": "cert_ib_cop_10M.lean",
+      "sha256": "7c8a53ce150525679b20b264cdce2193d78305e6e6b28f4bbb59ffe03d57f28b"
+    },
+    {
+      "name": "cert_ib_cop_40M",
+      "file": "cert_ib_cop_40M.lean",
+      "sha256": "fbe68e1f2344d70b8763df2e1f63c4c0152f1195b28b7b26ace9069479e40832"
+    },
+    {
+      "name": "cert_ib_cop_160M",
+      "file": "cert_ib_cop_160M.lean",
+      "sha256": "8c6284c481bcd798ff5303ec1921c82ac2ab35080170c3d0b50eaf9f4f3b214b"
+    },
+    {
+      "name": "cert_ib_even2_10M",
+      "file": "cert_ib_even2_10M.lean",
+      "sha256": "244412cc703b0ab1440167f40222faef501e5e8a7b6d81ea5cfca1f5b5d41c53"
+    },
+    {
+      "name": "cert_ib_even4_10M",
+      "file": "cert_ib_even4_10M.lean",
+      "sha256": "8650b0438eb53d66ec21a0097b85ff9c53bbb535313c1ec4f9a500aa7072f6bf"
+    },
+    {
+      "name": "cert_ib_even2_40M",
+      "file": "cert_ib_even2_40M.lean",
+      "sha256": "f1580be9ec3c9b0255033bf7874e0b181b6c7478e4b587c9d81c7af5b0e42ea7"
+    },
+    {
+      "name": "cert_ib_even4_40M",
+      "file": "cert_ib_even4_40M.lean",
+      "sha256": "22494c27b02c0dc046984050671294bb78423086efaa11f564ae7e1e67428d58"
+    },
+    {
+      "name": "cert_ib_even2_160M",
+      "file": "cert_ib_even2_160M.lean",
+      "sha256": "4b82ba094589cfc1135df65c026fdb603a237d051a958155f3a80ad8e2ad148b"
+    },
+    {
+      "name": "cert_ib_even4_160M",
+      "file": "cert_ib_even4_160M.lean",
+      "sha256": "f653abeeb5db5f4113f60c145dbc90cbbeb96698d850b58ec095db58340ab1d7"
+    },
+    {
+      "name": "cert_ib_div3_10M",
+      "file": "cert_ib_div3_10M.lean",
+      "sha256": "7e917db1a324475c9285625a7f70c3fc9393292244fbe94f3e69c91fe1120f76"
+    },
+    {
+      "name": "cert_ib_div3_40M",
+      "file": "cert_ib_div3_40M.lean",
+      "sha256": "16d0443ff790fa2f7ea83c3e909579f67322331ed1961c1d206fe5154173d7d6"
+    },
+    {
+      "name": "cert_ib_div3_160M",
+      "file": "cert_ib_div3_160M.lean",
+      "sha256": "fd36038e4b44aae55b5db8e25672d3fafa1d2f4caa5bf9131f37327bb3770ab3"
+    },
+    {
+      "name": "cert_gen_odd_10M",
+      "existing_validation": "sequential-slices/qr-three-level-unlimited.json"
+    },
+    {
+      "name": "cert_gen_odd_40M",
+      "file": "cert_gen_odd_40M.lean",
+      "sha256": "727ea1cfdfd58645336075d0b74d68e209c26804274fb22dacf975044ae901c1"
+    },
+    {
+      "name": "cert_gen_odd_160M",
+      "file": "cert_gen_odd_160M.lean",
+      "sha256": "7325d5d837c961ea643e6761abe5ae48b815e1be1ec585aafcf686d483d8e09c",
+      "validation_record": "sequential-slices/qr-gen-odd-160M-isolated.json"
+    },
+    {
+      "name": "cert_gen_even2_10M",
+      "prior_statement_validation": "middle-slices/repair-results.json:P848ParityRepaired",
+      "file": "cert_gen_even2_10M.lean",
+      "sha256": "32ad9beee529bf7819bf367a30ef2285b2a6c47631f4be0478fbb15662729da6",
+      "scope": "Recheck the newly changed branch proof, even though the old certificate statement already had a Lean pass"
+    },
+    {
+      "name": "cert_gen_even4_10M",
+      "prior_statement_validation": "middle-slices/repair-results.json:P848ParityRepaired",
+      "file": "cert_gen_even4_10M.lean",
+      "sha256": "1f38eaeca5d56ea4da89e8ba3a92aa6ca4b2ec727a1156be10be53d5e630c584",
+      "scope": "Recheck the newly changed branch proof, even though the old certificate statement already had a Lean pass"
+    },
+    {
+      "name": "cert_gen_even2_40M",
+      "prior_statement_validation": "middle-slices/repair-results.json:P848ParityRepaired",
+      "file": "cert_gen_even2_40M.lean",
+      "sha256": "4644b629675a3874fcccfb5a58a4c8d20dd18e1ac9468afaedc61ff881e01d83",
+      "scope": "Recheck the newly changed branch proof, even though the old certificate statement already had a Lean pass"
+    },
+    {
+      "name": "cert_gen_even4_40M",
+      "prior_statement_validation": "middle-slices/repair-results.json:P848ParityRepaired",
+      "file": "cert_gen_even4_40M.lean",
+      "sha256": "e59f8d0b78a4a3d8577a679def876eba48a8ee2c2068751610e8de0f6965e62f",
+      "scope": "Recheck the newly changed branch proof, even though the old certificate statement already had a Lean pass"
+    },
+    {
+      "name": "cert_gen_even2_160M",
+      "prior_statement_validation": "middle-slices/repair-results.json:P848ParityRepaired",
+      "file": "cert_gen_even2_160M.lean",
+      "sha256": "e17c9cf037521b16aeaeca6ce625eeaf1dd33752216630b6cf6c83657c907220",
+      "scope": "Recheck the newly changed branch proof, even though the old certificate statement already had a Lean pass"
+    },
+    {
+      "name": "cert_gen_even4_160M",
+      "prior_statement_validation": "middle-slices/repair-results.json:P848ParityRepaired",
+      "file": "cert_gen_even4_160M.lean",
+      "sha256": "e0a5ac2306a208717df1d3caf3bdef74b1a78fb229ede49185d7c14267fcd15b",
+      "scope": "Recheck the newly changed branch proof, even though the old certificate statement already had a Lean pass"
+    }
+  ]
+}

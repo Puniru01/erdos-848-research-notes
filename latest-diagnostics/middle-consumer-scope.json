@@ -1,0 +1,7 @@
+{
+  "source_sha256": "27aff5257c427ef54088bddc248345941cac8d33a5deaefd8a598f4eadf247db",
+  "original_first_line": 13944,
+  "original_last_line": 16457,
+  "scope": "All original post-VerifiedEngine declarations before constructor, including two unused lemmas; no new axioms or assumptions. Existing E parameter retained.",
+  "slice_sha256": "87c1834e088a02a715e3d37012aea75ae7177731d82b4230f07efb0d473b8033"
+}

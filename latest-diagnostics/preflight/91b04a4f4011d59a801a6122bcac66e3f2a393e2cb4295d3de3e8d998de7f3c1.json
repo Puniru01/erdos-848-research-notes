@@ -1,0 +1,59 @@
+{
+  "checked_at": "2026-12-03T21:33:00+08:00",
+  "source_sha256": "91b04a4f4011d59a801a6122bcac66e3f2a393e2cb4295d3de3e8d998de7f3c1",
+  "source_bytes": 1757694,
+  "official_base": "70576934ae65aa5adf6bfe98a454961dbbdedb58",
+  "official_static_guard": "passed",
+  "frozen_statement_sha256": "5fdf5118d8885ea1f31db93495d892ac7e51ea1b94c85123465b228387c69a46",
+  "assigned_file": "lean/Conjectures/Erdos/P848.lean",
+  "assigned_module": "Conjectures.Erdos.P848",
+  "compiler": "Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "packages": [
+    {
+      "name": "mathlib",
+      "revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+      "tracked_tree_clean": true
+    },
+    {
+      "name": "plausible",
+      "revision": "054b228ce0ac61d767c6e71ba73a24728f191b72",
+      "tracked_tree_clean": true
+    },
+    {
+      "name": "LeanSearchClient",
+      "revision": "4fb58e749ef3fc0395fe274f6cab70c2ea85f1c9",
+      "tracked_tree_clean": true
+    },
+    {
+      "name": "importGraph",
+      "revision": "8370c640afcd1cc3fb1cb9bf1560cc66eafee5e0",
+      "tracked_tree_clean": true
+    },
+    {
+      "name": "proofwidgets",
+      "revision": "2f0f3520daeac2d9310ff25b7a877a0e5cdaa203",
+      "tracked_tree_clean": true
+    },
+    {
+      "name": "aesop",
+      "revision": "66ff77cf0c4c898799e4b94d14db55f7a02d0c5a",
+      "tracked_tree_clean": true
+    },
+    {
+      "name": "Qq",
+      "revision": "ff055a2fcc835935e0ae607339b455a5f5896b4b",
+      "tracked_tree_clean": true
+    },
+    {
+      "name": "batteries",
+      "revision": "b4b25a3886a16daacaf6615c2eea7170a6e8f458",
+      "tracked_tree_clean": true
+    },
+    {
+      "name": "Cli",
+      "revision": "50810f72af7618bee62fe9800dc26e806c188703",
+      "tracked_tree_clean": true
+    }
+  ],
+  "scope": "Static/filename/frozen statement/dependency checks only; no full compile or replay claim"
+}

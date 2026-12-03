@@ -1,0 +1,7 @@
+{
+  "source_sha256": "ad755021294e3de228e1c0c89815d1ef355dfd382366692a8efa3a0caa3dfe97",
+  "exit": 1,
+  "elapsed_seconds": 37.59,
+  "scope": "Exact frozen interface using filter_congr_decidable",
+  "log": "research-work\\erdos-848\\failure-diagnostics\\frozen-interface-repaired.log"
+}

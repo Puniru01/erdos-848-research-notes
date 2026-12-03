@@ -1,0 +1,425 @@
+{
+  "scope": "Diagnostic-only IO progress markers; never a submission candidate",
+  "mapping": [
+    {
+      "tag": "DECL_8",
+      "line": 8,
+      "text": "private def smallPrimes181 : List ℕ :="
+    },
+    {
+      "tag": "DECL_14",
+      "line": 14,
+      "text": "private def isPrimeCand32k (n : ℕ) : Bool :="
+    },
+    {
+      "tag": "DECL_20",
+      "line": 20,
+      "text": "private lemma isPrimeCand32k_imp_prime {n : ℕ} (hn : n ≤ 32760) (hc : isPrimeCand32k n = true) :"
+    },
+    {
+      "tag": "STEP_28",
+      "line": 28,
+      "text": "have hchk : ∀ m : Fin 182, smallPrimes181.contains m.val = true → m.val.Prime := by decide +kernel"
+    },
+    {
+      "tag": "STEP_32",
+      "line": 32,
+      "text": "have hsq : n.minFac ^ 2 ≤ n := Nat.minFac_sq_le_self (by omega) hnp"
+    },
+    {
+      "tag": "STEP_33",
+      "line": 33,
+      "text": "have hm181 : n.minFac ≤ 181 := by nlinarith"
+    },
+    {
+      "tag": "STEP_34",
+      "line": 34,
+      "text": "have hmp : n.minFac.Prime := Nat.minFac_prime (by omega)"
+    },
+    {
+      "tag": "STEP_35",
+      "line": 35,
+      "text": "have hchk : ∀ q : Fin 182, q.val.Prime → q.val ∈ smallPrimes181 := by decide +kernel"
+    },
+    {
+      "tag": "STEP_36",
+      "line": 36,
+      "text": "have hmem : n.minFac ∈ smallPrimes181 := hchk ⟨n.minFac, by omega⟩ hmp"
+    },
+    {
+      "tag": "STEP_37",
+      "line": 37,
+      "text": "have hne := List.all_eq_true.mp hc n.minFac hmem"
+    },
+    {
+      "tag": "DECL_42",
+      "line": 42,
+      "text": "private def log2Quarter (n : ℕ) : ℕ :="
+    },
+    {
+      "tag": "DECL_54",
+      "line": 54,
+      "text": "private lemma two_pow_log2Quarter_le {n : ℕ} (hn : 2 ≤ n) : 2 ^ log2Quarter n ≤ n ^ 4 := by"
+    },
+    {
+      "tag": "STEP_56",
+      "line": 56,
+      "text": "have hnot : ¬ n < 2 := by omega"
+    },
+    {
+      "tag": "STEP_57",
+      "line": 57,
+      "text": "rw [if_neg hnot]"
+    },
+    {
+      "tag": "STEP_59",
+      "line": 59,
+      "text": "have hn4 : n * n * n * n = n ^ 4 := by ring"
+    },
+    {
+      "tag": "STEP_60",
+      "line": 60,
+      "text": "rw [hn4]"
+    },
+    {
+      "tag": "STEP_69",
+      "line": 69,
+      "text": "calc 2 ^ (4 * Nat.log2 n) = (2 ^ Nat.log2 n) ^ 4 := by rw [mul_comm, pow_mul]"
+    },
+    {
+      "tag": "DECL_73",
+      "line": 73,
+      "text": "private def statsStep (n : ℕ) : ℕ × ℕ × ℕ :="
+    },
+    {
+      "tag": "DECL_79",
+      "line": 79,
+      "text": "private def add3 (a b : ℕ × ℕ × ℕ) : ℕ × ℕ × ℕ :="
+    },
+    {
+      "tag": "DECL_83",
+      "line": 83,
+      "text": "private def statsPow2 : ℕ → ℕ → ℕ × ℕ × ℕ"
+    },
+    {
+      "tag": "DECL_88",
+      "line": 88,
+      "text": "private lemma statsPow2_eq_sums (k start : ℕ) :"
+    },
+    {
+      "tag": "STEP_94",
+      "line": 94,
+      "text": "have hIco : Finset.Ico start (start + 2 ^ 0) = {start} := by"
+    },
+    {
+      "tag": "STEP_96",
+      "line": 96,
+      "text": "rw [hIco]; simp [statsPow2]"
+    },
+    {
+      "tag": "STEP_98",
+      "line": 98,
+      "text": "have h1 := ih start"
+    },
+    {
+      "tag": "STEP_99",
+      "line": 99,
+      "text": "have h2 := ih (start + 2 ^ k)"
+    },
+    {
+      "tag": "STEP_100",
+      "line": 100,
+      "text": "have hsplit : Finset.Ico start (start + 2 ^ (k + 1)) ="
+    },
+    {
+      "tag": "STEP_103",
+      "line": 103,
+      "text": "have hdisj : Disjoint (Finset.Ico start (start + 2 ^ k))"
+    },
+    {
+      "tag": "STEP_105",
+      "line": 105,
+      "text": "rw [Finset.disjoint_left]; intro x hx1 hx2; simp only [Finset.mem_Ico] at hx1 hx2; omega"
+    },
+    {
+      "tag": "STEP_106",
+      "line": 106,
+      "text": "rw [hsplit, Finset.sum_union hdisj, Finset.sum_union hdisj, Finset.sum_union hdisj]"
+    },
+    {
+      "tag": "DECL_110",
+      "line": 110,
+      "text": "private lemma theta_32768_ge (hstats : statsPow2 15 0 = (3512, 1746, 185835)) : (185835 : ℝ) * Real.log 2 ≤ 4 * Erdos848PrimeSum.θ 32768 := by"
+    },
+    {
+      "tag": "STEP_111",
+      "line": 111,
+      "text": "have hsum : ∑ x ∈ Finset.Ico 0 32768, (statsStep x).2.2 = 185835 := by"
+    },
+    {
+      "tag": "STEP_112",
+      "line": 112,
+      "text": "have h := (statsPow2_eq_sums 15 0).2.2"
+    },
+    {
+      "tag": "STEP_113",
+      "line": 113,
+      "text": "rw [hstats] at h"
+    },
+    {
+      "tag": "STEP_114",
+      "line": 114,
+      "text": "have h0 : (0 : ℕ) + 2 ^ 15 = 32768 := by norm_num"
+    },
+    {
+      "tag": "STEP_115",
+      "line": 115,
+      "text": "rw [h0] at h; exact h.symm"
+    },
+    {
+      "tag": "STEP_116",
+      "line": 116,
+      "text": "rw [Erdos848PrimeSum.theta_eq_sum_primesLE_log]"
+    },
+    {
+      "tag": "STEP_117",
+      "line": 117,
+      "text": "have hsub : ((Finset.Ico 0 32768).filter (fun x => isPrimeCand32k x = true ∧ x ≤ 32760)) ⊆"
+    },
+    {
+      "tag": "STEP_120",
+      "line": 120,
+      "text": "have ⟨_, hc, hle⟩ := Finset.mem_filter.mp hx"
+    },
+    {
+      "tag": "STEP_122",
+      "line": 122,
+      "text": "have h1 : (185835 : ℕ) ="
+    },
+    {
+      "tag": "STEP_125",
+      "line": 125,
+      "text": "apply hsum.symm.trans"
+    },
+    {
+      "tag": "STEP_126",
+      "line": 126,
+      "text": "have hzero : ∑ x ∈ (Finset.Ico 0 32768).filter"
+    },
+    {
+      "tag": "STEP_128",
+      "line": 128,
+      "text": "apply Finset.sum_eq_zero; intro x hx"
+    },
+    {
+      "tag": "STEP_129",
+      "line": 129,
+      "text": "have hnot := (Finset.mem_filter.mp hx).2"
+    },
+    {
+      "tag": "STEP_135",
+      "line": 135,
+      "text": "have hgood : (∑ x ∈ (Finset.Ico 0 32768).filter (fun x => isPrimeCand32k x = true ∧ x ≤ 32760), (statsStep x).2.2) = (∑ x ∈ (Finset.Ico 0 32768).filter (fun x => isPrimeCand32k x = true ∧ x ≤ 32760), log2Quarter x) := by"
+    },
+    {
+      "tag": "STEP_136",
+      "line": 136,
+      "text": "apply Finset.sum_congr rfl; intro x hx"
+    },
+    {
+      "tag": "STEP_137",
+      "line": 137,
+      "text": "have ⟨hc, hle⟩ := (Finset.mem_filter.mp hx).2"
+    },
+    {
+      "tag": "STEP_139",
+      "line": 139,
+      "text": "calc"
+    },
+    {
+      "tag": "STEP_146",
+      "line": 146,
+      "text": "calc (185835 : ℝ) * Real.log 2"
+    },
+    {
+      "tag": "DECL_170",
+      "line": 170,
+      "text": "private lemma prime_count_32k_combine_real (x c t₀ tₓ ell : ℝ)"
+    },
+    {
+      "tag": "STEP_174",
+      "line": 174,
+      "text": "apply (mul_le_mul_iff_right₀ hell).mp"
+    },
+    {
+      "tag": "STEP_175",
+      "line": 175,
+      "text": "calc"
+    },
+    {
+      "tag": "DECL_184",
+      "line": 184,
+      "text": "private lemma prime_count_32k_combine_nat (a s l x : ℕ)"
+    },
+    {
+      "tag": "DECL_189",
+      "line": 189,
+      "text": "private lemma prime_count_32k_combine_mod4 (a s l x : ℕ)"
+    },
+    {
+      "tag": "DECL_194",
+      "line": 194,
+      "text": "private lemma prime_count_32k_gt (hstats : statsPow2 15 0 = (3512, 1746, 185835)) {X : ℕ} (hX : 32768 ≤ X) :"
+    },
+    {
+      "tag": "STEP_197",
+      "line": 197,
+      "text": "have hdisj : Disjoint (Nat.primesLE 32768) L := Finset.disjoint_left.mpr fun p hp1 hp2 => by"
+    },
+    {
+      "tag": "STEP_198",
+      "line": 198,
+      "text": "have h1 := (Nat.mem_primesLE.mp hp1).1; have h2 := (Finset.mem_filter.mp hp2).2; omega"
+    },
+    {
+      "tag": "STEP_199",
+      "line": 199,
+      "text": "have hunion : Nat.primesLE 32768 ∪ L ⊆ Nat.primesLE X := fun p hp => by"
+    },
+    {
+      "tag": "STEP_203",
+      "line": 203,
+      "text": "have hLtheta : (L.card : ℝ) * (15 * Real.log 2) + Erdos848PrimeSum.θ 32768 ≤"
+    },
+    {
+      "tag": "STEP_205",
+      "line": 205,
+      "text": "rw [Erdos848PrimeSum.theta_eq_sum_primesLE_log, Erdos848PrimeSum.theta_eq_sum_primesLE_log]"
+    },
+    {
+      "tag": "STEP_206",
+      "line": 206,
+      "text": "have hLlog : (L.card : ℝ) * (15 * Real.log 2) ≤ ∑ p ∈ L, Real.log (p : ℝ) := by"
+    },
+    {
+      "tag": "STEP_207",
+      "line": 207,
+      "text": "calc (L.card : ℝ) * (15 * Real.log 2) = ∑ _p ∈ L, (15 * Real.log 2) := by simp"
+    },
+    {
+      "tag": "STEP_215",
+      "line": 215,
+      "text": "have hsum_union : (∑ p ∈ Nat.primesLE 32768, Real.log (p : ℝ)) + (∑ p ∈ L, Real.log (p : ℝ)) ≤"
+    },
+    {
+      "tag": "STEP_217",
+      "line": 217,
+      "text": "rw [← Finset.sum_union hdisj]"
+    },
+    {
+      "tag": "STEP_218",
+      "line": 218,
+      "text": "apply Finset.sum_le_sum_of_subset_of_nonneg hunion"
+    },
+    {
+      "tag": "STEP_220",
+      "line": 220,
+      "text": "calc"
+    },
+    {
+      "tag": "STEP_227",
+      "line": 227,
+      "text": "have hupper := Erdos848PrimeSum.theta_le_log4_mul X"
+    },
+    {
+      "tag": "STEP_228",
+      "line": 228,
+      "text": "have hlog4 : Real.log 4 = 2 * Real.log 2 := by"
+    },
+    {
+      "tag": "STEP_229",
+      "line": 229,
+      "text": "rw [show (4 : ℝ) = 2 ^ 2 by norm_num, Real.log_pow]; norm_num"
+    },
+    {
+      "tag": "STEP_230",
+      "line": 230,
+      "text": "rw [hlog4] at hupper"
+    },
+    {
+      "tag": "STEP_231",
+      "line": 231,
+      "text": "have hth := theta_32768_ge hstats"
+    },
+    {
+      "tag": "STEP_232",
+      "line": 232,
+      "text": "have hLbound : (60 : ℝ) * (L.card : ℝ) + 185835 ≤ 8 * (X : ℝ) := by"
+    },
+    {
+      "tag": "STEP_236",
+      "line": 236,
+      "text": "exact_mod_cast hLbound"
+    },
+    {
+      "tag": "DECL_239",
+      "line": 239,
+      "text": "private lemma prime_count_32k (hstats : statsPow2 15 0 = (3512, 1746, 185835)) (hpi : (Nat.primesLE 32768).card ≤ 3512) {X : ℕ} (hX : 32768 ≤ X) :"
+    },
+    {
+      "tag": "STEP_243",
+      "line": 243,
+      "text": "have hpart : L.card + S.card = (Nat.primesLE X).card := Finset.card_filter_add_card_filter_not _"
+    },
+    {
+      "tag": "STEP_244",
+      "line": 244,
+      "text": "have hSsub : S ⊆ Nat.primesLE 32768 := fun p hp => by"
+    },
+    {
+      "tag": "STEP_245",
+      "line": 245,
+      "text": "have ⟨hm, hle⟩ := Finset.mem_filter.mp hp"
+    },
+    {
+      "tag": "STEP_247",
+      "line": 247,
+      "text": "have hScard : S.card ≤ 3512 := (Finset.card_le_card hSsub).trans hpi"
+    },
+    {
+      "tag": "STEP_248",
+      "line": 248,
+      "text": "have hL : 60 * L.card + 185835 ≤ 8 * X := prime_count_32k_gt hstats hX"
+    },
+    {
+      "tag": "DECL_252",
+      "line": 252,
+      "text": "private lemma prime_count_32k_mod4 (hstats : statsPow2 15 0 = (3512, 1746, 185835)) (hpi4 : ((Nat.primesLE 32768).filter (fun p => p % 4 = 1)).card ≤ 1746) {X : ℕ} (hX : 32768 ≤ X) :"
+    },
+    {
+      "tag": "STEP_254",
+      "line": 254,
+      "text": "have hsub : (Nat.primesLE X).filter (fun p => p % 4 = 1) ⊆"
+    },
+    {
+      "tag": "STEP_257",
+      "line": 257,
+      "text": "have ⟨hm, hm4⟩ := Finset.mem_filter.mp hp"
+    },
+    {
+      "tag": "STEP_262",
+      "line": 262,
+      "text": "have hcard := (Finset.card_le_card hsub).trans (Finset.card_union_le _ _)"
+    },
+    {
+      "tag": "STEP_263",
+      "line": 263,
+      "text": "have hS := hpi4"
+    },
+    {
+      "tag": "STEP_264",
+      "line": 264,
+      "text": "have hL := prime_count_32k_gt hstats hX"
+    }
+  ]
+}

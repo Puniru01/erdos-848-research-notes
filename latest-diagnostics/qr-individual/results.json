@@ -1,0 +1,106 @@
+[
+  {
+    "name": "cert_ib_cop_10M",
+    "validation": "<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\sequential-slices\\individual-cert_ib_cop_10M-7c8a53ce1505.json",
+    "exit": 0
+  },
+  {
+    "name": "cert_ib_cop_40M",
+    "validation": "<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\sequential-slices\\individual-cert_ib_cop_40M-fbe68e1f2344.json",
+    "exit": 0
+  },
+  {
+    "name": "cert_ib_cop_160M",
+    "validation": "<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\sequential-slices\\individual-cert_ib_cop_160M-8c6284c481bc.json",
+    "exit": 0
+  },
+  {
+    "name": "cert_ib_even2_10M",
+    "validation": "<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\sequential-slices\\individual-cert_ib_even2_10M-244412cc703b.json",
+    "exit": 0
+  },
+  {
+    "name": "cert_ib_even4_10M",
+    "validation": "<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\sequential-slices\\individual-cert_ib_even4_10M-8650b0438eb5.json",
+    "exit": 0
+  },
+  {
+    "name": "cert_ib_even2_40M",
+    "validation": "<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\sequential-slices\\individual-cert_ib_even2_40M-f1580be9ec3c.json",
+    "exit": 0
+  },
+  {
+    "name": "cert_ib_even4_40M",
+    "validation": "<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\sequential-slices\\individual-cert_ib_even4_40M-22494c27b02c.json",
+    "exit": 0
+  },
+  {
+    "name": "cert_ib_even2_160M",
+    "validation": "<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\sequential-slices\\individual-cert_ib_even2_160M-4b82ba094589.json",
+    "exit": 0
+  },
+  {
+    "name": "cert_ib_even4_160M",
+    "validation": "<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\sequential-slices\\individual-cert_ib_even4_160M-f653abeeb5db.json",
+    "exit": 0
+  },
+  {
+    "name": "cert_ib_div3_10M",
+    "validation": "<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\sequential-slices\\individual-cert_ib_div3_10M-7e917db1a324.json",
+    "exit": 0
+  },
+  {
+    "name": "cert_ib_div3_40M",
+    "validation": "<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\sequential-slices\\individual-cert_ib_div3_40M-16d0443ff790.json",
+    "exit": 0
+  },
+  {
+    "name": "cert_ib_div3_160M",
+    "validation": "<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\sequential-slices\\individual-cert_ib_div3_160M-fd36038e4b44.json",
+    "exit": 0
+  },
+  {
+    "name": "cert_gen_odd_10M",
+    "existing_validation": "sequential-slices/qr-three-level-unlimited.json"
+  },
+  {
+    "name": "cert_gen_odd_40M",
+    "validation": "<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\sequential-slices\\individual-cert_gen_odd_40M-727ea1cfdfd5.json",
+    "exit": 0
+  },
+  {
+    "name": "cert_gen_odd_160M",
+    "validation": "<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\sequential-slices\\qr-gen-odd-160M-isolated.json",
+    "exit": 0
+  },
+  {
+    "name": "cert_gen_even2_10M",
+    "validation": "<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\sequential-slices\\individual-cert_gen_even2_10M-32ad9beee529.json",
+    "exit": 0
+  },
+  {
+    "name": "cert_gen_even4_10M",
+    "validation": "<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\sequential-slices\\individual-cert_gen_even4_10M-1f38eaeca5d5.json",
+    "exit": 0
+  },
+  {
+    "name": "cert_gen_even2_40M",
+    "validation": "<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\sequential-slices\\individual-cert_gen_even2_40M-4644b629675a.json",
+    "exit": 0
+  },
+  {
+    "name": "cert_gen_even4_40M",
+    "validation": "<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\sequential-slices\\individual-cert_gen_even4_40M-e59f8d0b78a4.json",
+    "exit": 0
+  },
+  {
+    "name": "cert_gen_even2_160M",
+    "validation": "<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\sequential-slices\\individual-cert_gen_even2_160M-e17c9cf03752.json",
+    "exit": 0
+  },
+  {
+    "name": "cert_gen_even4_160M",
+    "validation": "<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\sequential-slices\\individual-cert_gen_even4_160M-e0a5ac2306a2.json",
+    "exit": 0
+  }
+]

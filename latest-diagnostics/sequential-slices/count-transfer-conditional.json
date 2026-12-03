@@ -1,0 +1,25 @@
+{
+  "source": "<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\modular\\CountTransferConditional.lean",
+  "source_sha256": "8bb6682d1962c2daca4a0a8c1d0c403fe41be56ab62a1a80c7f0c734d8cc61f1",
+  "source_bytes": 14355,
+  "argv": [
+    "<USER_HOME>\\.elan\\toolchains\\leanprover--lean4---v4.36.0\\bin\\lean.exe",
+    "--threads=1",
+    "--tstack=65536",
+    "--json",
+    "-DmaxErrors=1",
+    "-DElab.async=false",
+    "-o",
+    "<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\modular\\CountTransferConditional.olean",
+    "<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\modular\\CountTransferConditional.lean"
+  ],
+  "started_at": "2026-12-03T20:00:35+08:00",
+  "timeout_seconds": 600,
+  "scope": "diagnostic slice; not a full submitted-file pass",
+  "pid": 3712,
+  "exit": 1,
+  "elapsed_seconds": 394.87,
+  "log_bytes": 2831,
+  "source_snapshot": "<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\history\\count-transfer-conditional\\CountTransferConditional.lean",
+  "snapshot_note": "Earlier input recovered by reversing the documented later patch; SHA256 matches the original execution record exactly."
+}

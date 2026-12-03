@@ -1,0 +1,17 @@
+{
+  "sha256": "91b04a4f4011d59a801a6122bcac66e3f2a393e2cb4295d3de3e8d998de7f3c1",
+  "bytes": 1757694,
+  "status": "stopped_at_user_request",
+  "whole_file_compilation": "unverified",
+  "whole_file_kernel_replay": "unverified",
+  "official_submission_of_this_sha": false,
+  "actual_incremental_prefixes_passed": 15,
+  "actual_incremental_prefixes_total": 16,
+  "actual_middle_engine_assembly": "passed",
+  "qr_certificates_joined_in_actual_prefix": 21,
+  "final_full_input": "cancelled at user request; no complete-file success",
+  "frozen_statement_sha256": "5fdf5118d8885ea1f31db93495d892ac7e51ea1b94c85123465b228387c69a46",
+  "lean": "4.36.0",
+  "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "scope_note": "Prefix and component passes do not establish a full-file compilation or kernel replay pass."
+}

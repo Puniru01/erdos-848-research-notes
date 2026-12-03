@@ -1,57 +1,36 @@
-# Erdős #848 的 Lean 移植候选与研究记录
+# Erdős #848 的 Lean 改编与排错记录
 
-本仓库保存截至 2026 年 12 月 3 日整理的 #848 单文件候选、来源材料、局部组件、生成脚本和核验日志。研究已暂停。
+这份研究已于 2026 年 12 月 3 日按用户决定停止。本仓库公开已有源码、来源材料、修补、诊断脚本和核验记录，不主张新的数学证明或优先权。
 
-**当前候选已通过所附平台工具的本地静态检查。整份文件尚无编译通过记录，也尚无独立内核复核通过记录。** 当前文件为 1,744,011 字节，SHA-256 为 `08a6293781869e483d002168a5c71961cd0d45fe283cfa3f0cb1bc4e13d35d61`。部分组件的成功记录、旧版本报错和超时日志一并保留，记录的适用范围由各自的源码哈希确定。
+**当前版本没有整份文件编译通过记录，也没有独立内核复核通过记录；本版未提交平台。** 本地只完成了 15/16 个完整源码增量前缀。最后的全文检查在用户要求停止时取消。
 
-本次发布是个人研究归档。平台正式证明提交状态为未提交。最后一次成功读取平台目录的时间为北京时间 2026-12-03 03:22，`L-erdos-p848` 当时处于 `working`，冻结声明哈希为空。候选定理暂名 `Erdos848Desk.proposed_target`，与未来冻结声明的匹配仍待核对。
+## 当前文件
 
-## 从这里开始
+- [最后保留的单文件源码](current/P848.lean)：1,757,694 字节，SHA-256 为 `91b04a4f4011d59a801a6122bcac66e3f2a393e2cb4295d3de3e8d998de7f3c1`。
+- [逐项核验状态](current/VALIDATION.md) · [机器可读状态](current/candidate_status.json) · [冻结声明](current/frozen_statement.txt)。
+- [本轮诊断材料](latest-diagnostics/)：包括成功、失败、超时、取消和未编译试验，须按各自源码哈希区分。
+- [来源与作者](notes/PROVENANCE.md) · [早期发布说明](history/initial-README.md) · [完整性清单](SHA256SUMS.json)。
 
-- [当前单文件候选](research-work/erdos-848/submission-candidate/Erdos848SubmissionCandidate.lean)
-- [候选大小、哈希与核验状态](research-work/erdos-848/submission-candidate/candidate_status.json)
-- [核验范围和已有记录](notes/VALIDATION.md)
-- [来源、作者与本地改动](notes/PROVENANCE.md)
-- [侧聊原件到当前候选的两处修补](notes/sidechat-to-current.patch)
-- [文件完整性清单](SHA256SUMS.json)
+目标声明是：对每个自然数 N，区间 [1,N] 中模 25 余 7 的集合满足任意两个元素的乘积加一均不平方自由，并在具有该性质的集合中达到最大基数；量词包括两元素相等。正式目标、文件及定理名称分别保存在冻结声明和状态记录中。
 
-## 候选所陈述的命题
+## 已完成的工作与边界
 
-对每个自然数 $N$，令
+本轮修补了数值义务和冻结入口的实例衔接，将四个计数证明改为先证明通用参数引理再实例化，并将对角权重检查拆成 16 个短证书。15 个成功前缀已接入四个高段、实际中段统计、全部 21 份 QR 证书、实际生产者和 `VerifiedEngine` 汇总装配。小段和最终冻结入口在当前完整文件中的最后一次检查尚未完成。
 
-$$
-R_N=\{n\in\mathbb N:1\le n\le N,\ n\equiv7\pmod{25}\}.
-$$
+四次较早的正式提交均被拒绝，不能把这些旧版回执或本轮局部通过记录称为平台验收。本仓库保留原件及历史记录；较早说明只适用于其中标注的版本。没有向官方讨论区发布本次材料。
 
-候选陈述 $R_N$ 满足对任意 $a,b\in R_N$，$ab+1$ 都含有非平凡的平方因子，并且任意具有相同性质的 $A\subseteq[1,N]$ 都满足 $|A|\le|R_N|$。量词包括 $a=b$。
+## 来源与环境
 
-上述内容是本仓库候选的目标陈述。其整份 Lean 证明的核验状态见文首与状态文件。
+证明主体改编自 Left to Solve 的六份证明和三份归约，固定提交为 `fafcc65e3c617d3fb267f3ccb68e9efdf6c6c1d9`。原作者署名、Apache-2.0 许可证和 NOTICE 均保留。本地工作是版本适配、合并和核验工程。[上游固定版本](https://github.com/lefttosolve2/open-math-agents/tree/fafcc65e3c617d3fb267f3ccb68e9efdf6c6c1d9)
 
-## 来源与改动
+使用 Lean 4.36.0，Mathlib 提交为 `fc4f59e577feb1a4956671bc04ac18aaaf8cd842`。环境锁定文件及更早研究资料保留在原目录层次中。新记录中的本机路径已脱敏；`.olean`、增量快照及其他大型缓存未上传。
 
-证明主体采用 Left to Solve 已公开的六份证明和三份归约，固定版本为 `fafcc65e3c617d3fb267f3ccb68e9efdf6c6c1d9`。本地工作包括接入正整数闭区间表述、合并为单文件、适配 Lean 4.36.0 与锁定版 Mathlib、复用部分素数表，以及调整有限检查的分块和位掩码实现。已有作者署名、许可证和 NOTICE 均随材料保留。[上游固定版本](https://github.com/lefttosolve2/open-math-agents/tree/fafcc65e3c617d3fb267f3ccb68e9efdf6c6c1d9)
-
-侧聊交来的原件为 1,712,391 字节，其 SHA-256 为 `8dfacce8d6dbb54eafdc585a9d97e6df613b300be4b8c96c5ac5b5e5401d6af0`。原件及其状态文件保存在 `research-work/erdos-848/candidate/checked/history/submission-sidechat-8dfacce8/`。当前候选仅在该原件上合入两处已有修补。
-
-- `checked_cold` 使用已有模块编译通过记录的分块证明。
-- `global_mask_covers` 显式给出 `occursByte_marks` 所需的布尔等式。
-
-候选目标声明与原件一致。两处修补后的整份文件仍待编译和独立内核复核。
-
-## 核对归档
-
-安装 Python 3 后，在仓库根目录运行以下命令，可核对文件 SHA-256、候选与原件的状态信息、九份上游文件的 Git blob ID，并对候选运行所附平台静态检查器。
+## 核对材料
 
 ```sh
 python -B verify_archive.py --static
 ```
 
-该命令检查归档完整性和静态格式。数学证明的完整核验需要另行运行 Lean 编译与独立内核复核。
+该命令仅核对文件完整性、来源、状态信息和所附静态检查器，不运行 Lean，不证明目标成立。若要尝试完整编译，需自行准备相同锁定依赖，将 `current/P848.lean` 放到 `lean/Conjectures/Erdos/P848.lean`，再运行 Lean；尚无本仓库提供的全文成功记录可供替代。
 
-环境记录使用 Lean `4.36.0`，Mathlib 提交为 `fc4f59e577feb1a4956671bc04ac18aaaf8cd842`。原环境的 `lean-toolchain` 和 `lake-manifest.json` 保存在 `research-work/erdos-848-checkout/lean/`。若已有同版本 Lake 环境，可以在该环境内用 `lake env lean <候选文件绝对路径>` 尝试整份源码编译。独立内核复核还需要相应的核验工具和生成的模块。
-
-`research-work/erdos-848/` 保留本地目录层次，方便比对历史脚本及日志。原研究脚本中的 `goldbach-work/`、官方 checkout 与构建缓存路径需要按自己的环境准备。生成脚本是研究过程的记录，当前候选应以状态文件中的哈希为准。
-
-## 许可证
-
-源码采用 Apache License 2.0，详见 [LICENSE](LICENSE)、[NOTICE](NOTICE) 与各来源文件的署名。上游九份原始文件、原许可证和原 NOTICE 保存在 `research-work/erdos-848/alternatives/compact-upstream/`。
+源码及原始来源的许可证说明见 [LICENSE](LICENSE) 和 [NOTICE](NOTICE)。

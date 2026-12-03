@@ -1,0 +1,119 @@
+{
+  "recorded_at": "2026-12-03T15:52:54+08:00",
+  "submission_id": "6188ba7d2953735f974e13fac1f48a157944095c",
+  "platform_state": "rejected",
+  "verdict": "REJECTED",
+  "source_sha256": "6b0e842360b0a62f264056b42bbc0921fda76c4359ea5e40cf9df2768d02704d",
+  "platform_check_elapsed_seconds": 566,
+  "diagnostic": "REJECTED (compiler-abort): Lean exited with status 2: nset ℕ hNlo : 5000000 < N hNhi : N < 160000000 hb : b ∈ Icc 1 N h2b : 2 ∣ b hS : ∀ a ∈ S, a ∈ Icc 1 N ∧ (∃ p, Nat.Prime p ∧ N < K * p ∧ p * p ∣ a * b + 1) ∧ ∀ (q : ℕ), Nat.Prime q → K * q ≤ N → ¬q * q ∣ a * b + 1 hb_pos : 0 < b hb_le : b ≤ N hS' : ∀ a ∈ S, a ∈ Icc 1 N ∧ (∃ p, Nat.Prime p ∧ N < K * p ∧ p * p ∣ b * a + 1) ∧ ∀ (q : ℕ), Nat.Prime q → K * q ≤ N → ¬q * q ∣ b * a + 1 hDmem_base : ∀ (K0 :",
+  "diagnostic_scope": "Compiler exit 2; official verifier appends only the final 400 printable characters of Lean output",
+  "source_context_match": {
+    "file": "lean/Conjectures/Erdos/P848.lean",
+    "declaration": "Middle848 private lemma large_any_even_impl",
+    "declaration_start_line": 13613,
+    "local_binding": "hDmem_base",
+    "binding_start_line": 13626,
+    "range": "5000000 < N < 160000000"
+  },
+  "exact_failing_line": [
+    13651,
+    13671,
+    13692,
+    13712,
+    13733,
+    13753
+  ],
+  "cause": "The six simp [h4b] calls for the multiplicity bound in large_any_even_impl leave closed Nat.primeFactors inequalities on pinned Lean 4.36.0 in a source slice. All six diagnostics contain the platform's truncated context. The exact platform exit code was not reproduced locally.",
+  "strikes": 0,
+  "proof_source_modified": true,
+  "resubmitted": true,
+  "local_bound_checks": "Direct pinned Lean --version succeeded in 0.82 seconds; the bounded 25-second direct frozen-interface check timed out",
+  "further_diagnosis": "The repaired large_any_even_impl and all numeric obligations compile. The full candidate and four other affected lemma bodies remain unverified together. A further submission would be a new attempt.",
+  "bounded_middle_compile": {
+    "record": "middle-probe-result.json",
+    "elapsed_seconds": 528.44,
+    "exit": "timeout",
+    "log": "middle-probe-full.log",
+    "log_bytes": 0,
+    "last_observed_private_bytes": 9475457024,
+    "compiler_error_identified": false
+  },
+  "isolated_diagnostics": {
+    "record": "middle-slices/results.json",
+    "log": "middle-slices/P848ParityExact.log",
+    "errors": [
+      {
+        "submitted_line": 13651,
+        "remaining_goal": "2 * 2 ^ #(Nat.primeFactors 4) ≤ 4"
+      },
+      {
+        "submitted_line": 13671,
+        "remaining_goal": "2 ^ #(Nat.primeFactors 2) ≤ 2"
+      },
+      {
+        "submitted_line": 13692,
+        "remaining_goal": "2 * 2 ^ #(Nat.primeFactors 4) ≤ 4"
+      },
+      {
+        "submitted_line": 13712,
+        "remaining_goal": "2 ^ #(Nat.primeFactors 2) ≤ 2"
+      },
+      {
+        "submitted_line": 13733,
+        "remaining_goal": "2 * 2 ^ #(Nat.primeFactors 4) ≤ 4"
+      },
+      {
+        "submitted_line": 13753,
+        "remaining_goal": "2 ^ #(Nat.primeFactors 2) ≤ 2"
+      }
+    ],
+    "quotient_sublemma": "P848ParityLocal passed"
+  },
+  "repair": {
+    "candidate": "middle-slices/P848-repair.lean",
+    "patch": "middle-slices/prime-factor-inequalities.patch",
+    "calls_changed": 21,
+    "scope": "Five middle counting lemmas; closed numeric goals are passed to decide +kernel after simp",
+    "verification": "middle-slices/repair-results.json",
+    "candidate_sha256": "49fd35ad1ce373383fc8b19aa4bf5791839c5c6ff825648c846a7f1484da7769",
+    "static_guard": "passed",
+    "six_original_errors_after_patch": "fixed; exact dependency slice compiled with original certificates",
+    "numeric_obligations": "all 21 compiled as standalone theorems",
+    "five_combined_middle_lemmas": "stopped after 439.08 seconds without diagnostics",
+    "whole_file_compile": "unverified"
+  },
+  "diagnosis_updated_at": "2026-12-03T16:36:46+08:00",
+  "latest_update_at": "2026-12-03T17:33:20+08:00",
+  "additional_confirmed_error": {
+    "kind": "frozen-interface decidability-instance mismatch",
+    "original_exact_alias": "failed in isolated pinned Lean compile",
+    "simple_filter_simp_bridge": "also failed",
+    "repair": "explicit extensional transport for interval membership, filter membership and cardinality",
+    "validation": "frozen-interface-extensional.json",
+    "result": "isolated compile exit 0; not full-file pass"
+  },
+  "second_submission": {
+    "id": "31226e3bdb46becf1e9600e5fd0bd9eb7dc2025f",
+    "verdict": "REJECTED",
+    "diagnostic": "compiler-abort, exit 2; returned tail consists of warnings, so exact abort cause remains unknown",
+    "strikes": 0,
+    "full_status": "../repair-platform-status.json"
+  },
+  "current_submission": {
+    "id": "77447330d6f356296fd9a9e8ff760c2bf52ced2a",
+    "source_sha256": "27aff5257c427ef54088bddc248345941cac8d33a5deaefd8a598f4eadf247db",
+    "state": "rejected",
+    "full_file_pass": false,
+    "independent_replay_pass": false,
+    "diagnostic": "Lean reported a compilation error in the submitted file",
+    "platform_elapsed_seconds": 1557
+  },
+  "latest_progress": "progress.json",
+  "branch_repair_record": "branch-repair.json",
+  "five_middle_body_validation": "sequential-slices/middle-cases-conditional.json",
+  "all_small_diagnostic_validation": "sequential-slices/modular-small-summary.json",
+  "full_middle_branch_check": "sequential-slices/middle-cases-branch-split.json (20-minute timeout, no proof pass)",
+  "all_high_diagnostic_validation": "sequential-slices/modular-high-summary.json",
+  "final_assembly_conditional_validation": "sequential-slices/final-conditional.json",
+  "full_middle_conditional_check": "sequential-slices/full-middle-conditional.json (timeout, not a proof pass)"
+}

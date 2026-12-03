@@ -1,0 +1,23 @@
+{
+  "source": "<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\modular\\P848DSmall01.lean",
+  "source_sha256": "c32c5d47fa404381c3cc2321348d2d1a15db995534292d5f89bf3a4d0f0a3734",
+  "source_bytes": 3611,
+  "argv": [
+    "<USER_HOME>\\.elan\\toolchains\\leanprover--lean4---v4.36.0\\bin\\lean.exe",
+    "--threads=1",
+    "--tstack=65536",
+    "--json",
+    "-DElab.async=false",
+    "-o",
+    "<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\modular\\P848DSmall01.olean",
+    "<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\modular\\P848DSmall01.lean"
+  ],
+  "started_at": "2026-12-03T17:34:32+08:00",
+  "timeout_seconds": 600,
+  "scope": "diagnostic slice; not a full submitted-file pass",
+  "pid": 72,
+  "exit": 0,
+  "elapsed_seconds": 26.41,
+  "log_bytes": 0,
+  "olean_sha256": "ad8098facd1dc10e8684b30666d77a5ceb0e00fc7e88d693f9ff2f375fa3511b"
+}

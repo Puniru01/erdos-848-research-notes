@@ -1,0 +1,23 @@
+{
+  "mode": "compile",
+  "source_sha256": "49fd35ad1ce373383fc8b19aa4bf5791839c5c6ff825648c846a7f1484da7769",
+  "source_bytes": 1744824,
+  "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "argv": [
+    "<USER_HOME>\\.elan\\toolchains\\leanprover--lean4---v4.36.0\\bin\\lean.exe",
+    "--threads=1",
+    "--tstack=65536",
+    "--json",
+    "--root=<WORKSPACE>\\research-work\\erdos-848-checkout\\lean",
+    "-o",
+    "<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\full-build\\Conjectures\\Erdos\\P848.olean",
+    "<WORKSPACE>\\research-work\\erdos-848-checkout\\lean\\Conjectures\\Erdos\\P848.lean"
+  ],
+  "timeout_seconds": 1800,
+  "started_at": "2026-12-03T16:42:21+08:00",
+  "log": "<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\full-build\\49fd35ad1ce373383fc8b19aa4bf5791839c5c6ff825648c846a7f1484da7769.compile.log",
+  "exit": 4294967295,
+  "elapsed_seconds": 1266.36,
+  "log_bytes": 53248,
+  "termination": "Stopped by operator after 1266 seconds because the 7.9-GiB host had sustained memory pressure; no compiler error had been emitted"
+}

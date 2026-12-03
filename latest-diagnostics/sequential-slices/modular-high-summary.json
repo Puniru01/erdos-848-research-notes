@@ -1,0 +1,94 @@
+[
+  {
+    "source": "<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\modular\\P848DBase.lean",
+    "source_sha256": "1f56343a3a9fa524b496f44fce781a750dedd3a0d1d3485f27f8a1777d9d5810",
+    "source_bytes": 35606,
+    "argv": [
+      "<USER_HOME>\\.elan\\toolchains\\leanprover--lean4---v4.36.0\\bin\\lean.exe",
+      "--threads=1",
+      "--tstack=65536",
+      "--json",
+      "-DElab.async=false",
+      "-o",
+      "<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\modular\\P848DBase.olean",
+      "<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\modular\\P848DBase.lean"
+    ],
+    "started_at": "2026-12-03T17:32:22+08:00",
+    "timeout_seconds": 600,
+    "scope": "diagnostic slice; not a full submitted-file pass",
+    "pid": 6888,
+    "exit": 0,
+    "elapsed_seconds": 84.14,
+    "log_bytes": 26327,
+    "olean_sha256": "d56316dee663d3ac374b9ded5592c6487a5fa762da8a53fd1a14c08a48ffc003"
+  },
+  {
+    "source": "<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\modular\\P848DHigh1.lean",
+    "source_sha256": "8a9fb329d809496887bd7bf096be8aca250f7bfeb1a30fcdb55462ddb79e9758",
+    "source_bytes": 51701,
+    "argv": [
+      "<USER_HOME>\\.elan\\toolchains\\leanprover--lean4---v4.36.0\\bin\\lean.exe",
+      "--threads=1",
+      "--tstack=65536",
+      "--json",
+      "-DElab.async=false",
+      "-o",
+      "<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\modular\\P848DHigh1.olean",
+      "<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\modular\\P848DHigh1.lean"
+    ],
+    "started_at": "2026-12-03T18:12:15+08:00",
+    "timeout_seconds": 600,
+    "scope": "diagnostic slice; not a full submitted-file pass",
+    "pid": 19944,
+    "exit": 0,
+    "elapsed_seconds": 44.69,
+    "log_bytes": 3283,
+    "olean_sha256": "383c14f9f5a261502fc8dd1e38cb93729bd19a971e9375272f9e85190e06d747"
+  },
+  {
+    "source": "<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\modular\\P848DHigh2.lean",
+    "source_sha256": "864ee0ffd031816d834a457abe8e24f2816a74766a1003458310ab7d6310844c",
+    "source_bytes": 1877,
+    "argv": [
+      "<USER_HOME>\\.elan\\toolchains\\leanprover--lean4---v4.36.0\\bin\\lean.exe",
+      "--threads=1",
+      "--tstack=65536",
+      "--json",
+      "-DElab.async=false",
+      "-o",
+      "<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\modular\\P848DHigh2.olean",
+      "<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\modular\\P848DHigh2.lean"
+    ],
+    "started_at": "2026-12-03T18:13:00+08:00",
+    "timeout_seconds": 600,
+    "scope": "diagnostic slice; not a full submitted-file pass",
+    "pid": 4232,
+    "exit": 0,
+    "elapsed_seconds": 21.52,
+    "log_bytes": 0,
+    "olean_sha256": "78fa5037f663e69ada43ae79dc9ffe377cac6ea8e0ff2b0425389b663537fa40"
+  },
+  {
+    "source": "<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\modular\\P848DHigh3.lean",
+    "source_sha256": "c0e0c85f2c613259784663d23b1c7543f96b55d724a97bdb123befa1b129f928",
+    "source_bytes": 233370,
+    "argv": [
+      "<USER_HOME>\\.elan\\toolchains\\leanprover--lean4---v4.36.0\\bin\\lean.exe",
+      "--threads=1",
+      "--tstack=65536",
+      "--json",
+      "-DElab.async=false",
+      "-o",
+      "<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\modular\\P848DHigh3.olean",
+      "<WORKSPACE>\\research-work\\erdos-848\\failure-diagnostics\\modular\\P848DHigh3.lean"
+    ],
+    "started_at": "2026-12-03T18:13:22+08:00",
+    "timeout_seconds": 600,
+    "scope": "diagnostic slice; not a full submitted-file pass",
+    "pid": 11564,
+    "exit": 0,
+    "elapsed_seconds": 209.35,
+    "log_bytes": 11603,
+    "olean_sha256": "7682d5689fee5d8accc51da4649515f86b044b5fa0a0c606a193f2eccf02d418"
+  }
+]
